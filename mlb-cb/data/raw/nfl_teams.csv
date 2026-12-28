@@ -1,0 +1,1670 @@
+league,franchise,season,year,team,g,w,l,t,source,espn_abbr
+NFL,ATL,1970,1970,Atlanta Falcons,14,4,8,2,StatsCrew,
+NFL,IND,1970,1970,Baltimore Colts,14,11,2,1,StatsCrew,
+NFL,NE,1970,1970,Boston Patriots,14,2,12,0,StatsCrew,
+NFL,BUF,1970,1970,Buffalo Bills,14,3,10,1,StatsCrew,
+NFL,CHI,1970,1970,Chicago Bears,14,6,8,0,StatsCrew,
+NFL,CIN,1970,1970,Cincinnati Bengals,14,8,6,0,StatsCrew,
+NFL,CLE,1970,1970,Cleveland Browns,14,7,7,0,StatsCrew,
+NFL,DAL,1970,1970,Dallas Cowboys,14,10,4,0,StatsCrew,
+NFL,DEN,1970,1970,Denver Broncos,14,5,8,1,StatsCrew,
+NFL,DET,1970,1970,Detroit Lions,14,10,4,0,StatsCrew,
+NFL,GB,1970,1970,Green Bay Packers,14,6,8,0,StatsCrew,
+NFL,TEN,1970,1970,Houston Oilers,14,3,10,1,StatsCrew,
+NFL,KC,1970,1970,Kansas City Chiefs,14,7,5,2,StatsCrew,
+NFL,LAR,1970,1970,Los Angeles Rams,14,9,4,1,StatsCrew,
+NFL,MIA,1970,1970,Miami Dolphins,14,10,4,0,StatsCrew,
+NFL,MIN,1970,1970,Minnesota Vikings,14,12,2,0,StatsCrew,
+NFL,NO,1970,1970,New Orleans Saints,14,2,11,1,StatsCrew,
+NFL,NYG,1970,1970,New York Giants,14,9,5,0,StatsCrew,
+NFL,NYJ,1970,1970,New York Jets,14,4,10,0,StatsCrew,
+NFL,LV,1970,1970,Oakland Raiders,14,8,4,2,StatsCrew,
+NFL,PHI,1970,1970,Philadelphia Eagles,14,3,10,1,StatsCrew,
+NFL,PIT,1970,1970,Pittsburgh Steelers,14,5,9,0,StatsCrew,
+NFL,LAC,1970,1970,San Diego Chargers,14,5,6,3,StatsCrew,
+NFL,SF,1970,1970,San Francisco 49ers,14,10,3,1,StatsCrew,
+NFL,ARI,1970,1970,St. Louis Cardinals,14,8,5,1,StatsCrew,
+NFL,WSH,1970,1970,Washington Redskins,14,6,8,0,StatsCrew,
+NFL,ATL,1971,1971,Atlanta Falcons,14,7,6,1,StatsCrew,
+NFL,IND,1971,1971,Baltimore Colts,14,10,4,0,StatsCrew,
+NFL,BUF,1971,1971,Buffalo Bills,14,1,13,0,StatsCrew,
+NFL,CHI,1971,1971,Chicago Bears,14,6,8,0,StatsCrew,
+NFL,CIN,1971,1971,Cincinnati Bengals,14,4,10,0,StatsCrew,
+NFL,CLE,1971,1971,Cleveland Browns,14,9,5,0,StatsCrew,
+NFL,DAL,1971,1971,Dallas Cowboys,14,11,3,0,StatsCrew,
+NFL,DEN,1971,1971,Denver Broncos,14,4,9,1,StatsCrew,
+NFL,DET,1971,1971,Detroit Lions,14,7,6,1,StatsCrew,
+NFL,GB,1971,1971,Green Bay Packers,14,4,8,2,StatsCrew,
+NFL,TEN,1971,1971,Houston Oilers,14,4,9,1,StatsCrew,
+NFL,KC,1971,1971,Kansas City Chiefs,14,10,3,1,StatsCrew,
+NFL,LAR,1971,1971,Los Angeles Rams,14,8,5,1,StatsCrew,
+NFL,MIA,1971,1971,Miami Dolphins,14,10,3,1,StatsCrew,
+NFL,MIN,1971,1971,Minnesota Vikings,14,11,3,0,StatsCrew,
+NFL,NE,1971,1971,New England Patriots,14,6,8,0,StatsCrew,
+NFL,NO,1971,1971,New Orleans Saints,14,4,8,2,StatsCrew,
+NFL,NYG,1971,1971,New York Giants,14,4,10,0,StatsCrew,
+NFL,NYJ,1971,1971,New York Jets,14,6,8,0,StatsCrew,
+NFL,LV,1971,1971,Oakland Raiders,14,8,4,2,StatsCrew,
+NFL,PHI,1971,1971,Philadelphia Eagles,14,6,7,1,StatsCrew,
+NFL,PIT,1971,1971,Pittsburgh Steelers,14,6,8,0,StatsCrew,
+NFL,LAC,1971,1971,San Diego Chargers,14,6,8,0,StatsCrew,
+NFL,SF,1971,1971,San Francisco 49ers,14,9,5,0,StatsCrew,
+NFL,ARI,1971,1971,St. Louis Cardinals,14,4,9,1,StatsCrew,
+NFL,WSH,1971,1971,Washington Redskins,14,9,4,1,StatsCrew,
+NFL,ATL,1972,1972,Atlanta Falcons,14,7,7,0,StatsCrew,
+NFL,IND,1972,1972,Baltimore Colts,14,5,9,0,StatsCrew,
+NFL,BUF,1972,1972,Buffalo Bills,14,4,9,1,StatsCrew,
+NFL,CHI,1972,1972,Chicago Bears,14,4,9,1,StatsCrew,
+NFL,CIN,1972,1972,Cincinnati Bengals,14,8,6,0,StatsCrew,
+NFL,CLE,1972,1972,Cleveland Browns,14,10,4,0,StatsCrew,
+NFL,DAL,1972,1972,Dallas Cowboys,14,10,4,0,StatsCrew,
+NFL,DEN,1972,1972,Denver Broncos,14,5,9,0,StatsCrew,
+NFL,DET,1972,1972,Detroit Lions,14,8,5,1,StatsCrew,
+NFL,GB,1972,1972,Green Bay Packers,14,10,4,0,StatsCrew,
+NFL,TEN,1972,1972,Houston Oilers,14,1,13,0,StatsCrew,
+NFL,KC,1972,1972,Kansas City Chiefs,14,8,6,0,StatsCrew,
+NFL,LAR,1972,1972,Los Angeles Rams,14,6,7,1,StatsCrew,
+NFL,MIA,1972,1972,Miami Dolphins,14,14,0,0,StatsCrew,
+NFL,MIN,1972,1972,Minnesota Vikings,14,7,7,0,StatsCrew,
+NFL,NE,1972,1972,New England Patriots,14,3,11,0,StatsCrew,
+NFL,NO,1972,1972,New Orleans Saints,14,2,11,1,StatsCrew,
+NFL,NYG,1972,1972,New York Giants,14,8,6,0,StatsCrew,
+NFL,NYJ,1972,1972,New York Jets,14,7,7,0,StatsCrew,
+NFL,LV,1972,1972,Oakland Raiders,14,10,3,1,StatsCrew,
+NFL,PHI,1972,1972,Philadelphia Eagles,14,2,11,1,StatsCrew,
+NFL,PIT,1972,1972,Pittsburgh Steelers,14,11,3,0,StatsCrew,
+NFL,LAC,1972,1972,San Diego Chargers,14,4,9,1,StatsCrew,
+NFL,SF,1972,1972,San Francisco 49ers,14,8,5,1,StatsCrew,
+NFL,ARI,1972,1972,St. Louis Cardinals,14,4,9,1,StatsCrew,
+NFL,WSH,1972,1972,Washington Redskins,14,11,3,0,StatsCrew,
+NFL,ATL,1973,1973,Atlanta Falcons,14,9,5,0,StatsCrew,
+NFL,IND,1973,1973,Baltimore Colts,14,4,10,0,StatsCrew,
+NFL,BUF,1973,1973,Buffalo Bills,14,9,5,0,StatsCrew,
+NFL,CHI,1973,1973,Chicago Bears,14,3,11,0,StatsCrew,
+NFL,CIN,1973,1973,Cincinnati Bengals,14,10,4,0,StatsCrew,
+NFL,CLE,1973,1973,Cleveland Browns,14,7,5,2,StatsCrew,
+NFL,DAL,1973,1973,Dallas Cowboys,14,10,4,0,StatsCrew,
+NFL,DEN,1973,1973,Denver Broncos,14,7,5,2,StatsCrew,
+NFL,DET,1973,1973,Detroit Lions,14,6,7,1,StatsCrew,
+NFL,GB,1973,1973,Green Bay Packers,14,5,7,2,StatsCrew,
+NFL,TEN,1973,1973,Houston Oilers,14,1,13,0,StatsCrew,
+NFL,KC,1973,1973,Kansas City Chiefs,14,7,5,2,StatsCrew,
+NFL,LAR,1973,1973,Los Angeles Rams,14,12,2,0,StatsCrew,
+NFL,MIA,1973,1973,Miami Dolphins,14,12,2,0,StatsCrew,
+NFL,MIN,1973,1973,Minnesota Vikings,14,12,2,0,StatsCrew,
+NFL,NE,1973,1973,New England Patriots,14,5,9,0,StatsCrew,
+NFL,NO,1973,1973,New Orleans Saints,14,5,9,0,StatsCrew,
+NFL,NYG,1973,1973,New York Giants,14,2,11,1,StatsCrew,
+NFL,NYJ,1973,1973,New York Jets,14,4,10,0,StatsCrew,
+NFL,LV,1973,1973,Oakland Raiders,14,9,4,1,StatsCrew,
+NFL,PHI,1973,1973,Philadelphia Eagles,14,5,8,1,StatsCrew,
+NFL,PIT,1973,1973,Pittsburgh Steelers,14,10,4,0,StatsCrew,
+NFL,LAC,1973,1973,San Diego Chargers,14,2,11,1,StatsCrew,
+NFL,SF,1973,1973,San Francisco 49ers,14,5,9,0,StatsCrew,
+NFL,ARI,1973,1973,St. Louis Cardinals,14,4,9,1,StatsCrew,
+NFL,WSH,1973,1973,Washington Redskins,14,10,4,0,StatsCrew,
+NFL,ATL,1974,1974,Atlanta Falcons,14,3,11,0,StatsCrew,
+NFL,IND,1974,1974,Baltimore Colts,14,2,12,0,StatsCrew,
+NFL,BUF,1974,1974,Buffalo Bills,14,9,5,0,StatsCrew,
+NFL,CHI,1974,1974,Chicago Bears,14,4,10,0,StatsCrew,
+NFL,CIN,1974,1974,Cincinnati Bengals,14,7,7,0,StatsCrew,
+NFL,CLE,1974,1974,Cleveland Browns,14,4,10,0,StatsCrew,
+NFL,DAL,1974,1974,Dallas Cowboys,14,8,6,0,StatsCrew,
+NFL,DEN,1974,1974,Denver Broncos,14,7,6,1,StatsCrew,
+NFL,DET,1974,1974,Detroit Lions,14,7,7,0,StatsCrew,
+NFL,GB,1974,1974,Green Bay Packers,14,6,8,0,StatsCrew,
+NFL,TEN,1974,1974,Houston Oilers,14,7,7,0,StatsCrew,
+NFL,KC,1974,1974,Kansas City Chiefs,14,5,9,0,StatsCrew,
+NFL,LAR,1974,1974,Los Angeles Rams,14,10,4,0,StatsCrew,
+NFL,MIA,1974,1974,Miami Dolphins,14,11,3,0,StatsCrew,
+NFL,MIN,1974,1974,Minnesota Vikings,14,10,4,0,StatsCrew,
+NFL,NE,1974,1974,New England Patriots,14,7,7,0,StatsCrew,
+NFL,NO,1974,1974,New Orleans Saints,14,5,9,0,StatsCrew,
+NFL,NYG,1974,1974,New York Giants,14,2,12,0,StatsCrew,
+NFL,NYJ,1974,1974,New York Jets,14,7,7,0,StatsCrew,
+NFL,LV,1974,1974,Oakland Raiders,14,12,2,0,StatsCrew,
+NFL,PHI,1974,1974,Philadelphia Eagles,14,7,7,0,StatsCrew,
+NFL,PIT,1974,1974,Pittsburgh Steelers,14,10,3,1,StatsCrew,
+NFL,LAC,1974,1974,San Diego Chargers,14,5,9,0,StatsCrew,
+NFL,SF,1974,1974,San Francisco 49ers,14,6,8,0,StatsCrew,
+NFL,ARI,1974,1974,St. Louis Cardinals,14,10,4,0,StatsCrew,
+NFL,WSH,1974,1974,Washington Redskins,14,10,4,0,StatsCrew,
+NFL,ATL,1975,1975,Atlanta Falcons,14,4,10,0,StatsCrew,
+NFL,IND,1975,1975,Baltimore Colts,14,10,4,0,StatsCrew,
+NFL,BUF,1975,1975,Buffalo Bills,14,8,6,0,StatsCrew,
+NFL,CHI,1975,1975,Chicago Bears,14,4,10,0,StatsCrew,
+NFL,CIN,1975,1975,Cincinnati Bengals,14,11,3,0,StatsCrew,
+NFL,CLE,1975,1975,Cleveland Browns,14,3,11,0,StatsCrew,
+NFL,DAL,1975,1975,Dallas Cowboys,14,10,4,0,StatsCrew,
+NFL,DEN,1975,1975,Denver Broncos,14,6,8,0,StatsCrew,
+NFL,DET,1975,1975,Detroit Lions,14,7,7,0,StatsCrew,
+NFL,GB,1975,1975,Green Bay Packers,14,4,10,0,StatsCrew,
+NFL,TEN,1975,1975,Houston Oilers,14,10,4,0,StatsCrew,
+NFL,KC,1975,1975,Kansas City Chiefs,14,5,9,0,StatsCrew,
+NFL,LAR,1975,1975,Los Angeles Rams,14,12,2,0,StatsCrew,
+NFL,MIA,1975,1975,Miami Dolphins,14,10,4,0,StatsCrew,
+NFL,MIN,1975,1975,Minnesota Vikings,14,12,2,0,StatsCrew,
+NFL,NE,1975,1975,New England Patriots,14,3,11,0,StatsCrew,
+NFL,NO,1975,1975,New Orleans Saints,14,2,12,0,StatsCrew,
+NFL,NYG,1975,1975,New York Giants,14,5,9,0,StatsCrew,
+NFL,NYJ,1975,1975,New York Jets,14,3,11,0,StatsCrew,
+NFL,LV,1975,1975,Oakland Raiders,14,11,3,0,StatsCrew,
+NFL,PHI,1975,1975,Philadelphia Eagles,14,4,10,0,StatsCrew,
+NFL,PIT,1975,1975,Pittsburgh Steelers,14,12,2,0,StatsCrew,
+NFL,LAC,1975,1975,San Diego Chargers,14,2,12,0,StatsCrew,
+NFL,SF,1975,1975,San Francisco 49ers,14,5,9,0,StatsCrew,
+NFL,ARI,1975,1975,St. Louis Cardinals,14,11,3,0,StatsCrew,
+NFL,WSH,1975,1975,Washington Redskins,14,8,6,0,StatsCrew,
+NFL,ATL,1976,1976,Atlanta Falcons,14,4,10,0,StatsCrew,
+NFL,IND,1976,1976,Baltimore Colts,14,11,3,0,StatsCrew,
+NFL,BUF,1976,1976,Buffalo Bills,14,2,12,0,StatsCrew,
+NFL,CHI,1976,1976,Chicago Bears,14,7,7,0,StatsCrew,
+NFL,CIN,1976,1976,Cincinnati Bengals,14,10,4,0,StatsCrew,
+NFL,CLE,1976,1976,Cleveland Browns,14,9,5,0,StatsCrew,
+NFL,DAL,1976,1976,Dallas Cowboys,14,11,3,0,StatsCrew,
+NFL,DEN,1976,1976,Denver Broncos,14,9,5,0,StatsCrew,
+NFL,DET,1976,1976,Detroit Lions,14,6,8,0,StatsCrew,
+NFL,GB,1976,1976,Green Bay Packers,14,5,9,0,StatsCrew,
+NFL,TEN,1976,1976,Houston Oilers,14,5,9,0,StatsCrew,
+NFL,KC,1976,1976,Kansas City Chiefs,14,5,9,0,StatsCrew,
+NFL,LAR,1976,1976,Los Angeles Rams,14,10,3,1,StatsCrew,
+NFL,MIA,1976,1976,Miami Dolphins,14,6,8,0,StatsCrew,
+NFL,MIN,1976,1976,Minnesota Vikings,14,11,2,1,StatsCrew,
+NFL,NE,1976,1976,New England Patriots,14,11,3,0,StatsCrew,
+NFL,NO,1976,1976,New Orleans Saints,14,4,10,0,StatsCrew,
+NFL,NYG,1976,1976,New York Giants,14,3,11,0,StatsCrew,
+NFL,NYJ,1976,1976,New York Jets,14,3,11,0,StatsCrew,
+NFL,LV,1976,1976,Oakland Raiders,14,13,1,0,StatsCrew,
+NFL,PHI,1976,1976,Philadelphia Eagles,14,4,10,0,StatsCrew,
+NFL,PIT,1976,1976,Pittsburgh Steelers,14,10,4,0,StatsCrew,
+NFL,LAC,1976,1976,San Diego Chargers,14,6,8,0,StatsCrew,
+NFL,SF,1976,1976,San Francisco 49ers,14,8,6,0,StatsCrew,
+NFL,SEA,1976,1976,Seattle Seahawks,14,2,12,0,StatsCrew,
+NFL,ARI,1976,1976,St. Louis Cardinals,14,10,4,0,StatsCrew,
+NFL,TB,1976,1976,Tampa Bay Buccaneers,14,0,14,0,StatsCrew,
+NFL,WSH,1976,1976,Washington Redskins,14,10,4,0,StatsCrew,
+NFL,ATL,1977,1977,Atlanta Falcons,14,7,7,0,StatsCrew,
+NFL,IND,1977,1977,Baltimore Colts,14,10,4,0,StatsCrew,
+NFL,BUF,1977,1977,Buffalo Bills,14,3,11,0,StatsCrew,
+NFL,CHI,1977,1977,Chicago Bears,14,9,5,0,StatsCrew,
+NFL,CIN,1977,1977,Cincinnati Bengals,14,8,6,0,StatsCrew,
+NFL,CLE,1977,1977,Cleveland Browns,14,6,8,0,StatsCrew,
+NFL,DAL,1977,1977,Dallas Cowboys,14,12,2,0,StatsCrew,
+NFL,DEN,1977,1977,Denver Broncos,14,12,2,0,StatsCrew,
+NFL,DET,1977,1977,Detroit Lions,14,6,8,0,StatsCrew,
+NFL,GB,1977,1977,Green Bay Packers,14,4,10,0,StatsCrew,
+NFL,TEN,1977,1977,Houston Oilers,14,8,6,0,StatsCrew,
+NFL,KC,1977,1977,Kansas City Chiefs,14,2,12,0,StatsCrew,
+NFL,LAR,1977,1977,Los Angeles Rams,14,10,4,0,StatsCrew,
+NFL,MIA,1977,1977,Miami Dolphins,14,10,4,0,StatsCrew,
+NFL,MIN,1977,1977,Minnesota Vikings,14,9,5,0,StatsCrew,
+NFL,NE,1977,1977,New England Patriots,14,9,5,0,StatsCrew,
+NFL,NO,1977,1977,New Orleans Saints,14,3,11,0,StatsCrew,
+NFL,NYG,1977,1977,New York Giants,14,5,9,0,StatsCrew,
+NFL,NYJ,1977,1977,New York Jets,14,3,11,0,StatsCrew,
+NFL,LV,1977,1977,Oakland Raiders,14,11,3,0,StatsCrew,
+NFL,PHI,1977,1977,Philadelphia Eagles,14,5,9,0,StatsCrew,
+NFL,PIT,1977,1977,Pittsburgh Steelers,14,9,5,0,StatsCrew,
+NFL,LAC,1977,1977,San Diego Chargers,14,7,7,0,StatsCrew,
+NFL,SF,1977,1977,San Francisco 49ers,14,5,9,0,StatsCrew,
+NFL,SEA,1977,1977,Seattle Seahawks,14,5,9,0,StatsCrew,
+NFL,ARI,1977,1977,St. Louis Cardinals,14,7,7,0,StatsCrew,
+NFL,TB,1977,1977,Tampa Bay Buccaneers,14,2,12,0,StatsCrew,
+NFL,WSH,1977,1977,Washington Redskins,14,9,5,0,StatsCrew,
+NFL,ATL,1978,1978,Atlanta Falcons,16,9,7,0,StatsCrew,
+NFL,IND,1978,1978,Baltimore Colts,16,5,11,0,StatsCrew,
+NFL,BUF,1978,1978,Buffalo Bills,16,5,11,0,StatsCrew,
+NFL,CHI,1978,1978,Chicago Bears,16,7,9,0,StatsCrew,
+NFL,CIN,1978,1978,Cincinnati Bengals,16,4,12,0,StatsCrew,
+NFL,CLE,1978,1978,Cleveland Browns,16,8,8,0,StatsCrew,
+NFL,DAL,1978,1978,Dallas Cowboys,16,12,4,0,StatsCrew,
+NFL,DEN,1978,1978,Denver Broncos,16,10,6,0,StatsCrew,
+NFL,DET,1978,1978,Detroit Lions,16,7,9,0,StatsCrew,
+NFL,GB,1978,1978,Green Bay Packers,16,8,7,1,StatsCrew,
+NFL,TEN,1978,1978,Houston Oilers,16,10,6,0,StatsCrew,
+NFL,KC,1978,1978,Kansas City Chiefs,16,4,12,0,StatsCrew,
+NFL,LAR,1978,1978,Los Angeles Rams,16,12,4,0,StatsCrew,
+NFL,MIA,1978,1978,Miami Dolphins,16,11,5,0,StatsCrew,
+NFL,MIN,1978,1978,Minnesota Vikings,16,8,7,1,StatsCrew,
+NFL,NE,1978,1978,New England Patriots,16,11,5,0,StatsCrew,
+NFL,NO,1978,1978,New Orleans Saints,16,7,9,0,StatsCrew,
+NFL,NYG,1978,1978,New York Giants,16,6,10,0,StatsCrew,
+NFL,NYJ,1978,1978,New York Jets,16,8,8,0,StatsCrew,
+NFL,LV,1978,1978,Oakland Raiders,16,9,7,0,StatsCrew,
+NFL,PHI,1978,1978,Philadelphia Eagles,16,9,7,0,StatsCrew,
+NFL,PIT,1978,1978,Pittsburgh Steelers,16,14,2,0,StatsCrew,
+NFL,LAC,1978,1978,San Diego Chargers,16,9,7,0,StatsCrew,
+NFL,SF,1978,1978,San Francisco 49ers,16,2,14,0,StatsCrew,
+NFL,SEA,1978,1978,Seattle Seahawks,16,9,7,0,StatsCrew,
+NFL,ARI,1978,1978,St. Louis Cardinals,16,6,10,0,StatsCrew,
+NFL,TB,1978,1978,Tampa Bay Buccaneers,16,5,11,0,StatsCrew,
+NFL,WSH,1978,1978,Washington Redskins,16,8,8,0,StatsCrew,
+NFL,ATL,1979,1979,Atlanta Falcons,16,6,10,0,StatsCrew,
+NFL,IND,1979,1979,Baltimore Colts,16,5,11,0,StatsCrew,
+NFL,BUF,1979,1979,Buffalo Bills,16,7,9,0,StatsCrew,
+NFL,CHI,1979,1979,Chicago Bears,16,10,6,0,StatsCrew,
+NFL,CIN,1979,1979,Cincinnati Bengals,16,4,12,0,StatsCrew,
+NFL,CLE,1979,1979,Cleveland Browns,16,9,7,0,StatsCrew,
+NFL,DAL,1979,1979,Dallas Cowboys,16,11,5,0,StatsCrew,
+NFL,DEN,1979,1979,Denver Broncos,16,10,6,0,StatsCrew,
+NFL,DET,1979,1979,Detroit Lions,16,2,14,0,StatsCrew,
+NFL,GB,1979,1979,Green Bay Packers,16,5,11,0,StatsCrew,
+NFL,TEN,1979,1979,Houston Oilers,16,11,5,0,StatsCrew,
+NFL,KC,1979,1979,Kansas City Chiefs,16,7,9,0,StatsCrew,
+NFL,LAR,1979,1979,Los Angeles Rams,16,9,7,0,StatsCrew,
+NFL,MIA,1979,1979,Miami Dolphins,16,10,6,0,StatsCrew,
+NFL,MIN,1979,1979,Minnesota Vikings,16,7,9,0,StatsCrew,
+NFL,NE,1979,1979,New England Patriots,16,9,7,0,StatsCrew,
+NFL,NO,1979,1979,New Orleans Saints,16,8,8,0,StatsCrew,
+NFL,NYG,1979,1979,New York Giants,16,6,10,0,StatsCrew,
+NFL,NYJ,1979,1979,New York Jets,16,8,8,0,StatsCrew,
+NFL,LV,1979,1979,Oakland Raiders,16,9,7,0,StatsCrew,
+NFL,PHI,1979,1979,Philadelphia Eagles,16,11,5,0,StatsCrew,
+NFL,PIT,1979,1979,Pittsburgh Steelers,16,12,4,0,StatsCrew,
+NFL,LAC,1979,1979,San Diego Chargers,16,12,4,0,StatsCrew,
+NFL,SF,1979,1979,San Francisco 49ers,16,2,14,0,StatsCrew,
+NFL,SEA,1979,1979,Seattle Seahawks,16,9,7,0,StatsCrew,
+NFL,ARI,1979,1979,St. Louis Cardinals,16,5,11,0,StatsCrew,
+NFL,TB,1979,1979,Tampa Bay Buccaneers,16,10,6,0,StatsCrew,
+NFL,WSH,1979,1979,Washington Redskins,16,10,6,0,StatsCrew,
+NFL,ATL,1980,1980,Atlanta Falcons,16,12,4,0,ESPN,ATL
+NFL,IND,1980,1980,Baltimore Colts,16,7,9,0,StatsCrew (missing from ESPN),IND
+NFL,BUF,1980,1980,Buffalo Bills,16,11,5,0,ESPN,BUF
+NFL,CHI,1980,1980,Chicago Bears,16,7,9,0,ESPN,CHI
+NFL,CIN,1980,1980,Cincinnati Bengals,16,6,10,0,ESPN,CIN
+NFL,CLE,1980,1980,Cleveland Browns,16,11,5,0,ESPN,CLE
+NFL,DAL,1980,1980,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,1980,1980,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,1980,1980,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,1980,1980,Green Bay Packers,16,5,10,1,ESPN,GB
+NFL,TEN,1980,1980,Houston Oilers,16,11,5,0,ESPN,TEN
+NFL,KC,1980,1980,Kansas City Chiefs,16,8,8,0,ESPN,KC
+NFL,LAR,1980,1980,Los Angeles Rams,16,11,5,0,ESPN,LAR
+NFL,MIA,1980,1980,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,1980,1980,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,1980,1980,New England Patriots,16,10,6,0,ESPN,NE
+NFL,NO,1980,1980,New Orleans Saints,16,1,15,0,ESPN,NO
+NFL,NYG,1980,1980,New York Giants,16,4,12,0,ESPN,NYG
+NFL,NYJ,1980,1980,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,LV,1980,1980,Oakland Raiders,16,11,5,0,ESPN,OAK
+NFL,PHI,1980,1980,Philadelphia Eagles,16,12,4,0,ESPN,PHI
+NFL,PIT,1980,1980,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,1980,1980,San Diego Chargers,16,11,5,0,ESPN,SD
+NFL,SF,1980,1980,San Francisco 49ers,16,6,10,0,ESPN,SF
+NFL,SEA,1980,1980,Seattle Seahawks,16,4,12,0,ESPN,SEA
+NFL,ARI,1980,1980,St. Louis Cardinals,16,5,11,0,ESPN,ARI
+NFL,TB,1980,1980,Tampa Bay Buccaneers,16,5,10,1,ESPN,TB
+NFL,WSH,1980,1980,Washington Redskins,16,6,10,0,ESPN,WSH
+NFL,ATL,1981,1981,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,IND,1981,1981,Baltimore Colts,16,2,14,0,StatsCrew (missing from ESPN),IND
+NFL,BUF,1981,1981,Buffalo Bills,16,10,6,0,ESPN,BUF
+NFL,CHI,1981,1981,Chicago Bears,16,6,10,0,ESPN,CHI
+NFL,CIN,1981,1981,Cincinnati Bengals,16,12,4,0,ESPN,CIN
+NFL,CLE,1981,1981,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,1981,1981,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,1981,1981,Denver Broncos,16,10,6,0,ESPN,DEN
+NFL,DET,1981,1981,Detroit Lions,16,8,8,0,ESPN,DET
+NFL,GB,1981,1981,Green Bay Packers,16,8,8,0,ESPN,GB
+NFL,TEN,1981,1981,Houston Oilers,16,7,9,0,ESPN,TEN
+NFL,KC,1981,1981,Kansas City Chiefs,16,9,7,0,ESPN,KC
+NFL,LAR,1981,1981,Los Angeles Rams,16,6,10,0,ESPN,LAR
+NFL,MIA,1981,1981,Miami Dolphins,16,11,4,1,ESPN,MIA
+NFL,MIN,1981,1981,Minnesota Vikings,16,7,9,0,ESPN,MIN
+NFL,NE,1981,1981,New England Patriots,16,2,14,0,ESPN,NE
+NFL,NO,1981,1981,New Orleans Saints,16,4,12,0,ESPN,NO
+NFL,NYG,1981,1981,New York Giants,16,9,7,0,ESPN,NYG
+NFL,NYJ,1981,1981,New York Jets,16,10,5,1,ESPN,NYJ
+NFL,LV,1981,1981,Oakland Raiders,16,7,9,0,ESPN,OAK
+NFL,PHI,1981,1981,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,1981,1981,Pittsburgh Steelers,16,8,8,0,ESPN,PIT
+NFL,LAC,1981,1981,San Diego Chargers,16,10,6,0,ESPN,SD
+NFL,SF,1981,1981,San Francisco 49ers,16,13,3,0,ESPN,SF
+NFL,SEA,1981,1981,Seattle Seahawks,16,6,10,0,ESPN,SEA
+NFL,ARI,1981,1981,St. Louis Cardinals,16,7,9,0,ESPN,ARI
+NFL,TB,1981,1981,Tampa Bay Buccaneers,16,9,7,0,ESPN,TB
+NFL,WSH,1981,1981,Washington Redskins,16,8,8,0,ESPN,WSH
+NFL,ATL,1982,1982,Atlanta Falcons,9,5,4,0,ESPN,ATL
+NFL,IND,1982,1982,Baltimore Colts,9,0,8,1,StatsCrew (missing from ESPN),IND
+NFL,BUF,1982,1982,Buffalo Bills,9,4,5,0,ESPN,BUF
+NFL,CHI,1982,1982,Chicago Bears,9,3,6,0,ESPN,CHI
+NFL,CIN,1982,1982,Cincinnati Bengals,9,7,2,0,StatsCrew (missing from ESPN),CIN
+NFL,CLE,1982,1982,Cleveland Browns,9,4,5,0,ESPN,CLE
+NFL,DAL,1982,1982,Dallas Cowboys,9,6,3,0,ESPN,DAL
+NFL,DEN,1982,1982,Denver Broncos,9,2,7,0,ESPN,DEN
+NFL,DET,1982,1982,Detroit Lions,9,4,5,0,ESPN,DET
+NFL,GB,1982,1982,Green Bay Packers,9,5,3,1,ESPN,GB
+NFL,TEN,1982,1982,Houston Oilers,9,1,8,0,ESPN,TEN
+NFL,KC,1982,1982,Kansas City Chiefs,9,3,6,0,ESPN,KC
+NFL,LV,1982,1982,Los Angeles Raiders,9,8,1,0,ESPN,LV
+NFL,LAR,1982,1982,Los Angeles Rams,9,2,7,0,ESPN,LAR
+NFL,MIA,1982,1982,Miami Dolphins,9,7,2,0,ESPN,MIA
+NFL,MIN,1982,1982,Minnesota Vikings,9,5,4,0,ESPN,MIN
+NFL,NE,1982,1982,New England Patriots,9,5,4,0,ESPN,NE
+NFL,NO,1982,1982,New Orleans Saints,9,4,5,0,ESPN,NO
+NFL,NYG,1982,1982,New York Giants,9,4,5,0,ESPN,NYG
+NFL,NYJ,1982,1982,New York Jets,9,6,3,0,ESPN,NYJ
+NFL,PHI,1982,1982,Philadelphia Eagles,9,3,6,0,ESPN,PHI
+NFL,PIT,1982,1982,Pittsburgh Steelers,9,6,3,0,ESPN,PIT
+NFL,LAC,1982,1982,San Diego Chargers,9,6,3,0,ESPN,SD
+NFL,SF,1982,1982,San Francisco 49ers,9,3,6,0,ESPN,SF
+NFL,SEA,1982,1982,Seattle Seahawks,9,4,5,0,ESPN,SEA
+NFL,ARI,1982,1982,St. Louis Cardinals,9,5,4,0,ESPN,ARI
+NFL,TB,1982,1982,Tampa Bay Buccaneers,9,5,4,0,ESPN,TB
+NFL,WSH,1982,1982,Washington Redskins,9,8,1,0,ESPN,WSH
+NFL,ATL,1983,1983,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,IND,1983,1983,Baltimore Colts,16,7,9,0,StatsCrew (missing from ESPN),IND
+NFL,BUF,1983,1983,Buffalo Bills,16,8,8,0,ESPN,BUF
+NFL,CHI,1983,1983,Chicago Bears,16,8,8,0,ESPN,CHI
+NFL,CIN,1983,1983,Cincinnati Bengals,16,7,9,0,ESPN,CIN
+NFL,CLE,1983,1983,Cleveland Browns,16,9,7,0,ESPN,CLE
+NFL,DAL,1983,1983,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,1983,1983,Denver Broncos,16,9,7,0,ESPN,DEN
+NFL,DET,1983,1983,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,1983,1983,Green Bay Packers,16,8,8,0,ESPN,GB
+NFL,TEN,1983,1983,Houston Oilers,16,2,14,0,ESPN,TEN
+NFL,KC,1983,1983,Kansas City Chiefs,16,6,10,0,ESPN,KC
+NFL,LV,1983,1983,Los Angeles Raiders,16,12,4,0,ESPN,LV
+NFL,LAR,1983,1983,Los Angeles Rams,16,9,7,0,ESPN,LAR
+NFL,MIA,1983,1983,Miami Dolphins,16,12,4,0,ESPN,MIA
+NFL,MIN,1983,1983,Minnesota Vikings,16,8,8,0,ESPN,MIN
+NFL,NE,1983,1983,New England Patriots,16,8,8,0,ESPN,NE
+NFL,NO,1983,1983,New Orleans Saints,16,8,8,0,ESPN,NO
+NFL,NYG,1983,1983,New York Giants,16,3,12,1,ESPN,NYG
+NFL,NYJ,1983,1983,New York Jets,16,7,9,0,ESPN,NYJ
+NFL,PHI,1983,1983,Philadelphia Eagles,16,5,11,0,ESPN,PHI
+NFL,PIT,1983,1983,Pittsburgh Steelers,16,10,6,0,ESPN,PIT
+NFL,LAC,1983,1983,San Diego Chargers,16,6,10,0,ESPN,SD
+NFL,SF,1983,1983,San Francisco 49ers,16,10,6,0,ESPN,SF
+NFL,SEA,1983,1983,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,ARI,1983,1983,St. Louis Cardinals,16,8,7,1,ESPN,ARI
+NFL,TB,1983,1983,Tampa Bay Buccaneers,16,2,14,0,ESPN,TB
+NFL,WSH,1983,1983,Washington Redskins,16,14,2,0,ESPN,WSH
+NFL,ATL,1984,1984,Atlanta Falcons,16,4,12,0,ESPN,ATL
+NFL,BUF,1984,1984,Buffalo Bills,16,2,14,0,ESPN,BUF
+NFL,CHI,1984,1984,Chicago Bears,16,10,6,0,ESPN,CHI
+NFL,CIN,1984,1984,Cincinnati Bengals,16,8,8,0,StatsCrew (missing from ESPN),CIN
+NFL,CLE,1984,1984,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,1984,1984,Dallas Cowboys,16,9,7,0,ESPN,DAL
+NFL,DEN,1984,1984,Denver Broncos,16,13,3,0,ESPN,DEN
+NFL,DET,1984,1984,Detroit Lions,16,4,11,1,ESPN,DET
+NFL,GB,1984,1984,Green Bay Packers,16,8,8,0,ESPN,GB
+NFL,TEN,1984,1984,Houston Oilers,16,3,13,0,ESPN,TEN
+NFL,IND,1984,1984,Indianapolis Colts,16,4,12,0,ESPN,IND
+NFL,KC,1984,1984,Kansas City Chiefs,16,8,8,0,ESPN,KC
+NFL,LV,1984,1984,Los Angeles Raiders,16,11,5,0,ESPN,LV
+NFL,LAR,1984,1984,Los Angeles Rams,16,10,6,0,ESPN,LAR
+NFL,MIA,1984,1984,Miami Dolphins,16,14,2,0,ESPN,MIA
+NFL,MIN,1984,1984,Minnesota Vikings,16,3,13,0,ESPN,MIN
+NFL,NE,1984,1984,New England Patriots,16,9,7,0,ESPN,NE
+NFL,NO,1984,1984,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,1984,1984,New York Giants,16,9,7,0,ESPN,NYG
+NFL,NYJ,1984,1984,New York Jets,16,7,9,0,ESPN,NYJ
+NFL,PHI,1984,1984,Philadelphia Eagles,16,6,9,1,ESPN,PHI
+NFL,PIT,1984,1984,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,1984,1984,San Diego Chargers,16,7,9,0,ESPN,SD
+NFL,SF,1984,1984,San Francisco 49ers,16,15,1,0,ESPN,SF
+NFL,SEA,1984,1984,Seattle Seahawks,16,12,4,0,ESPN,SEA
+NFL,ARI,1984,1984,St. Louis Cardinals,16,9,7,0,ESPN,ARI
+NFL,TB,1984,1984,Tampa Bay Buccaneers,16,6,10,0,ESPN,TB
+NFL,WSH,1984,1984,Washington Redskins,16,11,5,0,ESPN,WSH
+NFL,ATL,1985,1985,Atlanta Falcons,16,4,12,0,ESPN,ATL
+NFL,BUF,1985,1985,Buffalo Bills,16,2,14,0,ESPN,BUF
+NFL,CHI,1985,1985,Chicago Bears,16,15,1,0,ESPN,CHI
+NFL,CIN,1985,1985,Cincinnati Bengals,16,7,9,0,ESPN,CIN
+NFL,CLE,1985,1985,Cleveland Browns,16,8,8,0,ESPN,CLE
+NFL,DAL,1985,1985,Dallas Cowboys,16,10,6,0,ESPN,DAL
+NFL,DEN,1985,1985,Denver Broncos,16,11,5,0,ESPN,DEN
+NFL,DET,1985,1985,Detroit Lions,16,7,9,0,ESPN,DET
+NFL,GB,1985,1985,Green Bay Packers,16,8,8,0,ESPN,GB
+NFL,TEN,1985,1985,Houston Oilers,16,5,11,0,ESPN,TEN
+NFL,IND,1985,1985,Indianapolis Colts,16,5,11,0,ESPN,IND
+NFL,KC,1985,1985,Kansas City Chiefs,16,6,10,0,ESPN,KC
+NFL,LV,1985,1985,Los Angeles Raiders,16,12,4,0,ESPN,LV
+NFL,LAR,1985,1985,Los Angeles Rams,16,11,5,0,ESPN,LAR
+NFL,MIA,1985,1985,Miami Dolphins,16,12,4,0,ESPN,MIA
+NFL,MIN,1985,1985,Minnesota Vikings,16,7,9,0,ESPN,MIN
+NFL,NE,1985,1985,New England Patriots,16,11,5,0,ESPN,NE
+NFL,NO,1985,1985,New Orleans Saints,16,5,11,0,ESPN,NO
+NFL,NYG,1985,1985,New York Giants,16,10,6,0,ESPN,NYG
+NFL,NYJ,1985,1985,New York Jets,16,11,5,0,ESPN,NYJ
+NFL,PHI,1985,1985,Philadelphia Eagles,16,7,9,0,ESPN,PHI
+NFL,PIT,1985,1985,Pittsburgh Steelers,16,7,9,0,ESPN,PIT
+NFL,LAC,1985,1985,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,1985,1985,San Francisco 49ers,16,10,6,0,ESPN,SF
+NFL,SEA,1985,1985,Seattle Seahawks,16,8,8,0,ESPN,SEA
+NFL,ARI,1985,1985,St. Louis Cardinals,16,5,11,0,ESPN,ARI
+NFL,TB,1985,1985,Tampa Bay Buccaneers,16,2,14,0,ESPN,TB
+NFL,WSH,1985,1985,Washington Redskins,16,10,6,0,ESPN,WSH
+NFL,ATL,1986,1986,Atlanta Falcons,16,7,8,1,ESPN,ATL
+NFL,BUF,1986,1986,Buffalo Bills,16,4,12,0,ESPN,BUF
+NFL,CHI,1986,1986,Chicago Bears,16,14,2,0,ESPN,CHI
+NFL,CIN,1986,1986,Cincinnati Bengals,16,10,6,0,StatsCrew (missing from ESPN),CIN
+NFL,CLE,1986,1986,Cleveland Browns,16,12,4,0,ESPN,CLE
+NFL,DAL,1986,1986,Dallas Cowboys,16,7,9,0,ESPN,DAL
+NFL,DEN,1986,1986,Denver Broncos,16,11,5,0,ESPN,DEN
+NFL,DET,1986,1986,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,1986,1986,Green Bay Packers,16,4,12,0,ESPN,GB
+NFL,TEN,1986,1986,Houston Oilers,16,5,11,0,ESPN,HOU
+NFL,IND,1986,1986,Indianapolis Colts,16,3,13,0,ESPN,IND
+NFL,KC,1986,1986,Kansas City Chiefs,16,10,6,0,ESPN,KC
+NFL,LV,1986,1986,Los Angeles Raiders,16,8,8,0,ESPN,LOS
+NFL,LAR,1986,1986,Los Angeles Rams,16,10,6,0,ESPN,LOS
+NFL,MIA,1986,1986,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,1986,1986,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,1986,1986,New England Patriots,16,11,5,0,ESPN,NE
+NFL,NO,1986,1986,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,1986,1986,New York Giants,16,14,2,0,ESPN,NYG
+NFL,NYJ,1986,1986,New York Jets,16,10,6,0,ESPN,NYJ
+NFL,PHI,1986,1986,Philadelphia Eagles,16,5,10,1,ESPN,PHI
+NFL,PIT,1986,1986,Pittsburgh Steelers,16,6,10,0,ESPN,PIT
+NFL,LAC,1986,1986,San Diego Chargers,16,4,12,0,ESPN,SD
+NFL,SF,1986,1986,San Francisco 49ers,16,10,5,1,ESPN,SF
+NFL,SEA,1986,1986,Seattle Seahawks,16,10,6,0,ESPN,SEA
+NFL,ARI,1986,1986,St. Louis Cardinals,16,4,11,1,ESPN,STL
+NFL,TB,1986,1986,Tampa Bay Buccaneers,16,2,14,0,ESPN,TB
+NFL,WSH,1986,1986,Washington Redskins,16,12,4,0,ESPN,WSH
+NFL,ATL,1987,1987,Atlanta Falcons,15,3,12,0,ESPN,ATL
+NFL,BUF,1987,1987,Buffalo Bills,15,7,8,0,ESPN,BUF
+NFL,CHI,1987,1987,Chicago Bears,15,11,4,0,ESPN,CHI
+NFL,CIN,1987,1987,Cincinnati Bengals,15,4,11,0,StatsCrew (missing from ESPN),CIN
+NFL,CLE,1987,1987,Cleveland Browns,15,10,5,0,ESPN,CLE
+NFL,DAL,1987,1987,Dallas Cowboys,15,7,8,0,ESPN,DAL
+NFL,DEN,1987,1987,Denver Broncos,15,10,4,1,ESPN,DEN
+NFL,DET,1987,1987,Detroit Lions,15,4,11,0,ESPN,DET
+NFL,GB,1987,1987,Green Bay Packers,15,5,9,1,ESPN,GB
+NFL,TEN,1987,1987,Houston Oilers,15,9,6,0,ESPN,HOU
+NFL,IND,1987,1987,Indianapolis Colts,15,9,6,0,ESPN,IND
+NFL,KC,1987,1987,Kansas City Chiefs,15,4,11,0,ESPN,KC
+NFL,LV,1987,1987,Los Angeles Raiders,15,5,10,0,ESPN,LOS
+NFL,LAR,1987,1987,Los Angeles Rams,15,6,9,0,ESPN,LOS
+NFL,MIA,1987,1987,Miami Dolphins,15,8,7,0,ESPN,MIA
+NFL,MIN,1987,1987,Minnesota Vikings,15,8,7,0,ESPN,MIN
+NFL,NE,1987,1987,New England Patriots,15,8,7,0,ESPN,NE
+NFL,NO,1987,1987,New Orleans Saints,15,12,3,0,ESPN,NO
+NFL,NYG,1987,1987,New York Giants,15,6,9,0,ESPN,NYG
+NFL,NYJ,1987,1987,New York Jets,15,6,9,0,ESPN,NYJ
+NFL,PHI,1987,1987,Philadelphia Eagles,15,7,8,0,ESPN,PHI
+NFL,PIT,1987,1987,Pittsburgh Steelers,15,8,7,0,ESPN,PIT
+NFL,LAC,1987,1987,San Diego Chargers,15,8,7,0,ESPN,SD
+NFL,SF,1987,1987,San Francisco 49ers,15,13,2,0,ESPN,SF
+NFL,SEA,1987,1987,Seattle Seahawks,15,9,6,0,ESPN,SEA
+NFL,ARI,1987,1987,St. Louis Cardinals,15,7,8,0,ESPN,STL
+NFL,TB,1987,1987,Tampa Bay Buccaneers,15,4,11,0,ESPN,TB
+NFL,WSH,1987,1987,Washington Redskins,15,11,4,0,ESPN,WSH
+NFL,ATL,1988,1988,Atlanta Falcons,16,5,11,0,ESPN,ATL
+NFL,BUF,1988,1988,Buffalo Bills,16,12,4,0,ESPN,BUF
+NFL,CHI,1988,1988,Chicago Bears,16,12,4,0,ESPN,CHI
+NFL,CIN,1988,1988,Cincinnati Bengals,16,12,4,0,ESPN,CIN
+NFL,CLE,1988,1988,Cleveland Browns,16,10,6,0,ESPN,CLE
+NFL,DAL,1988,1988,Dallas Cowboys,16,3,13,0,ESPN,DAL
+NFL,DEN,1988,1988,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,1988,1988,Detroit Lions,16,4,12,0,ESPN,DET
+NFL,GB,1988,1988,Green Bay Packers,16,4,12,0,ESPN,GB
+NFL,TEN,1988,1988,Houston Oilers,16,10,6,0,ESPN,HOU
+NFL,IND,1988,1988,Indianapolis Colts,16,9,7,0,ESPN,IND
+NFL,KC,1988,1988,Kansas City Chiefs,16,4,11,1,ESPN,KC
+NFL,LV,1988,1988,Los Angeles Raiders,16,7,9,0,ESPN,LOS
+NFL,LAR,1988,1988,Los Angeles Rams,16,10,6,0,ESPN,LOS
+NFL,MIA,1988,1988,Miami Dolphins,16,6,10,0,ESPN,MIA
+NFL,MIN,1988,1988,Minnesota Vikings,16,11,5,0,ESPN,MIN
+NFL,NE,1988,1988,New England Patriots,16,9,7,0,ESPN,NE
+NFL,NO,1988,1988,New Orleans Saints,16,10,6,0,ESPN,NO
+NFL,NYG,1988,1988,New York Giants,16,10,6,0,ESPN,NYG
+NFL,NYJ,1988,1988,New York Jets,16,8,7,1,ESPN,NYJ
+NFL,PHI,1988,1988,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,ARI,1988,1988,Phoenix Cardinals,16,7,9,0,ESPN,PHO
+NFL,PIT,1988,1988,Pittsburgh Steelers,16,5,11,0,ESPN,PIT
+NFL,LAC,1988,1988,San Diego Chargers,16,6,10,0,ESPN,SD
+NFL,SF,1988,1988,San Francisco 49ers,16,10,6,0,ESPN,SF
+NFL,SEA,1988,1988,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,TB,1988,1988,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,WSH,1988,1988,Washington Redskins,16,7,9,0,ESPN,WSH
+NFL,ATL,1989,1989,Atlanta Falcons,16,3,13,0,ESPN,ATL
+NFL,BUF,1989,1989,Buffalo Bills,16,9,7,0,ESPN,BUF
+NFL,CHI,1989,1989,Chicago Bears,16,6,10,0,ESPN,CHI
+NFL,CIN,1989,1989,Cincinnati Bengals,16,8,8,0,ESPN,CIN
+NFL,CLE,1989,1989,Cleveland Browns,16,9,6,1,ESPN,CLE
+NFL,DAL,1989,1989,Dallas Cowboys,16,1,15,0,"ESPN, corrected (StatsCrew)",DAL
+NFL,DEN,1989,1989,Denver Broncos,16,11,5,0,ESPN,DEN
+NFL,DET,1989,1989,Detroit Lions,16,7,9,0,ESPN,DET
+NFL,GB,1989,1989,Green Bay Packers,16,10,6,0,ESPN,GB
+NFL,TEN,1989,1989,Houston Oilers,16,9,7,0,ESPN,HOU
+NFL,IND,1989,1989,Indianapolis Colts,16,8,8,0,ESPN,IND
+NFL,KC,1989,1989,Kansas City Chiefs,16,8,7,1,ESPN,KC
+NFL,LV,1989,1989,Los Angeles Raiders,16,8,8,0,ESPN,LOS
+NFL,LAR,1989,1989,Los Angeles Rams,16,11,5,0,ESPN,LOS
+NFL,MIA,1989,1989,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,1989,1989,Minnesota Vikings,16,10,6,0,ESPN,MIN
+NFL,NE,1989,1989,New England Patriots,16,5,11,0,ESPN,NE
+NFL,NO,1989,1989,New Orleans Saints,16,9,7,0,ESPN,NO
+NFL,NYG,1989,1989,New York Giants,16,12,4,0,ESPN,NYG
+NFL,NYJ,1989,1989,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,PHI,1989,1989,Philadelphia Eagles,16,11,5,0,ESPN,PHI
+NFL,ARI,1989,1989,Phoenix Cardinals,16,5,11,0,ESPN,PHO
+NFL,PIT,1989,1989,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,1989,1989,San Diego Chargers,16,6,10,0,ESPN,SD
+NFL,SF,1989,1989,San Francisco 49ers,16,14,2,0,ESPN,SF
+NFL,SEA,1989,1989,Seattle Seahawks,16,7,9,0,ESPN,SEA
+NFL,TB,1989,1989,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,WSH,1989,1989,Washington Redskins,16,10,6,0,ESPN,WSH
+NFL,ATL,1990,1990,Atlanta Falcons,16,5,11,0,ESPN,ATL
+NFL,BUF,1990,1990,Buffalo Bills,16,13,3,0,ESPN,BUF
+NFL,CHI,1990,1990,Chicago Bears,16,11,5,0,ESPN,CHI
+NFL,CIN,1990,1990,Cincinnati Bengals,16,9,7,0,StatsCrew (missing from ESPN),CIN
+NFL,CLE,1990,1990,Cleveland Browns,16,3,13,0,ESPN,CLE
+NFL,DAL,1990,1990,Dallas Cowboys,16,7,9,0,ESPN,DAL
+NFL,DEN,1990,1990,Denver Broncos,16,5,11,0,ESPN,DEN
+NFL,DET,1990,1990,Detroit Lions,16,6,10,0,ESPN,DET
+NFL,GB,1990,1990,Green Bay Packers,16,6,10,0,ESPN,GB
+NFL,TEN,1990,1990,Houston Oilers,16,9,7,0,ESPN,HOU
+NFL,IND,1990,1990,Indianapolis Colts,16,7,9,0,ESPN,IND
+NFL,KC,1990,1990,Kansas City Chiefs,16,11,5,0,ESPN,KC
+NFL,LV,1990,1990,Los Angeles Raiders,16,12,4,0,ESPN,LOS
+NFL,LAR,1990,1990,Los Angeles Rams,16,5,11,0,ESPN,LOS
+NFL,MIA,1990,1990,Miami Dolphins,16,12,4,0,ESPN,MIA
+NFL,MIN,1990,1990,Minnesota Vikings,16,6,10,0,ESPN,MIN
+NFL,NE,1990,1990,New England Patriots,16,1,15,0,ESPN,NE
+NFL,NO,1990,1990,New Orleans Saints,16,8,8,0,ESPN,NO
+NFL,NYG,1990,1990,New York Giants,16,13,3,0,ESPN,NYG
+NFL,NYJ,1990,1990,New York Jets,16,6,10,0,ESPN,NYJ
+NFL,PHI,1990,1990,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,ARI,1990,1990,Phoenix Cardinals,16,5,11,0,ESPN,PHO
+NFL,PIT,1990,1990,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,1990,1990,San Diego Chargers,16,6,10,0,ESPN,SD
+NFL,SF,1990,1990,San Francisco 49ers,16,14,2,0,ESPN,SF
+NFL,SEA,1990,1990,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,TB,1990,1990,Tampa Bay Buccaneers,16,6,10,0,ESPN,TB
+NFL,WSH,1990,1990,Washington Redskins,16,10,6,0,ESPN,WSH
+NFL,ATL,1991,1991,Atlanta Falcons,16,10,6,0,ESPN,ATL
+NFL,BUF,1991,1991,Buffalo Bills,16,13,3,0,ESPN,BUF
+NFL,CHI,1991,1991,Chicago Bears,16,11,5,0,ESPN,CHI
+NFL,CIN,1991,1991,Cincinnati Bengals,16,3,13,0,ESPN,CIN
+NFL,CLE,1991,1991,Cleveland Browns,16,6,10,0,ESPN,CLE
+NFL,DAL,1991,1991,Dallas Cowboys,16,11,5,0,ESPN,DAL
+NFL,DEN,1991,1991,Denver Broncos,16,12,4,0,ESPN,DEN
+NFL,DET,1991,1991,Detroit Lions,16,12,4,0,ESPN,DET
+NFL,GB,1991,1991,Green Bay Packers,16,4,12,0,ESPN,GB
+NFL,TEN,1991,1991,Houston Oilers,16,11,5,0,ESPN,HOU
+NFL,IND,1991,1991,Indianapolis Colts,16,1,15,0,ESPN,IND
+NFL,KC,1991,1991,Kansas City Chiefs,16,10,6,0,ESPN,KC
+NFL,LV,1991,1991,Los Angeles Raiders,16,9,7,0,ESPN,LOS
+NFL,LAR,1991,1991,Los Angeles Rams,16,3,13,0,ESPN,LOS
+NFL,MIA,1991,1991,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,1991,1991,Minnesota Vikings,16,8,8,0,ESPN,MIN
+NFL,NE,1991,1991,New England Patriots,16,6,10,0,ESPN,NE
+NFL,NO,1991,1991,New Orleans Saints,16,11,5,0,ESPN,NO
+NFL,NYG,1991,1991,New York Giants,16,8,8,0,ESPN,NYG
+NFL,NYJ,1991,1991,New York Jets,16,8,8,0,ESPN,NYJ
+NFL,PHI,1991,1991,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,ARI,1991,1991,Phoenix Cardinals,16,4,12,0,ESPN,PHO
+NFL,PIT,1991,1991,Pittsburgh Steelers,16,7,9,0,ESPN,PIT
+NFL,LAC,1991,1991,San Diego Chargers,16,4,12,0,ESPN,SD
+NFL,SF,1991,1991,San Francisco 49ers,16,10,6,0,ESPN,SF
+NFL,SEA,1991,1991,Seattle Seahawks,16,7,9,0,ESPN,SEA
+NFL,TB,1991,1991,Tampa Bay Buccaneers,16,3,13,0,ESPN,TB
+NFL,WSH,1991,1991,Washington Redskins,16,14,2,0,ESPN,WSH
+NFL,ATL,1992,1992,Atlanta Falcons,16,6,10,0,ESPN,ATL
+NFL,BUF,1992,1992,Buffalo Bills,16,11,5,0,ESPN,BUF
+NFL,CHI,1992,1992,Chicago Bears,16,5,11,0,ESPN,CHI
+NFL,CIN,1992,1992,Cincinnati Bengals,16,5,11,0,ESPN,CIN
+NFL,CLE,1992,1992,Cleveland Browns,16,7,9,0,ESPN,CLE
+NFL,DAL,1992,1992,Dallas Cowboys,16,13,3,0,ESPN,DAL
+NFL,DEN,1992,1992,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,1992,1992,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,1992,1992,Green Bay Packers,16,9,7,0,ESPN,GB
+NFL,TEN,1992,1992,Houston Oilers,16,10,6,0,ESPN,HOU
+NFL,IND,1992,1992,Indianapolis Colts,16,9,7,0,ESPN,IND
+NFL,KC,1992,1992,Kansas City Chiefs,16,10,6,0,ESPN,KC
+NFL,LV,1992,1992,Los Angeles Raiders,16,7,9,0,ESPN,LOS
+NFL,LAR,1992,1992,Los Angeles Rams,16,6,10,0,ESPN,LOS
+NFL,MIA,1992,1992,Miami Dolphins,16,11,5,0,ESPN,MIA
+NFL,MIN,1992,1992,Minnesota Vikings,16,11,5,0,ESPN,MIN
+NFL,NE,1992,1992,New England Patriots,16,2,14,0,ESPN,NE
+NFL,NO,1992,1992,New Orleans Saints,16,12,4,0,ESPN,NO
+NFL,NYG,1992,1992,New York Giants,16,6,10,0,ESPN,NYG
+NFL,NYJ,1992,1992,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,PHI,1992,1992,Philadelphia Eagles,16,11,5,0,ESPN,PHI
+NFL,ARI,1992,1992,Phoenix Cardinals,16,4,12,0,ESPN,PHO
+NFL,PIT,1992,1992,Pittsburgh Steelers,16,11,5,0,ESPN,PIT
+NFL,LAC,1992,1992,San Diego Chargers,16,11,5,0,ESPN,SD
+NFL,SF,1992,1992,San Francisco 49ers,16,14,2,0,ESPN,SF
+NFL,SEA,1992,1992,Seattle Seahawks,16,2,14,0,ESPN,SEA
+NFL,TB,1992,1992,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,WSH,1992,1992,Washington Redskins,16,9,7,0,ESPN,WSH
+NFL,ATL,1993,1993,Atlanta Falcons,16,6,10,0,ESPN,ATL
+NFL,BUF,1993,1993,Buffalo Bills,16,12,4,0,ESPN,BUF
+NFL,CHI,1993,1993,Chicago Bears,16,7,9,0,ESPN,CHI
+NFL,CIN,1993,1993,Cincinnati Bengals,16,3,13,0,ESPN,CIN
+NFL,CLE,1993,1993,Cleveland Browns,16,7,9,0,ESPN,CLE
+NFL,DAL,1993,1993,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,1993,1993,Denver Broncos,16,9,7,0,ESPN,DEN
+NFL,DET,1993,1993,Detroit Lions,16,10,6,0,ESPN,DET
+NFL,GB,1993,1993,Green Bay Packers,16,9,7,0,ESPN,GB
+NFL,TEN,1993,1993,Houston Oilers,16,12,4,0,ESPN,HOU
+NFL,IND,1993,1993,Indianapolis Colts,16,4,12,0,ESPN,IND
+NFL,KC,1993,1993,Kansas City Chiefs,16,11,5,0,ESPN,KC
+NFL,LV,1993,1993,Los Angeles Raiders,16,10,6,0,ESPN,LOS
+NFL,LAR,1993,1993,Los Angeles Rams,16,5,11,0,ESPN,LOS
+NFL,MIA,1993,1993,Miami Dolphins,16,9,7,0,ESPN,MIA
+NFL,MIN,1993,1993,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,1993,1993,New England Patriots,16,5,11,0,ESPN,NE
+NFL,NO,1993,1993,New Orleans Saints,16,8,8,0,ESPN,NO
+NFL,NYG,1993,1993,New York Giants,16,11,5,0,ESPN,NYG
+NFL,NYJ,1993,1993,New York Jets,16,8,8,0,ESPN,NYJ
+NFL,PHI,1993,1993,Philadelphia Eagles,16,8,8,0,ESPN,PHI
+NFL,ARI,1993,1993,Phoenix Cardinals,16,7,9,0,ESPN,PHO
+NFL,PIT,1993,1993,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,1993,1993,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,1993,1993,San Francisco 49ers,16,10,6,0,ESPN,SF
+NFL,SEA,1993,1993,Seattle Seahawks,16,6,10,0,ESPN,SEA
+NFL,TB,1993,1993,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,WSH,1993,1993,Washington Redskins,16,4,12,0,ESPN,WSH
+NFL,ARI,1994,1994,Arizona Cardinals,16,8,8,0,ESPN,ARI
+NFL,ATL,1994,1994,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,BUF,1994,1994,Buffalo Bills,16,7,9,0,ESPN,BUF
+NFL,CHI,1994,1994,Chicago Bears,16,9,7,0,ESPN,CHI
+NFL,CIN,1994,1994,Cincinnati Bengals,16,3,13,0,ESPN,CIN
+NFL,CLE,1994,1994,Cleveland Browns,16,11,5,0,ESPN,CLE
+NFL,DAL,1994,1994,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,1994,1994,Denver Broncos,16,7,9,0,ESPN,DEN
+NFL,DET,1994,1994,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,1994,1994,Green Bay Packers,16,9,7,0,ESPN,GB
+NFL,TEN,1994,1994,Houston Oilers,16,2,14,0,ESPN,HOU
+NFL,IND,1994,1994,Indianapolis Colts,16,8,8,0,ESPN,IND
+NFL,KC,1994,1994,Kansas City Chiefs,16,9,7,0,ESPN,KC
+NFL,LV,1994,1994,Los Angeles Raiders,16,9,7,0,ESPN,LOS
+NFL,LAR,1994,1994,Los Angeles Rams,16,4,12,0,ESPN,LOS
+NFL,MIA,1994,1994,Miami Dolphins,16,10,6,0,ESPN,MIA
+NFL,MIN,1994,1994,Minnesota Vikings,16,10,6,0,ESPN,MIN
+NFL,NE,1994,1994,New England Patriots,16,10,6,0,ESPN,NE
+NFL,NO,1994,1994,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,1994,1994,New York Giants,16,9,7,0,ESPN,NYG
+NFL,NYJ,1994,1994,New York Jets,16,6,10,0,ESPN,NYJ
+NFL,PHI,1994,1994,Philadelphia Eagles,16,7,9,0,ESPN,PHI
+NFL,PIT,1994,1994,Pittsburgh Steelers,16,12,4,0,ESPN,PIT
+NFL,LAC,1994,1994,San Diego Chargers,16,11,5,0,ESPN,SD
+NFL,SF,1994,1994,San Francisco 49ers,16,13,3,0,ESPN,SF
+NFL,SEA,1994,1994,Seattle Seahawks,16,6,10,0,ESPN,SEA
+NFL,TB,1994,1994,Tampa Bay Buccaneers,16,6,10,0,ESPN,TB
+NFL,WSH,1994,1994,Washington Redskins,16,3,13,0,ESPN,WSH
+NFL,ARI,1995,1995,Arizona Cardinals,16,4,12,0,ESPN,ARI
+NFL,ATL,1995,1995,Atlanta Falcons,16,9,7,0,ESPN,ATL
+NFL,BUF,1995,1995,Buffalo Bills,16,10,6,0,ESPN,BUF
+NFL,CAR,1995,1995,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,1995,1995,Chicago Bears,16,9,7,0,ESPN,CHI
+NFL,CIN,1995,1995,Cincinnati Bengals,16,7,9,0,ESPN,CIN
+NFL,CLE,1995,1995,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,1995,1995,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,1995,1995,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,1995,1995,Detroit Lions,16,10,6,0,ESPN,DET
+NFL,GB,1995,1995,Green Bay Packers,16,11,5,0,ESPN,GB
+NFL,TEN,1995,1995,Houston Oilers,16,7,9,0,ESPN,HOU
+NFL,IND,1995,1995,Indianapolis Colts,16,9,7,0,ESPN,IND
+NFL,JAX,1995,1995,Jacksonville Jaguars,16,4,12,0,ESPN,JAX
+NFL,KC,1995,1995,Kansas City Chiefs,16,13,3,0,ESPN,KC
+NFL,MIA,1995,1995,Miami Dolphins,16,9,7,0,ESPN,MIA
+NFL,MIN,1995,1995,Minnesota Vikings,16,8,8,0,ESPN,MIN
+NFL,NE,1995,1995,New England Patriots,16,6,10,0,ESPN,NE
+NFL,NO,1995,1995,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,1995,1995,New York Giants,16,5,11,0,ESPN,NYG
+NFL,NYJ,1995,1995,New York Jets,16,3,13,0,ESPN,NYJ
+NFL,LV,1995,1995,Oakland Raiders,16,8,8,0,ESPN,OAK
+NFL,PHI,1995,1995,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,1995,1995,Pittsburgh Steelers,16,11,5,0,ESPN,PIT
+NFL,LAC,1995,1995,San Diego Chargers,16,9,7,0,ESPN,SD
+NFL,SF,1995,1995,San Francisco 49ers,16,11,5,0,ESPN,SF
+NFL,SEA,1995,1995,Seattle Seahawks,16,8,8,0,ESPN,SEA
+NFL,LAR,1995,1995,St. Louis Rams,16,7,9,0,ESPN,STL
+NFL,TB,1995,1995,Tampa Bay Buccaneers,16,7,9,0,ESPN,TB
+NFL,WSH,1995,1995,Washington Redskins,16,6,10,0,ESPN,WSH
+NFL,ARI,1996,1996,Arizona Cardinals,16,7,9,0,ESPN,ARI
+NFL,ATL,1996,1996,Atlanta Falcons,16,3,13,0,ESPN,ATL
+NFL,BAL,1996,1996,Baltimore Ravens,16,4,12,0,ESPN,BAL
+NFL,BUF,1996,1996,Buffalo Bills,16,10,6,0,ESPN,BUF
+NFL,CAR,1996,1996,Carolina Panthers,16,12,4,0,ESPN,CAR
+NFL,CHI,1996,1996,Chicago Bears,16,7,9,0,ESPN,CHI
+NFL,CIN,1996,1996,Cincinnati Bengals,16,8,8,0,ESPN,CIN
+NFL,DAL,1996,1996,Dallas Cowboys,16,10,6,0,ESPN,DAL
+NFL,DEN,1996,1996,Denver Broncos,16,13,3,0,ESPN,DEN
+NFL,DET,1996,1996,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,1996,1996,Green Bay Packers,16,13,3,0,ESPN,GB
+NFL,TEN,1996,1996,Houston Oilers,16,8,8,0,ESPN,HOU
+NFL,IND,1996,1996,Indianapolis Colts,16,9,7,0,ESPN,IND
+NFL,JAX,1996,1996,Jacksonville Jaguars,16,9,7,0,ESPN,JAX
+NFL,KC,1996,1996,Kansas City Chiefs,16,9,7,0,ESPN,KC
+NFL,MIA,1996,1996,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,1996,1996,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,1996,1996,New England Patriots,16,11,5,0,ESPN,NE
+NFL,NO,1996,1996,New Orleans Saints,16,3,13,0,ESPN,NO
+NFL,NYG,1996,1996,New York Giants,16,6,10,0,ESPN,NYG
+NFL,NYJ,1996,1996,New York Jets,16,1,15,0,ESPN,NYJ
+NFL,LV,1996,1996,Oakland Raiders,16,7,9,0,ESPN,OAK
+NFL,PHI,1996,1996,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,1996,1996,Pittsburgh Steelers,16,10,6,0,ESPN,PIT
+NFL,LAC,1996,1996,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,1996,1996,San Francisco 49ers,16,12,4,0,ESPN,SF
+NFL,SEA,1996,1996,Seattle Seahawks,16,7,9,0,ESPN,SEA
+NFL,LAR,1996,1996,St. Louis Rams,16,6,10,0,ESPN,STL
+NFL,TB,1996,1996,Tampa Bay Buccaneers,16,6,10,0,ESPN,TB
+NFL,WSH,1996,1996,Washington Redskins,16,9,7,0,ESPN,WSH
+NFL,ARI,1997,1997,Arizona Cardinals,16,4,12,0,ESPN,ARI
+NFL,ATL,1997,1997,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,BAL,1997,1997,Baltimore Ravens,16,6,9,1,ESPN,BAL
+NFL,BUF,1997,1997,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,1997,1997,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,1997,1997,Chicago Bears,16,4,12,0,ESPN,CHI
+NFL,CIN,1997,1997,Cincinnati Bengals,16,7,9,0,ESPN,CIN
+NFL,DAL,1997,1997,Dallas Cowboys,16,6,10,0,ESPN,DAL
+NFL,DEN,1997,1997,Denver Broncos,16,12,4,0,ESPN,DEN
+NFL,DET,1997,1997,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,1997,1997,Green Bay Packers,16,13,3,0,ESPN,GB
+NFL,IND,1997,1997,Indianapolis Colts,16,3,13,0,ESPN,IND
+NFL,JAX,1997,1997,Jacksonville Jaguars,16,11,5,0,ESPN,JAX
+NFL,KC,1997,1997,Kansas City Chiefs,16,13,3,0,ESPN,KC
+NFL,MIA,1997,1997,Miami Dolphins,16,9,7,0,ESPN,MIA
+NFL,MIN,1997,1997,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,1997,1997,New England Patriots,16,10,6,0,ESPN,NE
+NFL,NO,1997,1997,New Orleans Saints,16,6,10,0,ESPN,NO
+NFL,NYG,1997,1997,New York Giants,16,10,5,1,ESPN,NYG
+NFL,NYJ,1997,1997,New York Jets,16,9,7,0,ESPN,NYJ
+NFL,LV,1997,1997,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,1997,1997,Philadelphia Eagles,16,6,9,1,ESPN,PHI
+NFL,PIT,1997,1997,Pittsburgh Steelers,16,11,5,0,"ESPN, corrected (StatsCrew)",PIT
+NFL,LAC,1997,1997,San Diego Chargers,16,4,12,0,ESPN,SD
+NFL,SF,1997,1997,San Francisco 49ers,16,13,3,0,ESPN,SF
+NFL,SEA,1997,1997,Seattle Seahawks,16,8,8,0,ESPN,SEA
+NFL,LAR,1997,1997,St. Louis Rams,16,5,11,0,ESPN,STL
+NFL,TB,1997,1997,Tampa Bay Buccaneers,16,10,6,0,ESPN,TB
+NFL,TEN,1997,1997,Tennessee Oilers,16,8,8,0,ESPN,TEN
+NFL,WSH,1997,1997,Washington Redskins,16,8,7,1,"ESPN, corrected (StatsCrew)",WSH
+NFL,ARI,1998,1998,Arizona Cardinals,16,9,7,0,ESPN,ARI
+NFL,ATL,1998,1998,Atlanta Falcons,16,14,2,0,ESPN,ATL
+NFL,BAL,1998,1998,Baltimore Ravens,16,6,10,0,ESPN,BAL
+NFL,BUF,1998,1998,Buffalo Bills,16,10,6,0,ESPN,BUF
+NFL,CAR,1998,1998,Carolina Panthers,16,4,12,0,ESPN,CAR
+NFL,CHI,1998,1998,Chicago Bears,16,4,12,0,ESPN,CHI
+NFL,CIN,1998,1998,Cincinnati Bengals,16,3,13,0,ESPN,CIN
+NFL,DAL,1998,1998,Dallas Cowboys,16,10,6,0,ESPN,DAL
+NFL,DEN,1998,1998,Denver Broncos,16,14,2,0,ESPN,DEN
+NFL,DET,1998,1998,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,1998,1998,Green Bay Packers,16,11,5,0,ESPN,GB
+NFL,IND,1998,1998,Indianapolis Colts,16,3,13,0,ESPN,IND
+NFL,JAX,1998,1998,Jacksonville Jaguars,16,11,5,0,ESPN,JAX
+NFL,KC,1998,1998,Kansas City Chiefs,16,7,9,0,ESPN,KC
+NFL,MIA,1998,1998,Miami Dolphins,16,10,6,0,ESPN,MIA
+NFL,MIN,1998,1998,Minnesota Vikings,16,15,1,0,ESPN,MIN
+NFL,NE,1998,1998,New England Patriots,16,9,7,0,ESPN,NE
+NFL,NO,1998,1998,New Orleans Saints,16,6,10,0,ESPN,NO
+NFL,NYG,1998,1998,New York Giants,16,8,8,0,ESPN,NYG
+NFL,NYJ,1998,1998,New York Jets,16,12,4,0,ESPN,NYJ
+NFL,LV,1998,1998,Oakland Raiders,16,8,8,0,ESPN,OAK
+NFL,PHI,1998,1998,Philadelphia Eagles,16,3,13,0,ESPN,PHI
+NFL,PIT,1998,1998,Pittsburgh Steelers,16,7,9,0,ESPN,PIT
+NFL,LAC,1998,1998,San Diego Chargers,16,5,11,0,ESPN,SD
+NFL,SF,1998,1998,San Francisco 49ers,16,12,4,0,ESPN,SF
+NFL,SEA,1998,1998,Seattle Seahawks,16,8,8,0,ESPN,SEA
+NFL,LAR,1998,1998,St. Louis Rams,16,4,12,0,ESPN,STL
+NFL,TB,1998,1998,Tampa Bay Buccaneers,16,8,8,0,ESPN,TB
+NFL,TEN,1998,1998,Tennessee Oilers,16,8,8,0,ESPN,TEN
+NFL,WSH,1998,1998,Washington Redskins,16,6,10,0,ESPN,WSH
+NFL,ARI,1999,1999,Arizona Cardinals,16,6,10,0,ESPN,ARI
+NFL,ATL,1999,1999,Atlanta Falcons,16,5,11,0,ESPN,ATL
+NFL,BAL,1999,1999,Baltimore Ravens,16,8,8,0,ESPN,BAL
+NFL,BUF,1999,1999,Buffalo Bills,16,11,5,0,ESPN,BUF
+NFL,CAR,1999,1999,Carolina Panthers,16,8,8,0,ESPN,CAR
+NFL,CHI,1999,1999,Chicago Bears,16,6,10,0,ESPN,CHI
+NFL,CIN,1999,1999,Cincinnati Bengals,16,4,12,0,ESPN,CIN
+NFL,CLE,1999,1999,Cleveland Browns,16,2,14,0,ESPN,CLE
+NFL,DAL,1999,1999,Dallas Cowboys,16,8,8,0,ESPN,DAL
+NFL,DEN,1999,1999,Denver Broncos,16,6,10,0,ESPN,DEN
+NFL,DET,1999,1999,Detroit Lions,16,8,8,0,ESPN,DET
+NFL,GB,1999,1999,Green Bay Packers,16,8,8,0,ESPN,GB
+NFL,IND,1999,1999,Indianapolis Colts,16,13,3,0,ESPN,IND
+NFL,JAX,1999,1999,Jacksonville Jaguars,16,14,2,0,ESPN,JAX
+NFL,KC,1999,1999,Kansas City Chiefs,16,9,7,0,ESPN,KC
+NFL,MIA,1999,1999,Miami Dolphins,16,9,7,0,ESPN,MIA
+NFL,MIN,1999,1999,Minnesota Vikings,16,10,6,0,ESPN,MIN
+NFL,NE,1999,1999,New England Patriots,16,8,8,0,ESPN,NE
+NFL,NO,1999,1999,New Orleans Saints,16,3,13,0,ESPN,NO
+NFL,NYG,1999,1999,New York Giants,16,7,9,0,ESPN,NYG
+NFL,NYJ,1999,1999,New York Jets,16,8,8,0,ESPN,NYJ
+NFL,LV,1999,1999,Oakland Raiders,16,8,8,0,ESPN,OAK
+NFL,PHI,1999,1999,Philadelphia Eagles,16,5,11,0,ESPN,PHI
+NFL,PIT,1999,1999,Pittsburgh Steelers,16,6,10,0,ESPN,PIT
+NFL,LAC,1999,1999,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,1999,1999,San Francisco 49ers,16,4,12,0,ESPN,SF
+NFL,SEA,1999,1999,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,LAR,1999,1999,St. Louis Rams,16,13,3,0,ESPN,STL
+NFL,TB,1999,1999,Tampa Bay Buccaneers,16,11,5,0,ESPN,TB
+NFL,TEN,1999,1999,Tennessee Titans,16,13,3,0,ESPN,TEN
+NFL,WSH,1999,1999,Washington Redskins,16,10,6,0,ESPN,WSH
+NFL,ARI,2000,2000,Arizona Cardinals,16,3,13,0,ESPN,ARI
+NFL,ATL,2000,2000,Atlanta Falcons,16,4,12,0,ESPN,ATL
+NFL,BAL,2000,2000,Baltimore Ravens,16,12,4,0,ESPN,BAL
+NFL,BUF,2000,2000,Buffalo Bills,16,8,8,0,ESPN,BUF
+NFL,CAR,2000,2000,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,2000,2000,Chicago Bears,16,5,11,0,ESPN,CHI
+NFL,CIN,2000,2000,Cincinnati Bengals,16,4,12,0,ESPN,CIN
+NFL,CLE,2000,2000,Cleveland Browns,16,3,13,0,ESPN,CLE
+NFL,DAL,2000,2000,Dallas Cowboys,16,5,11,0,ESPN,DAL
+NFL,DEN,2000,2000,Denver Broncos,16,11,5,0,ESPN,DEN
+NFL,DET,2000,2000,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,2000,2000,Green Bay Packers,16,9,7,0,ESPN,GB
+NFL,IND,2000,2000,Indianapolis Colts,16,10,6,0,ESPN,IND
+NFL,JAX,2000,2000,Jacksonville Jaguars,16,7,9,0,ESPN,JAX
+NFL,KC,2000,2000,Kansas City Chiefs,16,7,9,0,ESPN,KC
+NFL,MIA,2000,2000,Miami Dolphins,16,11,5,0,ESPN,MIA
+NFL,MIN,2000,2000,Minnesota Vikings,16,11,5,0,ESPN,MIN
+NFL,NE,2000,2000,New England Patriots,16,5,11,0,ESPN,NE
+NFL,NO,2000,2000,New Orleans Saints,16,10,6,0,ESPN,NO
+NFL,NYG,2000,2000,New York Giants,16,12,4,0,ESPN,NYG
+NFL,NYJ,2000,2000,New York Jets,16,9,7,0,ESPN,NYJ
+NFL,LV,2000,2000,Oakland Raiders,16,12,4,0,ESPN,OAK
+NFL,PHI,2000,2000,Philadelphia Eagles,16,11,5,0,ESPN,PHI
+NFL,PIT,2000,2000,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,2000,2000,San Diego Chargers,16,1,15,0,ESPN,SD
+NFL,SF,2000,2000,San Francisco 49ers,16,6,10,0,ESPN,SF
+NFL,SEA,2000,2000,Seattle Seahawks,16,6,10,0,ESPN,SEA
+NFL,LAR,2000,2000,St. Louis Rams,16,10,6,0,ESPN,STL
+NFL,TB,2000,2000,Tampa Bay Buccaneers,16,10,6,0,ESPN,TB
+NFL,TEN,2000,2000,Tennessee Titans,16,13,3,0,ESPN,TEN
+NFL,WSH,2000,2000,Washington Redskins,16,8,8,0,ESPN,WSH
+NFL,ARI,2001,2001,Arizona Cardinals,16,7,9,0,ESPN,ARI
+NFL,ATL,2001,2001,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,BAL,2001,2001,Baltimore Ravens,16,10,6,0,ESPN,BAL
+NFL,BUF,2001,2001,Buffalo Bills,16,3,13,0,ESPN,BUF
+NFL,CAR,2001,2001,Carolina Panthers,16,1,15,0,ESPN,CAR
+NFL,CHI,2001,2001,Chicago Bears,16,13,3,0,ESPN,CHI
+NFL,CIN,2001,2001,Cincinnati Bengals,16,6,10,0,ESPN,CIN
+NFL,CLE,2001,2001,Cleveland Browns,16,7,9,0,ESPN,CLE
+NFL,DAL,2001,2001,Dallas Cowboys,16,5,11,0,ESPN,DAL
+NFL,DEN,2001,2001,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,2001,2001,Detroit Lions,16,2,14,0,ESPN,DET
+NFL,GB,2001,2001,Green Bay Packers,16,12,4,0,ESPN,GB
+NFL,IND,2001,2001,Indianapolis Colts,16,6,10,0,ESPN,IND
+NFL,JAX,2001,2001,Jacksonville Jaguars,16,6,10,0,ESPN,JAX
+NFL,KC,2001,2001,Kansas City Chiefs,16,6,10,0,ESPN,KC
+NFL,MIA,2001,2001,Miami Dolphins,16,11,5,0,ESPN,MIA
+NFL,MIN,2001,2001,Minnesota Vikings,16,5,11,0,ESPN,MIN
+NFL,NE,2001,2001,New England Patriots,16,11,5,0,ESPN,NE
+NFL,NO,2001,2001,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,2001,2001,New York Giants,16,7,9,0,ESPN,NYG
+NFL,NYJ,2001,2001,New York Jets,16,10,6,0,ESPN,NYJ
+NFL,LV,2001,2001,Oakland Raiders,16,10,6,0,ESPN,OAK
+NFL,PHI,2001,2001,Philadelphia Eagles,16,11,5,0,ESPN,PHI
+NFL,PIT,2001,2001,Pittsburgh Steelers,16,13,3,0,ESPN,PIT
+NFL,LAC,2001,2001,San Diego Chargers,16,5,11,0,ESPN,SD
+NFL,SF,2001,2001,San Francisco 49ers,16,12,4,0,ESPN,SF
+NFL,SEA,2001,2001,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,LAR,2001,2001,St. Louis Rams,16,14,2,0,ESPN,STL
+NFL,TB,2001,2001,Tampa Bay Buccaneers,16,9,7,0,ESPN,TB
+NFL,TEN,2001,2001,Tennessee Titans,16,7,9,0,ESPN,TEN
+NFL,WSH,2001,2001,Washington Redskins,16,8,8,0,ESPN,WSH
+NFL,ARI,2002,2002,Arizona Cardinals,16,5,11,0,ESPN,ARI
+NFL,ATL,2002,2002,Atlanta Falcons,16,9,6,1,ESPN,ATL
+NFL,BAL,2002,2002,Baltimore Ravens,16,7,9,0,ESPN,BAL
+NFL,BUF,2002,2002,Buffalo Bills,16,8,8,0,ESPN,BUF
+NFL,CAR,2002,2002,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,2002,2002,Chicago Bears,16,4,12,0,ESPN,CHI
+NFL,CIN,2002,2002,Cincinnati Bengals,16,2,14,0,ESPN,CIN
+NFL,CLE,2002,2002,Cleveland Browns,16,9,7,0,ESPN,CLE
+NFL,DAL,2002,2002,Dallas Cowboys,16,5,11,0,ESPN,DAL
+NFL,DEN,2002,2002,Denver Broncos,16,9,7,0,ESPN,DEN
+NFL,DET,2002,2002,Detroit Lions,16,3,13,0,ESPN,DET
+NFL,GB,2002,2002,Green Bay Packers,16,12,4,0,ESPN,GB
+NFL,HOU,2002,2002,Houston Texans,16,4,12,0,ESPN,HOU
+NFL,IND,2002,2002,Indianapolis Colts,16,10,6,0,ESPN,IND
+NFL,JAX,2002,2002,Jacksonville Jaguars,16,6,10,0,ESPN,JAX
+NFL,KC,2002,2002,Kansas City Chiefs,16,8,8,0,ESPN,KC
+NFL,MIA,2002,2002,Miami Dolphins,16,9,7,0,ESPN,MIA
+NFL,MIN,2002,2002,Minnesota Vikings,16,6,10,0,ESPN,MIN
+NFL,NE,2002,2002,New England Patriots,16,9,7,0,ESPN,NE
+NFL,NO,2002,2002,New Orleans Saints,16,9,7,0,ESPN,NO
+NFL,NYG,2002,2002,New York Giants,16,10,6,0,ESPN,NYG
+NFL,NYJ,2002,2002,New York Jets,16,9,7,0,ESPN,NYJ
+NFL,LV,2002,2002,Oakland Raiders,16,11,5,0,ESPN,OAK
+NFL,PHI,2002,2002,Philadelphia Eagles,16,12,4,0,ESPN,PHI
+NFL,PIT,2002,2002,Pittsburgh Steelers,16,10,5,1,ESPN,PIT
+NFL,LAC,2002,2002,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,2002,2002,San Francisco 49ers,16,10,6,0,ESPN,SF
+NFL,SEA,2002,2002,Seattle Seahawks,16,7,9,0,ESPN,SEA
+NFL,LAR,2002,2002,St. Louis Rams,16,7,9,0,ESPN,STL
+NFL,TB,2002,2002,Tampa Bay Buccaneers,16,12,4,0,ESPN,TB
+NFL,TEN,2002,2002,Tennessee Titans,16,11,5,0,ESPN,TEN
+NFL,WSH,2002,2002,Washington Redskins,16,7,9,0,ESPN,WSH
+NFL,ARI,2003,2003,Arizona Cardinals,16,4,12,0,ESPN,ARI
+NFL,ATL,2003,2003,Atlanta Falcons,16,5,11,0,ESPN,ATL
+NFL,BAL,2003,2003,Baltimore Ravens,16,10,6,0,ESPN,BAL
+NFL,BUF,2003,2003,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,2003,2003,Carolina Panthers,16,11,5,0,ESPN,CAR
+NFL,CHI,2003,2003,Chicago Bears,16,7,9,0,ESPN,CHI
+NFL,CIN,2003,2003,Cincinnati Bengals,16,8,8,0,ESPN,CIN
+NFL,CLE,2003,2003,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,2003,2003,Dallas Cowboys,16,10,6,0,ESPN,DAL
+NFL,DEN,2003,2003,Denver Broncos,16,10,6,0,ESPN,DEN
+NFL,DET,2003,2003,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,2003,2003,Green Bay Packers,16,10,6,0,ESPN,GB
+NFL,HOU,2003,2003,Houston Texans,16,5,11,0,ESPN,HOU
+NFL,IND,2003,2003,Indianapolis Colts,16,12,4,0,ESPN,IND
+NFL,JAX,2003,2003,Jacksonville Jaguars,16,5,11,0,ESPN,JAX
+NFL,KC,2003,2003,Kansas City Chiefs,16,13,3,0,ESPN,KC
+NFL,MIA,2003,2003,Miami Dolphins,16,10,6,0,ESPN,MIA
+NFL,MIN,2003,2003,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,2003,2003,New England Patriots,16,14,2,0,ESPN,NE
+NFL,NO,2003,2003,New Orleans Saints,16,8,8,0,ESPN,NO
+NFL,NYG,2003,2003,New York Giants,16,4,12,0,ESPN,NYG
+NFL,NYJ,2003,2003,New York Jets,16,6,10,0,ESPN,NYJ
+NFL,LV,2003,2003,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,2003,2003,Philadelphia Eagles,16,12,4,0,ESPN,PHI
+NFL,PIT,2003,2003,Pittsburgh Steelers,16,6,10,0,ESPN,PIT
+NFL,LAC,2003,2003,San Diego Chargers,16,4,12,0,ESPN,SD
+NFL,SF,2003,2003,San Francisco 49ers,16,7,9,0,ESPN,SF
+NFL,SEA,2003,2003,Seattle Seahawks,16,10,6,0,ESPN,SEA
+NFL,LAR,2003,2003,St. Louis Rams,16,12,4,0,ESPN,STL
+NFL,TB,2003,2003,Tampa Bay Buccaneers,16,7,9,0,ESPN,TB
+NFL,TEN,2003,2003,Tennessee Titans,16,12,4,0,ESPN,TEN
+NFL,WSH,2003,2003,Washington Redskins,16,5,11,0,ESPN,WSH
+NFL,ARI,2004,2004,Arizona Cardinals,16,6,10,0,ESPN,ARI
+NFL,ATL,2004,2004,Atlanta Falcons,16,11,5,0,ESPN,ATL
+NFL,BAL,2004,2004,Baltimore Ravens,16,9,7,0,ESPN,BAL
+NFL,BUF,2004,2004,Buffalo Bills,16,9,7,0,ESPN,BUF
+NFL,CAR,2004,2004,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,2004,2004,Chicago Bears,16,5,11,0,ESPN,CHI
+NFL,CIN,2004,2004,Cincinnati Bengals,16,8,8,0,ESPN,CIN
+NFL,CLE,2004,2004,Cleveland Browns,16,4,12,0,ESPN,CLE
+NFL,DAL,2004,2004,Dallas Cowboys,16,6,10,0,ESPN,DAL
+NFL,DEN,2004,2004,Denver Broncos,16,10,6,0,ESPN,DEN
+NFL,DET,2004,2004,Detroit Lions,16,6,10,0,ESPN,DET
+NFL,GB,2004,2004,Green Bay Packers,16,10,6,0,ESPN,GB
+NFL,HOU,2004,2004,Houston Texans,16,7,9,0,ESPN,HOU
+NFL,IND,2004,2004,Indianapolis Colts,16,12,4,0,ESPN,IND
+NFL,JAX,2004,2004,Jacksonville Jaguars,16,9,7,0,ESPN,JAX
+NFL,KC,2004,2004,Kansas City Chiefs,16,7,9,0,ESPN,KC
+NFL,MIA,2004,2004,Miami Dolphins,16,4,12,0,ESPN,MIA
+NFL,MIN,2004,2004,Minnesota Vikings,16,8,8,0,ESPN,MIN
+NFL,NE,2004,2004,New England Patriots,16,14,2,0,ESPN,NE
+NFL,NO,2004,2004,New Orleans Saints,16,8,8,0,ESPN,NO
+NFL,NYG,2004,2004,New York Giants,16,6,10,0,ESPN,NYG
+NFL,NYJ,2004,2004,New York Jets,16,10,6,0,ESPN,NYJ
+NFL,LV,2004,2004,Oakland Raiders,16,5,11,0,ESPN,OAK
+NFL,PHI,2004,2004,Philadelphia Eagles,16,13,3,0,ESPN,PHI
+NFL,PIT,2004,2004,Pittsburgh Steelers,16,15,1,0,ESPN,PIT
+NFL,LAC,2004,2004,San Diego Chargers,16,12,4,0,ESPN,SD
+NFL,SF,2004,2004,San Francisco 49ers,16,2,14,0,ESPN,SF
+NFL,SEA,2004,2004,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,LAR,2004,2004,St. Louis Rams,16,8,8,0,ESPN,STL
+NFL,TB,2004,2004,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,TEN,2004,2004,Tennessee Titans,16,5,11,0,ESPN,TEN
+NFL,WSH,2004,2004,Washington Redskins,16,6,10,0,ESPN,WSH
+NFL,ARI,2005,2005,Arizona Cardinals,16,5,11,0,ESPN,ARI
+NFL,ATL,2005,2005,Atlanta Falcons,16,8,8,0,ESPN,ATL
+NFL,BAL,2005,2005,Baltimore Ravens,16,6,10,0,ESPN,BAL
+NFL,BUF,2005,2005,Buffalo Bills,16,5,11,0,ESPN,BUF
+NFL,CAR,2005,2005,Carolina Panthers,16,11,5,0,ESPN,CAR
+NFL,CHI,2005,2005,Chicago Bears,16,11,5,0,ESPN,CHI
+NFL,CIN,2005,2005,Cincinnati Bengals,16,11,5,0,ESPN,CIN
+NFL,CLE,2005,2005,Cleveland Browns,16,6,10,0,ESPN,CLE
+NFL,DAL,2005,2005,Dallas Cowboys,16,9,7,0,ESPN,DAL
+NFL,DEN,2005,2005,Denver Broncos,16,13,3,0,ESPN,DEN
+NFL,DET,2005,2005,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,2005,2005,Green Bay Packers,16,4,12,0,ESPN,GB
+NFL,HOU,2005,2005,Houston Texans,16,2,14,0,ESPN,HOU
+NFL,IND,2005,2005,Indianapolis Colts,16,14,2,0,ESPN,IND
+NFL,JAX,2005,2005,Jacksonville Jaguars,16,12,4,0,ESPN,JAX
+NFL,KC,2005,2005,Kansas City Chiefs,16,10,6,0,ESPN,KC
+NFL,MIA,2005,2005,Miami Dolphins,16,9,7,0,ESPN,MIA
+NFL,MIN,2005,2005,Minnesota Vikings,16,9,7,0,ESPN,MIN
+NFL,NE,2005,2005,New England Patriots,16,10,6,0,ESPN,NE
+NFL,NO,2005,2005,New Orleans Saints,16,3,13,0,ESPN,NO
+NFL,NYG,2005,2005,New York Giants,16,11,5,0,ESPN,NYG
+NFL,NYJ,2005,2005,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,LV,2005,2005,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,2005,2005,Philadelphia Eagles,16,6,10,0,ESPN,PHI
+NFL,PIT,2005,2005,Pittsburgh Steelers,16,11,5,0,ESPN,PIT
+NFL,LAC,2005,2005,San Diego Chargers,16,9,7,0,ESPN,SD
+NFL,SF,2005,2005,San Francisco 49ers,16,4,12,0,ESPN,SF
+NFL,SEA,2005,2005,Seattle Seahawks,16,13,3,0,ESPN,SEA
+NFL,LAR,2005,2005,St. Louis Rams,16,6,10,0,ESPN,STL
+NFL,TB,2005,2005,Tampa Bay Buccaneers,16,11,5,0,ESPN,TB
+NFL,TEN,2005,2005,Tennessee Titans,16,4,12,0,ESPN,TEN
+NFL,WSH,2005,2005,Washington Redskins,16,10,6,0,ESPN,WSH
+NFL,ARI,2006,2006,Arizona Cardinals,16,5,11,0,ESPN,ARI
+NFL,ATL,2006,2006,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,BAL,2006,2006,Baltimore Ravens,16,13,3,0,ESPN,BAL
+NFL,BUF,2006,2006,Buffalo Bills,16,7,9,0,ESPN,BUF
+NFL,CAR,2006,2006,Carolina Panthers,16,8,8,0,ESPN,CAR
+NFL,CHI,2006,2006,Chicago Bears,16,13,3,0,ESPN,CHI
+NFL,CIN,2006,2006,Cincinnati Bengals,16,8,8,0,ESPN,CIN
+NFL,CLE,2006,2006,Cleveland Browns,16,4,12,0,ESPN,CLE
+NFL,DAL,2006,2006,Dallas Cowboys,16,9,7,0,ESPN,DAL
+NFL,DEN,2006,2006,Denver Broncos,16,9,7,0,ESPN,DEN
+NFL,DET,2006,2006,Detroit Lions,16,3,13,0,ESPN,DET
+NFL,GB,2006,2006,Green Bay Packers,16,8,8,0,ESPN,GB
+NFL,HOU,2006,2006,Houston Texans,16,6,10,0,ESPN,HOU
+NFL,IND,2006,2006,Indianapolis Colts,16,12,4,0,ESPN,IND
+NFL,JAX,2006,2006,Jacksonville Jaguars,16,8,8,0,ESPN,JAX
+NFL,KC,2006,2006,Kansas City Chiefs,16,9,7,0,ESPN,KC
+NFL,MIA,2006,2006,Miami Dolphins,16,6,10,0,ESPN,MIA
+NFL,MIN,2006,2006,Minnesota Vikings,16,6,10,0,ESPN,MIN
+NFL,NE,2006,2006,New England Patriots,16,12,4,0,ESPN,NE
+NFL,NO,2006,2006,New Orleans Saints,16,10,6,0,ESPN,NO
+NFL,NYG,2006,2006,New York Giants,16,8,8,0,ESPN,NYG
+NFL,NYJ,2006,2006,New York Jets,16,10,6,0,ESPN,NYJ
+NFL,LV,2006,2006,Oakland Raiders,16,2,14,0,ESPN,OAK
+NFL,PHI,2006,2006,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,2006,2006,Pittsburgh Steelers,16,8,8,0,ESPN,PIT
+NFL,LAC,2006,2006,San Diego Chargers,16,14,2,0,ESPN,SD
+NFL,SF,2006,2006,San Francisco 49ers,16,7,9,0,ESPN,SF
+NFL,SEA,2006,2006,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,LAR,2006,2006,St. Louis Rams,16,8,8,0,ESPN,STL
+NFL,TB,2006,2006,Tampa Bay Buccaneers,16,4,12,0,ESPN,TB
+NFL,TEN,2006,2006,Tennessee Titans,16,8,8,0,ESPN,TEN
+NFL,WSH,2006,2006,Washington Redskins,16,5,11,0,ESPN,WSH
+NFL,ARI,2007,2007,Arizona Cardinals,16,8,8,0,ESPN,ARI
+NFL,ATL,2007,2007,Atlanta Falcons,16,4,12,0,ESPN,ATL
+NFL,BAL,2007,2007,Baltimore Ravens,16,5,11,0,ESPN,BAL
+NFL,BUF,2007,2007,Buffalo Bills,16,7,9,0,ESPN,BUF
+NFL,CAR,2007,2007,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,2007,2007,Chicago Bears,16,7,9,0,ESPN,CHI
+NFL,CIN,2007,2007,Cincinnati Bengals,16,7,9,0,ESPN,CIN
+NFL,CLE,2007,2007,Cleveland Browns,16,10,6,0,ESPN,CLE
+NFL,DAL,2007,2007,Dallas Cowboys,16,13,3,0,ESPN,DAL
+NFL,DEN,2007,2007,Denver Broncos,16,7,9,0,ESPN,DEN
+NFL,DET,2007,2007,Detroit Lions,16,7,9,0,ESPN,DET
+NFL,GB,2007,2007,Green Bay Packers,16,13,3,0,ESPN,GB
+NFL,HOU,2007,2007,Houston Texans,16,8,8,0,ESPN,HOU
+NFL,IND,2007,2007,Indianapolis Colts,16,13,3,0,ESPN,IND
+NFL,JAX,2007,2007,Jacksonville Jaguars,16,11,5,0,ESPN,JAX
+NFL,KC,2007,2007,Kansas City Chiefs,16,4,12,0,ESPN,KC
+NFL,MIA,2007,2007,Miami Dolphins,16,1,15,0,ESPN,MIA
+NFL,MIN,2007,2007,Minnesota Vikings,16,8,8,0,ESPN,MIN
+NFL,NE,2007,2007,New England Patriots,16,16,0,0,ESPN,NE
+NFL,NO,2007,2007,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,2007,2007,New York Giants,16,10,6,0,ESPN,NYG
+NFL,NYJ,2007,2007,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,LV,2007,2007,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,2007,2007,Philadelphia Eagles,16,8,8,0,ESPN,PHI
+NFL,PIT,2007,2007,Pittsburgh Steelers,16,10,6,0,ESPN,PIT
+NFL,LAC,2007,2007,San Diego Chargers,16,11,5,0,ESPN,SD
+NFL,SF,2007,2007,San Francisco 49ers,16,5,11,0,ESPN,SF
+NFL,SEA,2007,2007,Seattle Seahawks,16,10,6,0,ESPN,SEA
+NFL,LAR,2007,2007,St. Louis Rams,16,3,13,0,ESPN,STL
+NFL,TB,2007,2007,Tampa Bay Buccaneers,16,9,7,0,ESPN,TB
+NFL,TEN,2007,2007,Tennessee Titans,16,10,6,0,ESPN,TEN
+NFL,WSH,2007,2007,Washington Redskins,16,9,7,0,ESPN,WSH
+NFL,ARI,2008,2008,Arizona Cardinals,16,9,7,0,ESPN,ARI
+NFL,ATL,2008,2008,Atlanta Falcons,16,11,5,0,ESPN,ATL
+NFL,BAL,2008,2008,Baltimore Ravens,16,11,5,0,ESPN,BAL
+NFL,BUF,2008,2008,Buffalo Bills,16,7,9,0,ESPN,BUF
+NFL,CAR,2008,2008,Carolina Panthers,16,12,4,0,ESPN,CAR
+NFL,CHI,2008,2008,Chicago Bears,16,9,7,0,ESPN,CHI
+NFL,CIN,2008,2008,Cincinnati Bengals,16,4,11,1,ESPN,CIN
+NFL,CLE,2008,2008,Cleveland Browns,16,4,12,0,ESPN,CLE
+NFL,DAL,2008,2008,Dallas Cowboys,16,9,7,0,ESPN,DAL
+NFL,DEN,2008,2008,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,2008,2008,Detroit Lions,16,0,16,0,ESPN,DET
+NFL,GB,2008,2008,Green Bay Packers,16,6,10,0,ESPN,GB
+NFL,HOU,2008,2008,Houston Texans,16,8,8,0,ESPN,HOU
+NFL,IND,2008,2008,Indianapolis Colts,16,12,4,0,ESPN,IND
+NFL,JAX,2008,2008,Jacksonville Jaguars,16,5,11,0,ESPN,JAX
+NFL,KC,2008,2008,Kansas City Chiefs,16,2,14,0,ESPN,KC
+NFL,MIA,2008,2008,Miami Dolphins,16,11,5,0,ESPN,MIA
+NFL,MIN,2008,2008,Minnesota Vikings,16,10,6,0,ESPN,MIN
+NFL,NE,2008,2008,New England Patriots,16,11,5,0,ESPN,NE
+NFL,NO,2008,2008,New Orleans Saints,16,8,8,0,ESPN,NO
+NFL,NYG,2008,2008,New York Giants,16,12,4,0,ESPN,NYG
+NFL,NYJ,2008,2008,New York Jets,16,9,7,0,ESPN,NYJ
+NFL,LV,2008,2008,Oakland Raiders,16,5,11,0,ESPN,OAK
+NFL,PHI,2008,2008,Philadelphia Eagles,16,9,6,1,ESPN,PHI
+NFL,PIT,2008,2008,Pittsburgh Steelers,16,12,4,0,ESPN,PIT
+NFL,LAC,2008,2008,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,2008,2008,San Francisco 49ers,16,7,9,0,ESPN,SF
+NFL,SEA,2008,2008,Seattle Seahawks,16,4,12,0,ESPN,SEA
+NFL,LAR,2008,2008,St. Louis Rams,16,2,14,0,ESPN,STL
+NFL,TB,2008,2008,Tampa Bay Buccaneers,16,9,7,0,ESPN,TB
+NFL,TEN,2008,2008,Tennessee Titans,16,13,3,0,ESPN,TEN
+NFL,WSH,2008,2008,Washington Redskins,16,8,8,0,ESPN,WSH
+NFL,ARI,2009,2009,Arizona Cardinals,16,10,6,0,ESPN,ARI
+NFL,ATL,2009,2009,Atlanta Falcons,16,9,7,0,ESPN,ATL
+NFL,BAL,2009,2009,Baltimore Ravens,16,9,7,0,ESPN,BAL
+NFL,BUF,2009,2009,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,2009,2009,Carolina Panthers,16,8,8,0,ESPN,CAR
+NFL,CHI,2009,2009,Chicago Bears,16,7,9,0,ESPN,CHI
+NFL,CIN,2009,2009,Cincinnati Bengals,16,10,6,0,ESPN,CIN
+NFL,CLE,2009,2009,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,2009,2009,Dallas Cowboys,16,11,5,0,ESPN,DAL
+NFL,DEN,2009,2009,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,2009,2009,Detroit Lions,16,2,14,0,ESPN,DET
+NFL,GB,2009,2009,Green Bay Packers,16,11,5,0,ESPN,GB
+NFL,HOU,2009,2009,Houston Texans,16,9,7,0,ESPN,HOU
+NFL,IND,2009,2009,Indianapolis Colts,16,14,2,0,ESPN,IND
+NFL,JAX,2009,2009,Jacksonville Jaguars,16,7,9,0,ESPN,JAX
+NFL,KC,2009,2009,Kansas City Chiefs,16,4,12,0,ESPN,KC
+NFL,MIA,2009,2009,Miami Dolphins,16,7,9,0,ESPN,MIA
+NFL,MIN,2009,2009,Minnesota Vikings,16,12,4,0,ESPN,MIN
+NFL,NE,2009,2009,New England Patriots,16,10,6,0,ESPN,NE
+NFL,NO,2009,2009,New Orleans Saints,16,13,3,0,ESPN,NO
+NFL,NYG,2009,2009,New York Giants,16,8,8,0,ESPN,NYG
+NFL,NYJ,2009,2009,New York Jets,16,9,7,0,ESPN,NYJ
+NFL,LV,2009,2009,Oakland Raiders,16,5,11,0,ESPN,OAK
+NFL,PHI,2009,2009,Philadelphia Eagles,16,11,5,0,ESPN,PHI
+NFL,PIT,2009,2009,Pittsburgh Steelers,16,9,7,0,ESPN,PIT
+NFL,LAC,2009,2009,San Diego Chargers,16,13,3,0,ESPN,SD
+NFL,SF,2009,2009,San Francisco 49ers,16,8,8,0,ESPN,SF
+NFL,SEA,2009,2009,Seattle Seahawks,16,5,11,0,ESPN,SEA
+NFL,LAR,2009,2009,St. Louis Rams,16,1,15,0,ESPN,STL
+NFL,TB,2009,2009,Tampa Bay Buccaneers,16,3,13,0,ESPN,TB
+NFL,TEN,2009,2009,Tennessee Titans,16,8,8,0,ESPN,TEN
+NFL,WSH,2009,2009,Washington Redskins,16,4,12,0,ESPN,WSH
+NFL,ARI,2010,2010,Arizona Cardinals,16,5,11,0,ESPN,ARI
+NFL,ATL,2010,2010,Atlanta Falcons,16,13,3,0,ESPN,ATL
+NFL,BAL,2010,2010,Baltimore Ravens,16,12,4,0,ESPN,BAL
+NFL,BUF,2010,2010,Buffalo Bills,16,4,12,0,ESPN,BUF
+NFL,CAR,2010,2010,Carolina Panthers,16,2,14,0,ESPN,CAR
+NFL,CHI,2010,2010,Chicago Bears,16,11,5,0,ESPN,CHI
+NFL,CIN,2010,2010,Cincinnati Bengals,16,4,12,0,ESPN,CIN
+NFL,CLE,2010,2010,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,2010,2010,Dallas Cowboys,16,6,10,0,ESPN,DAL
+NFL,DEN,2010,2010,Denver Broncos,16,4,12,0,ESPN,DEN
+NFL,DET,2010,2010,Detroit Lions,16,6,10,0,ESPN,DET
+NFL,GB,2010,2010,Green Bay Packers,16,10,6,0,ESPN,GB
+NFL,HOU,2010,2010,Houston Texans,16,6,10,0,ESPN,HOU
+NFL,IND,2010,2010,Indianapolis Colts,16,10,6,0,ESPN,IND
+NFL,JAX,2010,2010,Jacksonville Jaguars,16,8,8,0,ESPN,JAX
+NFL,KC,2010,2010,Kansas City Chiefs,16,10,6,0,ESPN,KC
+NFL,MIA,2010,2010,Miami Dolphins,16,7,9,0,ESPN,MIA
+NFL,MIN,2010,2010,Minnesota Vikings,16,6,10,0,ESPN,MIN
+NFL,NE,2010,2010,New England Patriots,16,14,2,0,ESPN,NE
+NFL,NO,2010,2010,New Orleans Saints,16,11,5,0,ESPN,NO
+NFL,NYG,2010,2010,New York Giants,16,10,6,0,ESPN,NYG
+NFL,NYJ,2010,2010,New York Jets,16,11,5,0,ESPN,NYJ
+NFL,LV,2010,2010,Oakland Raiders,16,8,8,0,ESPN,OAK
+NFL,PHI,2010,2010,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,2010,2010,Pittsburgh Steelers,16,12,4,0,ESPN,PIT
+NFL,LAC,2010,2010,San Diego Chargers,16,9,7,0,ESPN,SD
+NFL,SF,2010,2010,San Francisco 49ers,16,6,10,0,ESPN,SF
+NFL,SEA,2010,2010,Seattle Seahawks,16,7,9,0,ESPN,SEA
+NFL,LAR,2010,2010,St. Louis Rams,16,7,9,0,ESPN,STL
+NFL,TB,2010,2010,Tampa Bay Buccaneers,16,10,6,0,ESPN,TB
+NFL,TEN,2010,2010,Tennessee Titans,16,6,10,0,ESPN,TEN
+NFL,WSH,2010,2010,Washington Redskins,16,6,10,0,ESPN,WSH
+NFL,ARI,2011,2011,Arizona Cardinals,16,8,8,0,ESPN,ARI
+NFL,ATL,2011,2011,Atlanta Falcons,16,10,6,0,ESPN,ATL
+NFL,BAL,2011,2011,Baltimore Ravens,16,12,4,0,ESPN,BAL
+NFL,BUF,2011,2011,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,2011,2011,Carolina Panthers,16,6,10,0,ESPN,CAR
+NFL,CHI,2011,2011,Chicago Bears,16,8,8,0,ESPN,CHI
+NFL,CIN,2011,2011,Cincinnati Bengals,16,9,7,0,ESPN,CIN
+NFL,CLE,2011,2011,Cleveland Browns,16,4,12,0,ESPN,CLE
+NFL,DAL,2011,2011,Dallas Cowboys,16,8,8,0,ESPN,DAL
+NFL,DEN,2011,2011,Denver Broncos,16,8,8,0,ESPN,DEN
+NFL,DET,2011,2011,Detroit Lions,16,10,6,0,ESPN,DET
+NFL,GB,2011,2011,Green Bay Packers,16,15,1,0,ESPN,GB
+NFL,HOU,2011,2011,Houston Texans,16,10,6,0,ESPN,HOU
+NFL,IND,2011,2011,Indianapolis Colts,16,2,14,0,ESPN,IND
+NFL,JAX,2011,2011,Jacksonville Jaguars,16,5,11,0,ESPN,JAX
+NFL,KC,2011,2011,Kansas City Chiefs,16,7,9,0,ESPN,KC
+NFL,MIA,2011,2011,Miami Dolphins,16,6,10,0,ESPN,MIA
+NFL,MIN,2011,2011,Minnesota Vikings,16,3,13,0,ESPN,MIN
+NFL,NE,2011,2011,New England Patriots,16,13,3,0,ESPN,NE
+NFL,NO,2011,2011,New Orleans Saints,16,13,3,0,ESPN,NO
+NFL,NYG,2011,2011,New York Giants,16,9,7,0,ESPN,NYG
+NFL,NYJ,2011,2011,New York Jets,16,8,8,0,ESPN,NYJ
+NFL,LV,2011,2011,Oakland Raiders,16,8,8,0,ESPN,OAK
+NFL,PHI,2011,2011,Philadelphia Eagles,16,8,8,0,ESPN,PHI
+NFL,PIT,2011,2011,Pittsburgh Steelers,16,12,4,0,ESPN,PIT
+NFL,LAC,2011,2011,San Diego Chargers,16,8,8,0,ESPN,SD
+NFL,SF,2011,2011,San Francisco 49ers,16,13,3,0,ESPN,SF
+NFL,SEA,2011,2011,Seattle Seahawks,16,7,9,0,ESPN,SEA
+NFL,LAR,2011,2011,St. Louis Rams,16,2,14,0,ESPN,STL
+NFL,TB,2011,2011,Tampa Bay Buccaneers,16,4,12,0,ESPN,TB
+NFL,TEN,2011,2011,Tennessee Titans,16,9,7,0,ESPN,TEN
+NFL,WSH,2011,2011,Washington Redskins,16,5,11,0,ESPN,WSH
+NFL,ARI,2012,2012,Arizona Cardinals,16,5,11,0,ESPN,ARI
+NFL,ATL,2012,2012,Atlanta Falcons,16,13,3,0,ESPN,ATL
+NFL,BAL,2012,2012,Baltimore Ravens,16,10,6,0,ESPN,BAL
+NFL,BUF,2012,2012,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,2012,2012,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,2012,2012,Chicago Bears,16,10,6,0,ESPN,CHI
+NFL,CIN,2012,2012,Cincinnati Bengals,16,10,6,0,ESPN,CIN
+NFL,CLE,2012,2012,Cleveland Browns,16,5,11,0,ESPN,CLE
+NFL,DAL,2012,2012,Dallas Cowboys,16,8,8,0,ESPN,DAL
+NFL,DEN,2012,2012,Denver Broncos,16,13,3,0,ESPN,DEN
+NFL,DET,2012,2012,Detroit Lions,16,4,12,0,ESPN,DET
+NFL,GB,2012,2012,Green Bay Packers,16,11,5,0,ESPN,GB
+NFL,HOU,2012,2012,Houston Texans,16,12,4,0,ESPN,HOU
+NFL,IND,2012,2012,Indianapolis Colts,16,11,5,0,ESPN,IND
+NFL,JAX,2012,2012,Jacksonville Jaguars,16,2,14,0,ESPN,JAX
+NFL,KC,2012,2012,Kansas City Chiefs,16,2,14,0,ESPN,KC
+NFL,MIA,2012,2012,Miami Dolphins,16,7,9,0,ESPN,MIA
+NFL,MIN,2012,2012,Minnesota Vikings,16,10,6,0,ESPN,MIN
+NFL,NE,2012,2012,New England Patriots,16,12,4,0,ESPN,NE
+NFL,NO,2012,2012,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,2012,2012,New York Giants,16,9,7,0,ESPN,NYG
+NFL,NYJ,2012,2012,New York Jets,16,6,10,0,ESPN,NYJ
+NFL,LV,2012,2012,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,2012,2012,Philadelphia Eagles,16,4,12,0,ESPN,PHI
+NFL,PIT,2012,2012,Pittsburgh Steelers,16,8,8,0,ESPN,PIT
+NFL,LAC,2012,2012,San Diego Chargers,16,7,9,0,ESPN,SD
+NFL,SF,2012,2012,San Francisco 49ers,16,11,4,1,ESPN,SF
+NFL,SEA,2012,2012,Seattle Seahawks,16,11,5,0,ESPN,SEA
+NFL,LAR,2012,2012,St. Louis Rams,16,7,8,1,ESPN,STL
+NFL,TB,2012,2012,Tampa Bay Buccaneers,16,7,9,0,ESPN,TB
+NFL,TEN,2012,2012,Tennessee Titans,16,6,10,0,ESPN,TEN
+NFL,WSH,2012,2012,Washington Redskins,16,10,6,0,ESPN,WSH
+NFL,ARI,2013,2013,Arizona Cardinals,16,10,6,0,ESPN,ARI
+NFL,ATL,2013,2013,Atlanta Falcons,16,4,12,0,ESPN,ATL
+NFL,BAL,2013,2013,Baltimore Ravens,16,8,8,0,ESPN,BAL
+NFL,BUF,2013,2013,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,2013,2013,Carolina Panthers,16,12,4,0,ESPN,CAR
+NFL,CHI,2013,2013,Chicago Bears,16,8,8,0,ESPN,CHI
+NFL,CIN,2013,2013,Cincinnati Bengals,16,11,5,0,ESPN,CIN
+NFL,CLE,2013,2013,Cleveland Browns,16,4,12,0,ESPN,CLE
+NFL,DAL,2013,2013,Dallas Cowboys,16,8,8,0,ESPN,DAL
+NFL,DEN,2013,2013,Denver Broncos,16,13,3,0,ESPN,DEN
+NFL,DET,2013,2013,Detroit Lions,16,7,9,0,ESPN,DET
+NFL,GB,2013,2013,Green Bay Packers,16,8,7,1,ESPN,GB
+NFL,HOU,2013,2013,Houston Texans,16,2,14,0,ESPN,HOU
+NFL,IND,2013,2013,Indianapolis Colts,16,11,5,0,ESPN,IND
+NFL,JAX,2013,2013,Jacksonville Jaguars,16,4,12,0,ESPN,JAX
+NFL,KC,2013,2013,Kansas City Chiefs,16,11,5,0,ESPN,KC
+NFL,MIA,2013,2013,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,2013,2013,Minnesota Vikings,16,5,10,1,ESPN,MIN
+NFL,NE,2013,2013,New England Patriots,16,12,4,0,ESPN,NE
+NFL,NO,2013,2013,New Orleans Saints,16,11,5,0,ESPN,NO
+NFL,NYG,2013,2013,New York Giants,16,7,9,0,ESPN,NYG
+NFL,NYJ,2013,2013,New York Jets,16,8,8,0,ESPN,NYJ
+NFL,LV,2013,2013,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,2013,2013,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,2013,2013,Pittsburgh Steelers,16,8,8,0,ESPN,PIT
+NFL,LAC,2013,2013,San Diego Chargers,16,9,7,0,ESPN,SD
+NFL,SF,2013,2013,San Francisco 49ers,16,12,4,0,ESPN,SF
+NFL,SEA,2013,2013,Seattle Seahawks,16,13,3,0,ESPN,SEA
+NFL,LAR,2013,2013,St. Louis Rams,16,7,9,0,ESPN,STL
+NFL,TB,2013,2013,Tampa Bay Buccaneers,16,4,12,0,ESPN,TB
+NFL,TEN,2013,2013,Tennessee Titans,16,7,9,0,ESPN,TEN
+NFL,WSH,2013,2013,Washington Redskins,16,3,13,0,ESPN,WSH
+NFL,ARI,2014,2014,Arizona Cardinals,16,11,5,0,ESPN,ARI
+NFL,ATL,2014,2014,Atlanta Falcons,16,6,10,0,ESPN,ATL
+NFL,BAL,2014,2014,Baltimore Ravens,16,10,6,0,ESPN,BAL
+NFL,BUF,2014,2014,Buffalo Bills,16,9,7,0,ESPN,BUF
+NFL,CAR,2014,2014,Carolina Panthers,16,7,8,1,ESPN,CAR
+NFL,CHI,2014,2014,Chicago Bears,16,5,11,0,ESPN,CHI
+NFL,CIN,2014,2014,Cincinnati Bengals,16,10,5,1,ESPN,CIN
+NFL,CLE,2014,2014,Cleveland Browns,16,7,9,0,ESPN,CLE
+NFL,DAL,2014,2014,Dallas Cowboys,16,12,4,0,ESPN,DAL
+NFL,DEN,2014,2014,Denver Broncos,16,12,4,0,ESPN,DEN
+NFL,DET,2014,2014,Detroit Lions,16,11,5,0,ESPN,DET
+NFL,GB,2014,2014,Green Bay Packers,16,12,4,0,ESPN,GB
+NFL,HOU,2014,2014,Houston Texans,16,9,7,0,ESPN,HOU
+NFL,IND,2014,2014,Indianapolis Colts,16,11,5,0,ESPN,IND
+NFL,JAX,2014,2014,Jacksonville Jaguars,16,3,13,0,ESPN,JAX
+NFL,KC,2014,2014,Kansas City Chiefs,16,9,7,0,ESPN,KC
+NFL,MIA,2014,2014,Miami Dolphins,16,8,8,0,ESPN,MIA
+NFL,MIN,2014,2014,Minnesota Vikings,16,7,9,0,ESPN,MIN
+NFL,NE,2014,2014,New England Patriots,16,12,4,0,ESPN,NE
+NFL,NO,2014,2014,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,2014,2014,New York Giants,16,6,10,0,ESPN,NYG
+NFL,NYJ,2014,2014,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,LV,2014,2014,Oakland Raiders,16,3,13,0,ESPN,OAK
+NFL,PHI,2014,2014,Philadelphia Eagles,16,10,6,0,ESPN,PHI
+NFL,PIT,2014,2014,Pittsburgh Steelers,16,11,5,0,ESPN,PIT
+NFL,LAC,2014,2014,San Diego Chargers,16,9,7,0,ESPN,SD
+NFL,SF,2014,2014,San Francisco 49ers,16,8,8,0,ESPN,SF
+NFL,SEA,2014,2014,Seattle Seahawks,16,12,4,0,ESPN,SEA
+NFL,LAR,2014,2014,St. Louis Rams,16,6,10,0,ESPN,STL
+NFL,TB,2014,2014,Tampa Bay Buccaneers,16,2,14,0,ESPN,TB
+NFL,TEN,2014,2014,Tennessee Titans,16,2,14,0,ESPN,TEN
+NFL,WSH,2014,2014,Washington Redskins,16,4,12,0,ESPN,WSH
+NFL,ARI,2015,2015,Arizona Cardinals,16,13,3,0,ESPN,ARI
+NFL,ATL,2015,2015,Atlanta Falcons,16,8,8,0,ESPN,ATL
+NFL,BAL,2015,2015,Baltimore Ravens,16,5,11,0,ESPN,BAL
+NFL,BUF,2015,2015,Buffalo Bills,16,8,8,0,ESPN,BUF
+NFL,CAR,2015,2015,Carolina Panthers,16,15,1,0,ESPN,CAR
+NFL,CHI,2015,2015,Chicago Bears,16,6,10,0,ESPN,CHI
+NFL,CIN,2015,2015,Cincinnati Bengals,16,12,4,0,ESPN,CIN
+NFL,CLE,2015,2015,Cleveland Browns,16,3,13,0,ESPN,CLE
+NFL,DAL,2015,2015,Dallas Cowboys,16,4,12,0,ESPN,DAL
+NFL,DEN,2015,2015,Denver Broncos,16,12,4,0,ESPN,DEN
+NFL,DET,2015,2015,Detroit Lions,16,7,9,0,ESPN,DET
+NFL,GB,2015,2015,Green Bay Packers,16,10,6,0,ESPN,GB
+NFL,HOU,2015,2015,Houston Texans,16,9,7,0,ESPN,HOU
+NFL,IND,2015,2015,Indianapolis Colts,16,8,8,0,ESPN,IND
+NFL,JAX,2015,2015,Jacksonville Jaguars,16,5,11,0,ESPN,JAX
+NFL,KC,2015,2015,Kansas City Chiefs,16,11,5,0,ESPN,KC
+NFL,MIA,2015,2015,Miami Dolphins,16,6,10,0,ESPN,MIA
+NFL,MIN,2015,2015,Minnesota Vikings,16,11,5,0,ESPN,MIN
+NFL,NE,2015,2015,New England Patriots,16,12,4,0,ESPN,NE
+NFL,NO,2015,2015,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,2015,2015,New York Giants,16,6,10,0,ESPN,NYG
+NFL,NYJ,2015,2015,New York Jets,16,10,6,0,ESPN,NYJ
+NFL,LV,2015,2015,Oakland Raiders,16,7,9,0,ESPN,OAK
+NFL,PHI,2015,2015,Philadelphia Eagles,16,7,9,0,ESPN,PHI
+NFL,PIT,2015,2015,Pittsburgh Steelers,16,10,6,0,ESPN,PIT
+NFL,LAC,2015,2015,San Diego Chargers,16,4,12,0,ESPN,SD
+NFL,SF,2015,2015,San Francisco 49ers,16,5,11,0,ESPN,SF
+NFL,SEA,2015,2015,Seattle Seahawks,16,10,6,0,ESPN,SEA
+NFL,LAR,2015,2015,St. Louis Rams,16,7,9,0,ESPN,STL
+NFL,TB,2015,2015,Tampa Bay Buccaneers,16,6,10,0,ESPN,TB
+NFL,TEN,2015,2015,Tennessee Titans,16,3,13,0,ESPN,TEN
+NFL,WSH,2015,2015,Washington Redskins,16,9,7,0,ESPN,WSH
+NFL,ARI,2016,2016,Arizona Cardinals,16,7,8,1,ESPN,ARI
+NFL,ATL,2016,2016,Atlanta Falcons,16,11,5,0,ESPN,ATL
+NFL,BAL,2016,2016,Baltimore Ravens,16,8,8,0,ESPN,BAL
+NFL,BUF,2016,2016,Buffalo Bills,16,7,9,0,ESPN,BUF
+NFL,CAR,2016,2016,Carolina Panthers,16,6,10,0,ESPN,CAR
+NFL,CHI,2016,2016,Chicago Bears,16,3,13,0,ESPN,CHI
+NFL,CIN,2016,2016,Cincinnati Bengals,16,6,9,1,ESPN,CIN
+NFL,CLE,2016,2016,Cleveland Browns,16,1,15,0,ESPN,CLE
+NFL,DAL,2016,2016,Dallas Cowboys,16,13,3,0,ESPN,DAL
+NFL,DEN,2016,2016,Denver Broncos,16,9,7,0,ESPN,DEN
+NFL,DET,2016,2016,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,2016,2016,Green Bay Packers,16,10,6,0,ESPN,GB
+NFL,HOU,2016,2016,Houston Texans,16,9,7,0,ESPN,HOU
+NFL,IND,2016,2016,Indianapolis Colts,16,8,8,0,ESPN,IND
+NFL,JAX,2016,2016,Jacksonville Jaguars,16,3,13,0,ESPN,JAX
+NFL,KC,2016,2016,Kansas City Chiefs,16,12,4,0,ESPN,KC
+NFL,LAR,2016,2016,Los Angeles Rams,16,4,12,0,ESPN,LAR
+NFL,MIA,2016,2016,Miami Dolphins,16,10,6,0,ESPN,MIA
+NFL,MIN,2016,2016,Minnesota Vikings,16,8,8,0,ESPN,MIN
+NFL,NE,2016,2016,New England Patriots,16,14,2,0,ESPN,NE
+NFL,NO,2016,2016,New Orleans Saints,16,7,9,0,ESPN,NO
+NFL,NYG,2016,2016,New York Giants,16,11,5,0,ESPN,NYG
+NFL,NYJ,2016,2016,New York Jets,16,5,11,0,ESPN,NYJ
+NFL,LV,2016,2016,Oakland Raiders,16,12,4,0,ESPN,OAK
+NFL,PHI,2016,2016,Philadelphia Eagles,16,7,9,0,ESPN,PHI
+NFL,PIT,2016,2016,Pittsburgh Steelers,16,11,5,0,ESPN,PIT
+NFL,LAC,2016,2016,San Diego Chargers,16,5,11,0,ESPN,SD
+NFL,SF,2016,2016,San Francisco 49ers,16,2,14,0,ESPN,SF
+NFL,SEA,2016,2016,Seattle Seahawks,16,10,5,1,ESPN,SEA
+NFL,TB,2016,2016,Tampa Bay Buccaneers,16,9,7,0,ESPN,TB
+NFL,TEN,2016,2016,Tennessee Titans,16,9,7,0,ESPN,TEN
+NFL,WSH,2016,2016,Washington Redskins,16,8,7,1,ESPN,WSH
+NFL,ARI,2017,2017,Arizona Cardinals,16,8,8,0,ESPN,ARI
+NFL,ATL,2017,2017,Atlanta Falcons,16,10,6,0,ESPN,ATL
+NFL,BAL,2017,2017,Baltimore Ravens,16,9,7,0,ESPN,BAL
+NFL,BUF,2017,2017,Buffalo Bills,16,9,7,0,ESPN,BUF
+NFL,CAR,2017,2017,Carolina Panthers,16,11,5,0,ESPN,CAR
+NFL,CHI,2017,2017,Chicago Bears,16,5,11,0,ESPN,CHI
+NFL,CIN,2017,2017,Cincinnati Bengals,16,7,9,0,ESPN,CIN
+NFL,CLE,2017,2017,Cleveland Browns,16,0,16,0,ESPN,CLE
+NFL,DAL,2017,2017,Dallas Cowboys,16,9,7,0,ESPN,DAL
+NFL,DEN,2017,2017,Denver Broncos,16,5,11,0,ESPN,DEN
+NFL,DET,2017,2017,Detroit Lions,16,9,7,0,ESPN,DET
+NFL,GB,2017,2017,Green Bay Packers,16,7,9,0,ESPN,GB
+NFL,HOU,2017,2017,Houston Texans,16,4,12,0,ESPN,HOU
+NFL,IND,2017,2017,Indianapolis Colts,16,4,12,0,ESPN,IND
+NFL,JAX,2017,2017,Jacksonville Jaguars,16,10,6,0,ESPN,JAX
+NFL,KC,2017,2017,Kansas City Chiefs,16,10,6,0,ESPN,KC
+NFL,LAC,2017,2017,Los Angeles Chargers,16,9,7,0,ESPN,LAC
+NFL,LAR,2017,2017,Los Angeles Rams,16,11,5,0,ESPN,LAR
+NFL,MIA,2017,2017,Miami Dolphins,16,6,10,0,ESPN,MIA
+NFL,MIN,2017,2017,Minnesota Vikings,16,13,3,0,ESPN,MIN
+NFL,NE,2017,2017,New England Patriots,16,13,3,0,ESPN,NE
+NFL,NO,2017,2017,New Orleans Saints,16,11,5,0,ESPN,NO
+NFL,NYG,2017,2017,New York Giants,16,3,13,0,ESPN,NYG
+NFL,NYJ,2017,2017,New York Jets,16,5,11,0,ESPN,NYJ
+NFL,LV,2017,2017,Oakland Raiders,16,6,10,0,ESPN,OAK
+NFL,PHI,2017,2017,Philadelphia Eagles,16,13,3,0,ESPN,PHI
+NFL,PIT,2017,2017,Pittsburgh Steelers,16,13,3,0,ESPN,PIT
+NFL,SF,2017,2017,San Francisco 49ers,16,6,10,0,ESPN,SF
+NFL,SEA,2017,2017,Seattle Seahawks,16,9,7,0,ESPN,SEA
+NFL,TB,2017,2017,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,TEN,2017,2017,Tennessee Titans,16,9,7,0,ESPN,TEN
+NFL,WSH,2017,2017,Washington Redskins,16,7,9,0,ESPN,WSH
+NFL,ARI,2018,2018,Arizona Cardinals,16,3,13,0,ESPN,ARI
+NFL,ATL,2018,2018,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,BAL,2018,2018,Baltimore Ravens,16,10,6,0,ESPN,BAL
+NFL,BUF,2018,2018,Buffalo Bills,16,6,10,0,ESPN,BUF
+NFL,CAR,2018,2018,Carolina Panthers,16,7,9,0,ESPN,CAR
+NFL,CHI,2018,2018,Chicago Bears,16,12,4,0,ESPN,CHI
+NFL,CIN,2018,2018,Cincinnati Bengals,16,6,10,0,ESPN,CIN
+NFL,CLE,2018,2018,Cleveland Browns,16,7,8,1,ESPN,CLE
+NFL,DAL,2018,2018,Dallas Cowboys,16,10,6,0,ESPN,DAL
+NFL,DEN,2018,2018,Denver Broncos,16,6,10,0,ESPN,DEN
+NFL,DET,2018,2018,Detroit Lions,16,6,10,0,ESPN,DET
+NFL,GB,2018,2018,Green Bay Packers,16,6,9,1,ESPN,GB
+NFL,HOU,2018,2018,Houston Texans,16,11,5,0,ESPN,HOU
+NFL,IND,2018,2018,Indianapolis Colts,16,10,6,0,ESPN,IND
+NFL,JAX,2018,2018,Jacksonville Jaguars,16,5,11,0,ESPN,JAX
+NFL,KC,2018,2018,Kansas City Chiefs,16,12,4,0,ESPN,KC
+NFL,LAC,2018,2018,Los Angeles Chargers,16,12,4,0,ESPN,LAC
+NFL,LAR,2018,2018,Los Angeles Rams,16,13,3,0,ESPN,LAR
+NFL,MIA,2018,2018,Miami Dolphins,16,7,9,0,ESPN,MIA
+NFL,MIN,2018,2018,Minnesota Vikings,16,8,7,1,ESPN,MIN
+NFL,NE,2018,2018,New England Patriots,16,11,5,0,ESPN,NE
+NFL,NO,2018,2018,New Orleans Saints,16,13,3,0,ESPN,NO
+NFL,NYG,2018,2018,New York Giants,16,5,11,0,ESPN,NYG
+NFL,NYJ,2018,2018,New York Jets,16,4,12,0,ESPN,NYJ
+NFL,LV,2018,2018,Oakland Raiders,16,4,12,0,ESPN,OAK
+NFL,PHI,2018,2018,Philadelphia Eagles,16,9,7,0,ESPN,PHI
+NFL,PIT,2018,2018,Pittsburgh Steelers,16,9,6,1,ESPN,PIT
+NFL,SF,2018,2018,San Francisco 49ers,16,4,12,0,ESPN,SF
+NFL,SEA,2018,2018,Seattle Seahawks,16,10,6,0,ESPN,SEA
+NFL,TB,2018,2018,Tampa Bay Buccaneers,16,5,11,0,ESPN,TB
+NFL,TEN,2018,2018,Tennessee Titans,16,9,7,0,ESPN,TEN
+NFL,WSH,2018,2018,Washington Redskins,16,7,9,0,ESPN,WSH
+NFL,ARI,2019,2019,Arizona Cardinals,16,5,10,1,ESPN,ARI
+NFL,ATL,2019,2019,Atlanta Falcons,16,7,9,0,ESPN,ATL
+NFL,BAL,2019,2019,Baltimore Ravens,16,14,2,0,ESPN,BAL
+NFL,BUF,2019,2019,Buffalo Bills,16,10,6,0,ESPN,BUF
+NFL,CAR,2019,2019,Carolina Panthers,16,5,11,0,ESPN,CAR
+NFL,CHI,2019,2019,Chicago Bears,16,8,8,0,ESPN,CHI
+NFL,CIN,2019,2019,Cincinnati Bengals,16,2,14,0,ESPN,CIN
+NFL,CLE,2019,2019,Cleveland Browns,16,6,10,0,ESPN,CLE
+NFL,DAL,2019,2019,Dallas Cowboys,16,8,8,0,ESPN,DAL
+NFL,DEN,2019,2019,Denver Broncos,16,7,9,0,ESPN,DEN
+NFL,DET,2019,2019,Detroit Lions,16,3,12,1,ESPN,DET
+NFL,GB,2019,2019,Green Bay Packers,16,13,3,0,ESPN,GB
+NFL,HOU,2019,2019,Houston Texans,16,10,6,0,ESPN,HOU
+NFL,IND,2019,2019,Indianapolis Colts,16,7,9,0,ESPN,IND
+NFL,JAX,2019,2019,Jacksonville Jaguars,16,6,10,0,ESPN,JAX
+NFL,KC,2019,2019,Kansas City Chiefs,16,12,4,0,ESPN,KC
+NFL,LAC,2019,2019,Los Angeles Chargers,16,5,11,0,ESPN,LAC
+NFL,LAR,2019,2019,Los Angeles Rams,16,9,7,0,ESPN,LAR
+NFL,MIA,2019,2019,Miami Dolphins,16,5,11,0,ESPN,MIA
+NFL,MIN,2019,2019,Minnesota Vikings,16,10,6,0,ESPN,MIN
+NFL,NE,2019,2019,New England Patriots,16,12,4,0,ESPN,NE
+NFL,NO,2019,2019,New Orleans Saints,16,13,3,0,ESPN,NO
+NFL,NYG,2019,2019,New York Giants,16,4,12,0,ESPN,NYG
+NFL,NYJ,2019,2019,New York Jets,16,7,9,0,ESPN,NYJ
+NFL,LV,2019,2019,Oakland Raiders,16,7,9,0,ESPN,OAK
+NFL,PHI,2019,2019,Philadelphia Eagles,16,9,7,0,ESPN,PHI
+NFL,PIT,2019,2019,Pittsburgh Steelers,16,8,8,0,ESPN,PIT
+NFL,SF,2019,2019,San Francisco 49ers,16,13,3,0,ESPN,SF
+NFL,SEA,2019,2019,Seattle Seahawks,16,11,5,0,ESPN,SEA
+NFL,TB,2019,2019,Tampa Bay Buccaneers,16,7,9,0,ESPN,TB
+NFL,TEN,2019,2019,Tennessee Titans,16,9,7,0,ESPN,TEN
+NFL,WSH,2019,2019,Washington Redskins,16,3,13,0,ESPN,WSH
+NFL,ARI,2020,2020,Arizona Cardinals,16,8,8,0,ESPN,ARI
+NFL,ATL,2020,2020,Atlanta Falcons,16,4,12,0,ESPN,ATL
+NFL,BAL,2020,2020,Baltimore Ravens,16,11,5,0,ESPN,BAL
+NFL,BUF,2020,2020,Buffalo Bills,16,13,3,0,ESPN,BUF
+NFL,CAR,2020,2020,Carolina Panthers,16,5,11,0,ESPN,CAR
+NFL,CHI,2020,2020,Chicago Bears,16,8,8,0,ESPN,CHI
+NFL,CIN,2020,2020,Cincinnati Bengals,16,4,11,1,ESPN,CIN
+NFL,CLE,2020,2020,Cleveland Browns,16,11,5,0,ESPN,CLE
+NFL,DAL,2020,2020,Dallas Cowboys,16,6,10,0,ESPN,DAL
+NFL,DEN,2020,2020,Denver Broncos,16,5,11,0,ESPN,DEN
+NFL,DET,2020,2020,Detroit Lions,16,5,11,0,ESPN,DET
+NFL,GB,2020,2020,Green Bay Packers,16,13,3,0,ESPN,GB
+NFL,HOU,2020,2020,Houston Texans,16,4,12,0,ESPN,HOU
+NFL,IND,2020,2020,Indianapolis Colts,16,11,5,0,ESPN,IND
+NFL,JAX,2020,2020,Jacksonville Jaguars,16,1,15,0,ESPN,JAX
+NFL,KC,2020,2020,Kansas City Chiefs,16,14,2,0,ESPN,KC
+NFL,LV,2020,2020,Las Vegas Raiders,16,8,8,0,ESPN,LV
+NFL,LAC,2020,2020,Los Angeles Chargers,16,7,9,0,ESPN,LAC
+NFL,LAR,2020,2020,Los Angeles Rams,16,10,6,0,ESPN,LAR
+NFL,MIA,2020,2020,Miami Dolphins,16,10,6,0,ESPN,MIA
+NFL,MIN,2020,2020,Minnesota Vikings,16,7,9,0,ESPN,MIN
+NFL,NE,2020,2020,New England Patriots,16,7,9,0,ESPN,NE
+NFL,NO,2020,2020,New Orleans Saints,16,12,4,0,ESPN,NO
+NFL,NYG,2020,2020,New York Giants,16,6,10,0,ESPN,NYG
+NFL,NYJ,2020,2020,New York Jets,16,2,14,0,ESPN,NYJ
+NFL,PHI,2020,2020,Philadelphia Eagles,16,4,11,1,ESPN,PHI
+NFL,PIT,2020,2020,Pittsburgh Steelers,16,12,4,0,ESPN,PIT
+NFL,SF,2020,2020,San Francisco 49ers,16,6,10,0,ESPN,SF
+NFL,SEA,2020,2020,Seattle Seahawks,16,12,4,0,ESPN,SEA
+NFL,TB,2020,2020,Tampa Bay Buccaneers,16,11,5,0,ESPN,TB
+NFL,TEN,2020,2020,Tennessee Titans,16,11,5,0,ESPN,TEN
+NFL,WSH,2020,2020,Washington Football Team,16,7,9,0,ESPN,WSH
+NFL,ARI,2021,2021,Arizona Cardinals,17,11,6,0,ESPN,ARI
+NFL,ATL,2021,2021,Atlanta Falcons,17,7,10,0,ESPN,ATL
+NFL,BAL,2021,2021,Baltimore Ravens,17,8,9,0,ESPN,BAL
+NFL,BUF,2021,2021,Buffalo Bills,17,11,6,0,ESPN,BUF
+NFL,CAR,2021,2021,Carolina Panthers,17,5,12,0,ESPN,CAR
+NFL,CHI,2021,2021,Chicago Bears,17,6,11,0,ESPN,CHI
+NFL,CIN,2021,2021,Cincinnati Bengals,17,10,7,0,ESPN,CIN
+NFL,CLE,2021,2021,Cleveland Browns,17,8,9,0,ESPN,CLE
+NFL,DAL,2021,2021,Dallas Cowboys,17,12,5,0,ESPN,DAL
+NFL,DEN,2021,2021,Denver Broncos,17,7,10,0,ESPN,DEN
+NFL,DET,2021,2021,Detroit Lions,17,3,13,1,ESPN,DET
+NFL,GB,2021,2021,Green Bay Packers,17,13,4,0,ESPN,GB
+NFL,HOU,2021,2021,Houston Texans,17,4,13,0,ESPN,HOU
+NFL,IND,2021,2021,Indianapolis Colts,17,9,8,0,ESPN,IND
+NFL,JAX,2021,2021,Jacksonville Jaguars,17,3,14,0,ESPN,JAX
+NFL,KC,2021,2021,Kansas City Chiefs,17,12,5,0,ESPN,KC
+NFL,LV,2021,2021,Las Vegas Raiders,17,10,7,0,ESPN,LV
+NFL,LAC,2021,2021,Los Angeles Chargers,17,9,8,0,ESPN,LAC
+NFL,LAR,2021,2021,Los Angeles Rams,17,12,5,0,ESPN,LAR
+NFL,MIA,2021,2021,Miami Dolphins,17,9,8,0,ESPN,MIA
+NFL,MIN,2021,2021,Minnesota Vikings,17,8,9,0,ESPN,MIN
+NFL,NE,2021,2021,New England Patriots,17,10,7,0,ESPN,NE
+NFL,NO,2021,2021,New Orleans Saints,17,9,8,0,ESPN,NO
+NFL,NYG,2021,2021,New York Giants,17,4,13,0,ESPN,NYG
+NFL,NYJ,2021,2021,New York Jets,17,4,13,0,ESPN,NYJ
+NFL,PHI,2021,2021,Philadelphia Eagles,17,9,8,0,ESPN,PHI
+NFL,PIT,2021,2021,Pittsburgh Steelers,17,9,7,1,ESPN,PIT
+NFL,SF,2021,2021,San Francisco 49ers,17,10,7,0,ESPN,SF
+NFL,SEA,2021,2021,Seattle Seahawks,17,7,10,0,ESPN,SEA
+NFL,TB,2021,2021,Tampa Bay Buccaneers,17,13,4,0,ESPN,TB
+NFL,TEN,2021,2021,Tennessee Titans,17,12,5,0,ESPN,TEN
+NFL,WSH,2021,2021,Washington Football Team,17,7,10,0,ESPN,WSH
+NFL,ARI,2022,2022,Arizona Cardinals,17,4,13,0,ESPN,ARI
+NFL,ATL,2022,2022,Atlanta Falcons,17,7,10,0,ESPN,ATL
+NFL,BAL,2022,2022,Baltimore Ravens,17,10,7,0,ESPN,BAL
+NFL,BUF,2022,2022,Buffalo Bills,16,13,3,0,ESPN,BUF
+NFL,CAR,2022,2022,Carolina Panthers,17,7,10,0,ESPN,CAR
+NFL,CHI,2022,2022,Chicago Bears,17,3,14,0,ESPN,CHI
+NFL,CIN,2022,2022,Cincinnati Bengals,16,12,4,0,ESPN,CIN
+NFL,CLE,2022,2022,Cleveland Browns,17,7,10,0,ESPN,CLE
+NFL,DAL,2022,2022,Dallas Cowboys,17,12,5,0,ESPN,DAL
+NFL,DEN,2022,2022,Denver Broncos,17,5,12,0,ESPN,DEN
+NFL,DET,2022,2022,Detroit Lions,17,9,8,0,ESPN,DET
+NFL,GB,2022,2022,Green Bay Packers,17,8,9,0,ESPN,GB
+NFL,HOU,2022,2022,Houston Texans,17,3,13,1,ESPN,HOU
+NFL,IND,2022,2022,Indianapolis Colts,17,4,12,1,ESPN,IND
+NFL,JAX,2022,2022,Jacksonville Jaguars,17,9,8,0,ESPN,JAX
+NFL,KC,2022,2022,Kansas City Chiefs,17,14,3,0,ESPN,KC
+NFL,LV,2022,2022,Las Vegas Raiders,17,6,11,0,ESPN,LV
+NFL,LAC,2022,2022,Los Angeles Chargers,17,10,7,0,ESPN,LAC
+NFL,LAR,2022,2022,Los Angeles Rams,17,5,12,0,ESPN,LAR
+NFL,MIA,2022,2022,Miami Dolphins,17,9,8,0,ESPN,MIA
+NFL,MIN,2022,2022,Minnesota Vikings,17,13,4,0,ESPN,MIN
+NFL,NE,2022,2022,New England Patriots,17,8,9,0,ESPN,NE
+NFL,NO,2022,2022,New Orleans Saints,17,7,10,0,ESPN,NO
+NFL,NYG,2022,2022,New York Giants,17,9,7,1,ESPN,NYG
+NFL,NYJ,2022,2022,New York Jets,17,7,10,0,ESPN,NYJ
+NFL,PHI,2022,2022,Philadelphia Eagles,17,14,3,0,ESPN,PHI
+NFL,PIT,2022,2022,Pittsburgh Steelers,17,9,8,0,ESPN,PIT
+NFL,SF,2022,2022,San Francisco 49ers,17,13,4,0,ESPN,SF
+NFL,SEA,2022,2022,Seattle Seahawks,17,9,8,0,ESPN,SEA
+NFL,TB,2022,2022,Tampa Bay Buccaneers,17,8,9,0,ESPN,TB
+NFL,TEN,2022,2022,Tennessee Titans,17,7,10,0,ESPN,TEN
+NFL,WSH,2022,2022,Washington Commanders,17,8,8,1,ESPN,WSH
+NFL,ARI,2023,2023,Arizona Cardinals,17,4,13,0,ESPN,ARI
+NFL,ATL,2023,2023,Atlanta Falcons,17,7,10,0,ESPN,ATL
+NFL,BAL,2023,2023,Baltimore Ravens,17,13,4,0,ESPN,BAL
+NFL,BUF,2023,2023,Buffalo Bills,17,11,6,0,ESPN,BUF
+NFL,CAR,2023,2023,Carolina Panthers,17,2,15,0,ESPN,CAR
+NFL,CHI,2023,2023,Chicago Bears,17,7,10,0,ESPN,CHI
+NFL,CIN,2023,2023,Cincinnati Bengals,17,9,8,0,ESPN,CIN
+NFL,CLE,2023,2023,Cleveland Browns,17,11,6,0,ESPN,CLE
+NFL,DAL,2023,2023,Dallas Cowboys,17,12,5,0,ESPN,DAL
+NFL,DEN,2023,2023,Denver Broncos,17,8,9,0,ESPN,DEN
+NFL,DET,2023,2023,Detroit Lions,17,12,5,0,ESPN,DET
+NFL,GB,2023,2023,Green Bay Packers,17,9,8,0,ESPN,GB
+NFL,HOU,2023,2023,Houston Texans,17,10,7,0,ESPN,HOU
+NFL,IND,2023,2023,Indianapolis Colts,17,9,8,0,ESPN,IND
+NFL,JAX,2023,2023,Jacksonville Jaguars,17,9,8,0,ESPN,JAX
+NFL,KC,2023,2023,Kansas City Chiefs,17,11,6,0,ESPN,KC
+NFL,LV,2023,2023,Las Vegas Raiders,17,8,9,0,ESPN,LV
+NFL,LAC,2023,2023,Los Angeles Chargers,17,5,12,0,ESPN,LAC
+NFL,LAR,2023,2023,Los Angeles Rams,17,10,7,0,ESPN,LAR
+NFL,MIA,2023,2023,Miami Dolphins,17,11,6,0,ESPN,MIA
+NFL,MIN,2023,2023,Minnesota Vikings,17,7,10,0,ESPN,MIN
+NFL,NE,2023,2023,New England Patriots,17,4,13,0,ESPN,NE
+NFL,NO,2023,2023,New Orleans Saints,17,9,8,0,ESPN,NO
+NFL,NYG,2023,2023,New York Giants,17,6,11,0,ESPN,NYG
+NFL,NYJ,2023,2023,New York Jets,17,7,10,0,ESPN,NYJ
+NFL,PHI,2023,2023,Philadelphia Eagles,17,11,6,0,ESPN,PHI
+NFL,PIT,2023,2023,Pittsburgh Steelers,17,10,7,0,ESPN,PIT
+NFL,SF,2023,2023,San Francisco 49ers,17,12,5,0,ESPN,SF
+NFL,SEA,2023,2023,Seattle Seahawks,17,9,8,0,ESPN,SEA
+NFL,TB,2023,2023,Tampa Bay Buccaneers,17,9,8,0,ESPN,TB
+NFL,TEN,2023,2023,Tennessee Titans,17,6,11,0,ESPN,TEN
+NFL,WSH,2023,2023,Washington Commanders,17,4,13,0,ESPN,WSH
+NFL,ARI,2024,2024,Arizona Cardinals,17,8,9,0,ESPN,ARI
+NFL,ATL,2024,2024,Atlanta Falcons,17,8,9,0,ESPN,ATL
+NFL,BAL,2024,2024,Baltimore Ravens,17,12,5,0,ESPN,BAL
+NFL,BUF,2024,2024,Buffalo Bills,17,13,4,0,ESPN,BUF
+NFL,CAR,2024,2024,Carolina Panthers,17,5,12,0,ESPN,CAR
+NFL,CHI,2024,2024,Chicago Bears,17,5,12,0,ESPN,CHI
+NFL,CIN,2024,2024,Cincinnati Bengals,17,9,8,0,ESPN,CIN
+NFL,CLE,2024,2024,Cleveland Browns,17,3,14,0,ESPN,CLE
+NFL,DAL,2024,2024,Dallas Cowboys,17,7,10,0,ESPN,DAL
+NFL,DEN,2024,2024,Denver Broncos,17,10,7,0,ESPN,DEN
+NFL,DET,2024,2024,Detroit Lions,17,15,2,0,ESPN,DET
+NFL,GB,2024,2024,Green Bay Packers,17,11,6,0,ESPN,GB
+NFL,HOU,2024,2024,Houston Texans,17,10,7,0,ESPN,HOU
+NFL,IND,2024,2024,Indianapolis Colts,17,8,9,0,ESPN,IND
+NFL,JAX,2024,2024,Jacksonville Jaguars,17,4,13,0,ESPN,JAX
+NFL,KC,2024,2024,Kansas City Chiefs,17,15,2,0,ESPN,KC
+NFL,LV,2024,2024,Las Vegas Raiders,17,4,13,0,ESPN,LV
+NFL,LAC,2024,2024,Los Angeles Chargers,17,11,6,0,ESPN,LAC
+NFL,LAR,2024,2024,Los Angeles Rams,17,10,7,0,ESPN,LAR
+NFL,MIA,2024,2024,Miami Dolphins,17,8,9,0,ESPN,MIA
+NFL,MIN,2024,2024,Minnesota Vikings,17,14,3,0,ESPN,MIN
+NFL,NE,2024,2024,New England Patriots,17,4,13,0,ESPN,NE
+NFL,NO,2024,2024,New Orleans Saints,17,5,12,0,ESPN,NO
+NFL,NYG,2024,2024,New York Giants,17,3,14,0,ESPN,NYG
+NFL,NYJ,2024,2024,New York Jets,17,5,12,0,ESPN,NYJ
+NFL,PHI,2024,2024,Philadelphia Eagles,17,14,3,0,ESPN,PHI
+NFL,PIT,2024,2024,Pittsburgh Steelers,17,10,7,0,ESPN,PIT
+NFL,SF,2024,2024,San Francisco 49ers,17,6,11,0,ESPN,SF
+NFL,SEA,2024,2024,Seattle Seahawks,17,10,7,0,ESPN,SEA
+NFL,TB,2024,2024,Tampa Bay Buccaneers,17,10,7,0,ESPN,TB
+NFL,TEN,2024,2024,Tennessee Titans,17,3,14,0,ESPN,TEN
+NFL,WSH,2024,2024,Washington Commanders,17,12,5,0,ESPN,WSH
+NFL,ARI,2025,2025,Arizona Cardinals,17,3,14,0,ESPN,ARI
+NFL,ATL,2025,2025,Atlanta Falcons,17,8,9,0,ESPN,ATL
+NFL,BAL,2025,2025,Baltimore Ravens,17,8,9,0,ESPN,BAL
+NFL,BUF,2025,2025,Buffalo Bills,17,12,5,0,ESPN,BUF
+NFL,CAR,2025,2025,Carolina Panthers,17,8,9,0,ESPN,CAR
+NFL,CHI,2025,2025,Chicago Bears,17,11,6,0,ESPN,CHI
+NFL,CIN,2025,2025,Cincinnati Bengals,17,6,11,0,ESPN,CIN
+NFL,CLE,2025,2025,Cleveland Browns,17,5,12,0,ESPN,CLE
+NFL,DAL,2025,2025,Dallas Cowboys,17,7,9,1,ESPN,DAL
+NFL,DEN,2025,2025,Denver Broncos,17,14,3,0,ESPN,DEN
+NFL,DET,2025,2025,Detroit Lions,17,9,8,0,ESPN,DET
+NFL,GB,2025,2025,Green Bay Packers,17,9,7,1,ESPN,GB
+NFL,HOU,2025,2025,Houston Texans,17,12,5,0,ESPN,HOU
+NFL,IND,2025,2025,Indianapolis Colts,17,8,9,0,ESPN,IND
+NFL,JAX,2025,2025,Jacksonville Jaguars,17,13,4,0,ESPN,JAX
+NFL,KC,2025,2025,Kansas City Chiefs,17,6,11,0,ESPN,KC
+NFL,LV,2025,2025,Las Vegas Raiders,17,3,14,0,ESPN,LV
+NFL,LAC,2025,2025,Los Angeles Chargers,17,11,6,0,ESPN,LAC
+NFL,LAR,2025,2025,Los Angeles Rams,17,12,5,0,ESPN,LAR
+NFL,MIA,2025,2025,Miami Dolphins,17,7,10,0,ESPN,MIA
+NFL,MIN,2025,2025,Minnesota Vikings,17,9,8,0,ESPN,MIN
+NFL,NE,2025,2025,New England Patriots,17,14,3,0,ESPN,NE
+NFL,NO,2025,2025,New Orleans Saints,17,6,11,0,ESPN,NO
+NFL,NYG,2025,2025,New York Giants,17,4,13,0,ESPN,NYG
+NFL,NYJ,2025,2025,New York Jets,17,3,14,0,ESPN,NYJ
+NFL,PHI,2025,2025,Philadelphia Eagles,17,11,6,0,ESPN,PHI
+NFL,PIT,2025,2025,Pittsburgh Steelers,17,10,7,0,ESPN,PIT
+NFL,SF,2025,2025,San Francisco 49ers,17,12,5,0,ESPN,SF
+NFL,SEA,2025,2025,Seattle Seahawks,17,14,3,0,ESPN,SEA
+NFL,TB,2025,2025,Tampa Bay Buccaneers,17,8,9,0,ESPN,TB
+NFL,TEN,2025,2025,Tennessee Titans,17,3,14,0,ESPN,TEN
+NFL,WSH,2025,2025,Washington Commanders,17,5,12,0,ESPN,WSH

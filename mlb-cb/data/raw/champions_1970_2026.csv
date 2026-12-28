@@ -1,0 +1,226 @@
+league,year,champion,franchise
+NFL,1970,Baltimore Colts,IND
+NFL,1971,Dallas Cowboys,DAL
+NFL,1972,Miami Dolphins,MIA
+NFL,1973,Miami Dolphins,MIA
+NFL,1974,Pittsburgh Steelers,PIT
+NFL,1975,Pittsburgh Steelers,PIT
+NFL,1976,Oakland Raiders,LV
+NFL,1977,Dallas Cowboys,DAL
+NFL,1978,Pittsburgh Steelers,PIT
+NFL,1979,Pittsburgh Steelers,PIT
+NFL,1980,Oakland Raiders,LV
+NFL,1981,San Francisco 49ers,SF
+NFL,1982,Washington Redskins,WSH
+NFL,1983,Los Angeles Raiders,LV
+NFL,1984,San Francisco 49ers,SF
+NFL,1985,Chicago Bears,CHI
+NFL,1986,New York Giants,NYG
+NFL,1987,Washington Redskins,WSH
+NFL,1988,San Francisco 49ers,SF
+NFL,1989,San Francisco 49ers,SF
+NFL,1990,New York Giants,NYG
+NFL,1991,Washington Redskins,WSH
+NFL,1992,Dallas Cowboys,DAL
+NFL,1993,Dallas Cowboys,DAL
+NFL,1994,San Francisco 49ers,SF
+NFL,1995,Dallas Cowboys,DAL
+NFL,1996,Green Bay Packers,GB
+NFL,1997,Denver Broncos,DEN
+NFL,1998,Denver Broncos,DEN
+NFL,1999,St. Louis Rams,LAR
+NFL,2000,Baltimore Ravens,BAL
+NFL,2001,New England Patriots,NE
+NFL,2002,Tampa Bay Buccaneers,TB
+NFL,2003,New England Patriots,NE
+NFL,2004,New England Patriots,NE
+NFL,2005,Pittsburgh Steelers,PIT
+NFL,2006,Indianapolis Colts,IND
+NFL,2007,New York Giants,NYG
+NFL,2008,Pittsburgh Steelers,PIT
+NFL,2009,New Orleans Saints,NO
+NFL,2010,Green Bay Packers,GB
+NFL,2011,New York Giants,NYG
+NFL,2012,Baltimore Ravens,BAL
+NFL,2013,Seattle Seahawks,SEA
+NFL,2014,New England Patriots,NE
+NFL,2015,Denver Broncos,DEN
+NFL,2016,New England Patriots,NE
+NFL,2017,Philadelphia Eagles,PHI
+NFL,2018,New England Patriots,NE
+NFL,2019,Kansas City Chiefs,KC
+NFL,2020,Tampa Bay Buccaneers,TB
+NFL,2021,Los Angeles Rams,LAR
+NFL,2022,Kansas City Chiefs,KC
+NFL,2023,Kansas City Chiefs,KC
+NFL,2024,Philadelphia Eagles,PHI
+NFL,2025,Seattle Seahawks,SEA
+NBA,1970,New York Knicks,NYK
+NBA,1971,Milwaukee Bucks,MIL
+NBA,1972,Los Angeles Lakers,LAL
+NBA,1973,New York Knicks,NYK
+NBA,1974,Boston Celtics,BOS
+NBA,1975,Golden State Warriors,GSW
+NBA,1976,Boston Celtics,BOS
+NBA,1977,Portland Trail Blazers,POR
+NBA,1978,Washington Bullets,WAS
+NBA,1979,Seattle SuperSonics,OKC
+NBA,1980,Los Angeles Lakers,LAL
+NBA,1981,Boston Celtics,BOS
+NBA,1982,Los Angeles Lakers,LAL
+NBA,1983,Philadelphia 76ers,PHI
+NBA,1984,Boston Celtics,BOS
+NBA,1985,Los Angeles Lakers,LAL
+NBA,1986,Boston Celtics,BOS
+NBA,1987,Los Angeles Lakers,LAL
+NBA,1988,Los Angeles Lakers,LAL
+NBA,1989,Detroit Pistons,DET
+NBA,1990,Detroit Pistons,DET
+NBA,1991,Chicago Bulls,CHI
+NBA,1992,Chicago Bulls,CHI
+NBA,1993,Chicago Bulls,CHI
+NBA,1994,Houston Rockets,HOU
+NBA,1995,Houston Rockets,HOU
+NBA,1996,Chicago Bulls,CHI
+NBA,1997,Chicago Bulls,CHI
+NBA,1998,Chicago Bulls,CHI
+NBA,1999,San Antonio Spurs,SAS
+NBA,2000,Los Angeles Lakers,LAL
+NBA,2001,Los Angeles Lakers,LAL
+NBA,2002,Los Angeles Lakers,LAL
+NBA,2003,San Antonio Spurs,SAS
+NBA,2004,Detroit Pistons,DET
+NBA,2005,San Antonio Spurs,SAS
+NBA,2006,Miami Heat,MIA
+NBA,2007,San Antonio Spurs,SAS
+NBA,2008,Boston Celtics,BOS
+NBA,2009,Los Angeles Lakers,LAL
+NBA,2010,Los Angeles Lakers,LAL
+NBA,2011,Dallas Mavericks,DAL
+NBA,2012,Miami Heat,MIA
+NBA,2013,Miami Heat,MIA
+NBA,2014,San Antonio Spurs,SAS
+NBA,2015,Golden State Warriors,GSW
+NBA,2016,Cleveland Cavaliers,CLE
+NBA,2017,Golden State Warriors,GSW
+NBA,2018,Golden State Warriors,GSW
+NBA,2019,Toronto Raptors,TOR
+NBA,2020,Los Angeles Lakers,LAL
+NBA,2021,Milwaukee Bucks,MIL
+NBA,2022,Golden State Warriors,GSW
+NBA,2023,Denver Nuggets,DEN
+NBA,2024,Boston Celtics,BOS
+NBA,2025,Oklahoma City Thunder,OKC
+NBA,2026,New York Knicks,NYK
+MLB,1970,Baltimore Orioles,BAL
+MLB,1971,Pittsburgh Pirates,PIT
+MLB,1972,Oakland Athletics,OAK
+MLB,1973,Oakland Athletics,OAK
+MLB,1974,Oakland Athletics,OAK
+MLB,1975,Cincinnati Reds,CIN
+MLB,1976,Cincinnati Reds,CIN
+MLB,1977,New York Yankees,NYY
+MLB,1978,New York Yankees,NYY
+MLB,1979,Pittsburgh Pirates,PIT
+MLB,1980,Philadelphia Phillies,PHI
+MLB,1981,Los Angeles Dodgers,LAD
+MLB,1982,St. Louis Cardinals,STL
+MLB,1983,Baltimore Orioles,BAL
+MLB,1984,Detroit Tigers,DET
+MLB,1985,Kansas City Royals,KCR
+MLB,1986,New York Mets,NYM
+MLB,1987,Minnesota Twins,MIN
+MLB,1988,Los Angeles Dodgers,LAD
+MLB,1989,Oakland Athletics,OAK
+MLB,1990,Cincinnati Reds,CIN
+MLB,1991,Minnesota Twins,MIN
+MLB,1992,Toronto Blue Jays,TOR
+MLB,1993,Toronto Blue Jays,TOR
+MLB,1995,Atlanta Braves,ATL
+MLB,1996,New York Yankees,NYY
+MLB,1997,Florida Marlins,FLA
+MLB,1998,New York Yankees,NYY
+MLB,1999,New York Yankees,NYY
+MLB,2000,New York Yankees,NYY
+MLB,2001,Arizona Diamondbacks,ARI
+MLB,2002,Anaheim Angels,ANA
+MLB,2003,Florida Marlins,FLA
+MLB,2004,Boston Red Sox,BOS
+MLB,2005,Chicago White Sox,CHW
+MLB,2006,St. Louis Cardinals,STL
+MLB,2007,Boston Red Sox,BOS
+MLB,2008,Philadelphia Phillies,PHI
+MLB,2009,New York Yankees,NYY
+MLB,2010,San Francisco Giants,SFG
+MLB,2011,St. Louis Cardinals,STL
+MLB,2012,San Francisco Giants,SFG
+MLB,2013,Boston Red Sox,BOS
+MLB,2014,San Francisco Giants,SFG
+MLB,2015,Kansas City Royals,KCR
+MLB,2016,Chicago Cubs,CHC
+MLB,2017,Houston Astros,HOU
+MLB,2018,Boston Red Sox,BOS
+MLB,2019,Washington Nationals,WSN
+MLB,2020,Los Angeles Dodgers,LAD
+MLB,2021,Atlanta Braves,ATL
+MLB,2022,Houston Astros,HOU
+MLB,2023,Texas Rangers,TEX
+MLB,2024,Los Angeles Dodgers,LAD
+MLB,2025,Los Angeles Dodgers,LAD
+MLB,2026,Milwaukee Brewers,MIL
+NHL,1970,Boston Bruins,BOS
+NHL,1971,Montreal Canadiens,MTL
+NHL,1972,Boston Bruins,BOS
+NHL,1973,Montreal Canadiens,MTL
+NHL,1974,Philadelphia Flyers,PHI
+NHL,1975,Philadelphia Flyers,PHI
+NHL,1976,Montreal Canadiens,MTL
+NHL,1977,Montreal Canadiens,MTL
+NHL,1978,Montreal Canadiens,MTL
+NHL,1979,Montreal Canadiens,MTL
+NHL,1980,New York Islanders,NYI
+NHL,1981,New York Islanders,NYI
+NHL,1982,New York Islanders,NYI
+NHL,1983,New York Islanders,NYI
+NHL,1984,Edmonton Oilers,EDM
+NHL,1985,Edmonton Oilers,EDM
+NHL,1986,Montreal Canadiens,MTL
+NHL,1987,Edmonton Oilers,EDM
+NHL,1988,Edmonton Oilers,EDM
+NHL,1989,Calgary Flames,CGY
+NHL,1990,Edmonton Oilers,EDM
+NHL,1991,Pittsburgh Penguins,PIT
+NHL,1992,Pittsburgh Penguins,PIT
+NHL,1993,Montreal Canadiens,MTL
+NHL,1994,New York Rangers,NYR
+NHL,1995,New Jersey Devils,NJD
+NHL,1996,Colorado Avalanche,COL
+NHL,1997,Detroit Red Wings,DET
+NHL,1998,Detroit Red Wings,DET
+NHL,1999,Dallas Stars,DAL
+NHL,2000,New Jersey Devils,NJD
+NHL,2001,Colorado Avalanche,COL
+NHL,2002,Detroit Red Wings,DET
+NHL,2003,New Jersey Devils,NJD
+NHL,2004,Tampa Bay Lightning,TBL
+NHL,2006,Carolina Hurricanes,CAR
+NHL,2007,Anaheim Ducks,ANA
+NHL,2008,Detroit Red Wings,DET
+NHL,2009,Pittsburgh Penguins,PIT
+NHL,2010,Chicago Blackhawks,CHI
+NHL,2011,Boston Bruins,BOS
+NHL,2012,Los Angeles Kings,LAK
+NHL,2013,Chicago Blackhawks,CHI
+NHL,2014,Los Angeles Kings,LAK
+NHL,2015,Chicago Blackhawks,CHI
+NHL,2016,Pittsburgh Penguins,PIT
+NHL,2017,Pittsburgh Penguins,PIT
+NHL,2018,Washington Capitals,WSH
+NHL,2019,St. Louis Blues,STL
+NHL,2020,Tampa Bay Lightning,TBL
+NHL,2021,Tampa Bay Lightning,TBL
+NHL,2022,Colorado Avalanche,COL
+NHL,2023,Vegas Golden Knights,VEG
+NHL,2024,Florida Panthers,FLA
+NHL,2025,Florida Panthers,FLA
+NHL,2026,Carolina Hurricanes,CAR

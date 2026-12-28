@@ -1,0 +1,1595 @@
+league,franchise,season,year,team,g,w,l,t,source
+MLB,ATL,1970,1970,Atlanta Braves,162,76,86,0,Baseball-Reference
+MLB,BAL,1970,1970,Baltimore Orioles,162,108,54,0,Baseball-Reference
+MLB,BOS,1970,1970,Boston Red Sox,162,87,75,0,Baseball-Reference
+MLB,ANA,1970,1970,California Angels,162,86,76,0,Baseball-Reference
+MLB,CHC,1970,1970,Chicago Cubs,162,84,78,0,Baseball-Reference
+MLB,CHW,1970,1970,Chicago White Sox,162,56,106,0,Baseball-Reference
+MLB,CIN,1970,1970,Cincinnati Reds,162,102,60,0,Baseball-Reference
+MLB,CLE,1970,1970,Cleveland Indians,162,76,86,0,Baseball-Reference
+MLB,DET,1970,1970,Detroit Tigers,162,79,83,0,Baseball-Reference
+MLB,HOU,1970,1970,Houston Astros,162,79,83,0,Baseball-Reference
+MLB,KCR,1970,1970,Kansas City Royals,162,65,97,0,Baseball-Reference
+MLB,LAD,1970,1970,Los Angeles Dodgers,161,87,74,0,Baseball-Reference
+MLB,MIL,1970,1970,Milwaukee Brewers,163,65,97,1,Baseball-Reference
+MLB,MIN,1970,1970,Minnesota Twins,162,98,64,0,Baseball-Reference
+MLB,WSN,1970,1970,Montreal Expos,162,73,89,0,Baseball-Reference
+MLB,NYM,1970,1970,New York Mets,162,83,79,0,Baseball-Reference
+MLB,NYY,1970,1970,New York Yankees,163,93,69,1,Baseball-Reference
+MLB,OAK,1970,1970,Oakland Athletics,162,89,73,0,Baseball-Reference
+MLB,PHI,1970,1970,Philadelphia Phillies,161,73,88,0,Baseball-Reference
+MLB,PIT,1970,1970,Pittsburgh Pirates,162,89,73,0,Baseball-Reference
+MLB,SDP,1970,1970,San Diego Padres,162,63,99,0,Baseball-Reference
+MLB,SFG,1970,1970,San Francisco Giants,162,86,76,0,Baseball-Reference
+MLB,STL,1970,1970,St. Louis Cardinals,162,76,86,0,Baseball-Reference
+MLB,TEX,1970,1970,Washington Senators,162,70,92,0,Baseball-Reference
+MLB,ATL,1971,1971,Atlanta Braves,162,82,80,0,Baseball-Reference
+MLB,BAL,1971,1971,Baltimore Orioles,158,101,57,0,Baseball-Reference
+MLB,BOS,1971,1971,Boston Red Sox,162,85,77,0,Baseball-Reference
+MLB,ANA,1971,1971,California Angels,162,76,86,0,Baseball-Reference
+MLB,CHC,1971,1971,Chicago Cubs,162,83,79,0,Baseball-Reference
+MLB,CHW,1971,1971,Chicago White Sox,162,79,83,0,Baseball-Reference
+MLB,CIN,1971,1971,Cincinnati Reds,162,79,83,0,Baseball-Reference
+MLB,CLE,1971,1971,Cleveland Indians,162,60,102,0,Baseball-Reference
+MLB,DET,1971,1971,Detroit Tigers,162,91,71,0,Baseball-Reference
+MLB,HOU,1971,1971,Houston Astros,162,79,83,0,Baseball-Reference
+MLB,KCR,1971,1971,Kansas City Royals,161,85,76,0,Baseball-Reference
+MLB,LAD,1971,1971,Los Angeles Dodgers,162,89,73,0,Baseball-Reference
+MLB,MIL,1971,1971,Milwaukee Brewers,161,69,92,0,Baseball-Reference
+MLB,MIN,1971,1971,Minnesota Twins,160,74,86,0,Baseball-Reference
+MLB,WSN,1971,1971,Montreal Expos,162,71,90,1,Baseball-Reference
+MLB,NYM,1971,1971,New York Mets,162,83,79,0,Baseball-Reference
+MLB,NYY,1971,1971,New York Yankees,162,82,80,0,Baseball-Reference
+MLB,OAK,1971,1971,Oakland Athletics,161,101,60,0,Baseball-Reference
+MLB,PHI,1971,1971,Philadelphia Phillies,162,67,95,0,Baseball-Reference
+MLB,PIT,1971,1971,Pittsburgh Pirates,162,97,65,0,Baseball-Reference
+MLB,SDP,1971,1971,San Diego Padres,161,61,100,0,Baseball-Reference
+MLB,SFG,1971,1971,San Francisco Giants,162,90,72,0,Baseball-Reference
+MLB,STL,1971,1971,St. Louis Cardinals,163,90,72,1,Baseball-Reference
+MLB,TEX,1971,1971,Washington Senators,159,63,96,0,Baseball-Reference
+MLB,ATL,1972,1972,Atlanta Braves,155,70,84,1,Baseball-Reference
+MLB,BAL,1972,1972,Baltimore Orioles,154,80,74,0,Baseball-Reference
+MLB,BOS,1972,1972,Boston Red Sox,155,85,70,0,Baseball-Reference
+MLB,ANA,1972,1972,California Angels,155,75,80,0,Baseball-Reference
+MLB,CHC,1972,1972,Chicago Cubs,156,85,70,1,Baseball-Reference
+MLB,CHW,1972,1972,Chicago White Sox,154,87,67,0,Baseball-Reference
+MLB,CIN,1972,1972,Cincinnati Reds,154,95,59,0,Baseball-Reference
+MLB,CLE,1972,1972,Cleveland Indians,156,72,84,0,Baseball-Reference
+MLB,DET,1972,1972,Detroit Tigers,156,86,70,0,Baseball-Reference
+MLB,HOU,1972,1972,Houston Astros,153,84,69,0,Baseball-Reference
+MLB,KCR,1972,1972,Kansas City Royals,154,76,78,0,Baseball-Reference
+MLB,LAD,1972,1972,Los Angeles Dodgers,155,85,70,0,Baseball-Reference
+MLB,MIL,1972,1972,Milwaukee Brewers,156,65,91,0,Baseball-Reference
+MLB,MIN,1972,1972,Minnesota Twins,154,77,77,0,Baseball-Reference
+MLB,WSN,1972,1972,Montreal Expos,156,70,86,0,Baseball-Reference
+MLB,NYM,1972,1972,New York Mets,156,83,73,0,Baseball-Reference
+MLB,NYY,1972,1972,New York Yankees,155,79,76,0,Baseball-Reference
+MLB,OAK,1972,1972,Oakland Athletics,155,93,62,0,Baseball-Reference
+MLB,PHI,1972,1972,Philadelphia Phillies,156,59,97,0,Baseball-Reference
+MLB,PIT,1972,1972,Pittsburgh Pirates,155,96,59,0,Baseball-Reference
+MLB,SDP,1972,1972,San Diego Padres,153,58,95,0,Baseball-Reference
+MLB,SFG,1972,1972,San Francisco Giants,155,69,86,0,Baseball-Reference
+MLB,STL,1972,1972,St. Louis Cardinals,156,75,81,0,Baseball-Reference
+MLB,TEX,1972,1972,Texas Rangers,154,54,100,0,Baseball-Reference
+MLB,ATL,1973,1973,Atlanta Braves,162,76,85,1,Baseball-Reference
+MLB,BAL,1973,1973,Baltimore Orioles,162,97,65,0,Baseball-Reference
+MLB,BOS,1973,1973,Boston Red Sox,162,89,73,0,Baseball-Reference
+MLB,ANA,1973,1973,California Angels,162,79,83,0,Baseball-Reference
+MLB,CHC,1973,1973,Chicago Cubs,161,77,84,0,Baseball-Reference
+MLB,CHW,1973,1973,Chicago White Sox,162,77,85,0,Baseball-Reference
+MLB,CIN,1973,1973,Cincinnati Reds,162,99,63,0,Baseball-Reference
+MLB,CLE,1973,1973,Cleveland Indians,162,71,91,0,Baseball-Reference
+MLB,DET,1973,1973,Detroit Tigers,162,85,77,0,Baseball-Reference
+MLB,HOU,1973,1973,Houston Astros,162,82,80,0,Baseball-Reference
+MLB,KCR,1973,1973,Kansas City Royals,162,88,74,0,Baseball-Reference
+MLB,LAD,1973,1973,Los Angeles Dodgers,162,95,66,1,Baseball-Reference
+MLB,MIL,1973,1973,Milwaukee Brewers,162,74,88,0,Baseball-Reference
+MLB,MIN,1973,1973,Minnesota Twins,162,81,81,0,Baseball-Reference
+MLB,WSN,1973,1973,Montreal Expos,162,79,83,0,Baseball-Reference
+MLB,NYM,1973,1973,New York Mets,161,82,79,0,Baseball-Reference
+MLB,NYY,1973,1973,New York Yankees,162,80,82,0,Baseball-Reference
+MLB,OAK,1973,1973,Oakland Athletics,162,94,68,0,Baseball-Reference
+MLB,PHI,1973,1973,Philadelphia Phillies,162,71,91,0,Baseball-Reference
+MLB,PIT,1973,1973,Pittsburgh Pirates,162,80,82,0,Baseball-Reference
+MLB,SDP,1973,1973,San Diego Padres,162,60,102,0,Baseball-Reference
+MLB,SFG,1973,1973,San Francisco Giants,162,88,74,0,Baseball-Reference
+MLB,STL,1973,1973,St. Louis Cardinals,162,81,81,0,Baseball-Reference
+MLB,TEX,1973,1973,Texas Rangers,162,57,105,0,Baseball-Reference
+MLB,ATL,1974,1974,Atlanta Braves,163,88,74,1,Baseball-Reference
+MLB,BAL,1974,1974,Baltimore Orioles,162,91,71,0,Baseball-Reference
+MLB,BOS,1974,1974,Boston Red Sox,162,84,78,0,Baseball-Reference
+MLB,ANA,1974,1974,California Angels,163,68,94,1,Baseball-Reference
+MLB,CHC,1974,1974,Chicago Cubs,162,66,96,0,Baseball-Reference
+MLB,CHW,1974,1974,Chicago White Sox,163,80,80,3,Baseball-Reference
+MLB,CIN,1974,1974,Cincinnati Reds,163,98,64,1,Baseball-Reference
+MLB,CLE,1974,1974,Cleveland Indians,162,77,85,0,Baseball-Reference
+MLB,DET,1974,1974,Detroit Tigers,162,72,90,0,Baseball-Reference
+MLB,HOU,1974,1974,Houston Astros,162,81,81,0,Baseball-Reference
+MLB,KCR,1974,1974,Kansas City Royals,162,77,85,0,Baseball-Reference
+MLB,LAD,1974,1974,Los Angeles Dodgers,162,102,60,0,Baseball-Reference
+MLB,MIL,1974,1974,Milwaukee Brewers,162,76,86,0,Baseball-Reference
+MLB,MIN,1974,1974,Minnesota Twins,163,82,80,1,Baseball-Reference
+MLB,WSN,1974,1974,Montreal Expos,161,79,82,0,Baseball-Reference
+MLB,NYM,1974,1974,New York Mets,162,71,91,0,Baseball-Reference
+MLB,NYY,1974,1974,New York Yankees,162,89,73,0,Baseball-Reference
+MLB,OAK,1974,1974,Oakland Athletics,162,90,72,0,Baseball-Reference
+MLB,PHI,1974,1974,Philadelphia Phillies,162,80,82,0,Baseball-Reference
+MLB,PIT,1974,1974,Pittsburgh Pirates,162,88,74,0,Baseball-Reference
+MLB,SDP,1974,1974,San Diego Padres,162,60,102,0,Baseball-Reference
+MLB,SFG,1974,1974,San Francisco Giants,162,72,90,0,Baseball-Reference
+MLB,STL,1974,1974,St. Louis Cardinals,161,86,75,0,Baseball-Reference
+MLB,TEX,1974,1974,Texas Rangers,161,84,76,1,Baseball-Reference
+MLB,ATL,1975,1975,Atlanta Braves,161,67,94,0,Baseball-Reference
+MLB,BAL,1975,1975,Baltimore Orioles,159,90,69,0,Baseball-Reference
+MLB,BOS,1975,1975,Boston Red Sox,160,95,65,0,Baseball-Reference
+MLB,ANA,1975,1975,California Angels,161,72,89,0,Baseball-Reference
+MLB,CHC,1975,1975,Chicago Cubs,162,75,87,0,Baseball-Reference
+MLB,CHW,1975,1975,Chicago White Sox,161,75,86,0,Baseball-Reference
+MLB,CIN,1975,1975,Cincinnati Reds,162,108,54,0,Baseball-Reference
+MLB,CLE,1975,1975,Cleveland Indians,159,79,80,0,Baseball-Reference
+MLB,DET,1975,1975,Detroit Tigers,159,57,102,0,Baseball-Reference
+MLB,HOU,1975,1975,Houston Astros,162,64,97,1,Baseball-Reference
+MLB,KCR,1975,1975,Kansas City Royals,162,91,71,0,Baseball-Reference
+MLB,LAD,1975,1975,Los Angeles Dodgers,162,88,74,0,Baseball-Reference
+MLB,MIL,1975,1975,Milwaukee Brewers,162,68,94,0,Baseball-Reference
+MLB,MIN,1975,1975,Minnesota Twins,159,76,83,0,Baseball-Reference
+MLB,WSN,1975,1975,Montreal Expos,162,75,87,0,Baseball-Reference
+MLB,NYM,1975,1975,New York Mets,162,82,80,0,Baseball-Reference
+MLB,NYY,1975,1975,New York Yankees,160,83,77,0,Baseball-Reference
+MLB,OAK,1975,1975,Oakland Athletics,162,98,64,0,Baseball-Reference
+MLB,PHI,1975,1975,Philadelphia Phillies,162,86,76,0,Baseball-Reference
+MLB,PIT,1975,1975,Pittsburgh Pirates,161,92,69,0,Baseball-Reference
+MLB,SDP,1975,1975,San Diego Padres,162,71,91,0,Baseball-Reference
+MLB,SFG,1975,1975,San Francisco Giants,161,80,81,0,Baseball-Reference
+MLB,STL,1975,1975,St. Louis Cardinals,163,82,80,1,Baseball-Reference
+MLB,TEX,1975,1975,Texas Rangers,162,79,83,0,Baseball-Reference
+MLB,ATL,1976,1976,Atlanta Braves,162,70,92,0,Baseball-Reference
+MLB,BAL,1976,1976,Baltimore Orioles,162,88,74,0,Baseball-Reference
+MLB,BOS,1976,1976,Boston Red Sox,162,83,79,0,Baseball-Reference
+MLB,ANA,1976,1976,California Angels,162,76,86,0,Baseball-Reference
+MLB,CHC,1976,1976,Chicago Cubs,162,75,87,0,Baseball-Reference
+MLB,CHW,1976,1976,Chicago White Sox,161,64,97,0,Baseball-Reference
+MLB,CIN,1976,1976,Cincinnati Reds,162,102,60,0,Baseball-Reference
+MLB,CLE,1976,1976,Cleveland Indians,159,81,78,0,Baseball-Reference
+MLB,DET,1976,1976,Detroit Tigers,161,74,87,0,Baseball-Reference
+MLB,HOU,1976,1976,Houston Astros,162,80,82,0,Baseball-Reference
+MLB,KCR,1976,1976,Kansas City Royals,162,90,72,0,Baseball-Reference
+MLB,LAD,1976,1976,Los Angeles Dodgers,162,92,70,0,Baseball-Reference
+MLB,MIL,1976,1976,Milwaukee Brewers,161,66,95,0,Baseball-Reference
+MLB,MIN,1976,1976,Minnesota Twins,162,85,77,0,Baseball-Reference
+MLB,WSN,1976,1976,Montreal Expos,162,55,107,0,Baseball-Reference
+MLB,NYM,1976,1976,New York Mets,162,86,76,0,Baseball-Reference
+MLB,NYY,1976,1976,New York Yankees,159,97,62,0,Baseball-Reference
+MLB,OAK,1976,1976,Oakland Athletics,161,87,74,0,Baseball-Reference
+MLB,PHI,1976,1976,Philadelphia Phillies,162,101,61,0,Baseball-Reference
+MLB,PIT,1976,1976,Pittsburgh Pirates,162,92,70,0,Baseball-Reference
+MLB,SDP,1976,1976,San Diego Padres,162,73,89,0,Baseball-Reference
+MLB,SFG,1976,1976,San Francisco Giants,162,74,88,0,Baseball-Reference
+MLB,STL,1976,1976,St. Louis Cardinals,162,72,90,0,Baseball-Reference
+MLB,TEX,1976,1976,Texas Rangers,162,76,86,0,Baseball-Reference
+MLB,ATL,1977,1977,Atlanta Braves,162,61,101,0,Baseball-Reference
+MLB,BAL,1977,1977,Baltimore Orioles,161,97,64,0,Baseball-Reference
+MLB,BOS,1977,1977,Boston Red Sox,161,97,64,0,Baseball-Reference
+MLB,ANA,1977,1977,California Angels,162,74,88,0,Baseball-Reference
+MLB,CHC,1977,1977,Chicago Cubs,162,81,81,0,Baseball-Reference
+MLB,CHW,1977,1977,Chicago White Sox,162,90,72,0,Baseball-Reference
+MLB,CIN,1977,1977,Cincinnati Reds,162,88,74,0,Baseball-Reference
+MLB,CLE,1977,1977,Cleveland Indians,161,71,90,0,Baseball-Reference
+MLB,DET,1977,1977,Detroit Tigers,162,74,88,0,Baseball-Reference
+MLB,HOU,1977,1977,Houston Astros,162,81,81,0,Baseball-Reference
+MLB,KCR,1977,1977,Kansas City Royals,162,102,60,0,Baseball-Reference
+MLB,LAD,1977,1977,Los Angeles Dodgers,162,98,64,0,Baseball-Reference
+MLB,MIL,1977,1977,Milwaukee Brewers,162,67,95,0,Baseball-Reference
+MLB,MIN,1977,1977,Minnesota Twins,161,84,77,0,Baseball-Reference
+MLB,WSN,1977,1977,Montreal Expos,162,75,87,0,Baseball-Reference
+MLB,NYM,1977,1977,New York Mets,162,64,98,0,Baseball-Reference
+MLB,NYY,1977,1977,New York Yankees,162,100,62,0,Baseball-Reference
+MLB,OAK,1977,1977,Oakland Athletics,161,63,98,0,Baseball-Reference
+MLB,PHI,1977,1977,Philadelphia Phillies,162,101,61,0,Baseball-Reference
+MLB,PIT,1977,1977,Pittsburgh Pirates,162,96,66,0,Baseball-Reference
+MLB,SDP,1977,1977,San Diego Padres,162,69,93,0,Baseball-Reference
+MLB,SFG,1977,1977,San Francisco Giants,162,75,87,0,Baseball-Reference
+MLB,SEA,1977,1977,Seattle Mariners,162,64,98,0,Baseball-Reference
+MLB,STL,1977,1977,St. Louis Cardinals,162,83,79,0,Baseball-Reference
+MLB,TEX,1977,1977,Texas Rangers,162,94,68,0,Baseball-Reference
+MLB,TOR,1977,1977,Toronto Blue Jays,161,54,107,0,Baseball-Reference
+MLB,ATL,1978,1978,Atlanta Braves,162,69,93,0,Baseball-Reference
+MLB,BAL,1978,1978,Baltimore Orioles,161,90,71,0,Baseball-Reference
+MLB,BOS,1978,1978,Boston Red Sox,163,99,64,0,Baseball-Reference
+MLB,ANA,1978,1978,California Angels,162,87,75,0,Baseball-Reference
+MLB,CHC,1978,1978,Chicago Cubs,162,79,83,0,Baseball-Reference
+MLB,CHW,1978,1978,Chicago White Sox,161,71,90,0,Baseball-Reference
+MLB,CIN,1978,1978,Cincinnati Reds,161,92,69,0,Baseball-Reference
+MLB,CLE,1978,1978,Cleveland Indians,159,69,90,0,Baseball-Reference
+MLB,DET,1978,1978,Detroit Tigers,162,86,76,0,Baseball-Reference
+MLB,HOU,1978,1978,Houston Astros,162,74,88,0,Baseball-Reference
+MLB,KCR,1978,1978,Kansas City Royals,162,92,70,0,Baseball-Reference
+MLB,LAD,1978,1978,Los Angeles Dodgers,162,95,67,0,Baseball-Reference
+MLB,MIL,1978,1978,Milwaukee Brewers,162,93,69,0,Baseball-Reference
+MLB,MIN,1978,1978,Minnesota Twins,162,73,89,0,Baseball-Reference
+MLB,WSN,1978,1978,Montreal Expos,162,76,86,0,Baseball-Reference
+MLB,NYM,1978,1978,New York Mets,162,66,96,0,Baseball-Reference
+MLB,NYY,1978,1978,New York Yankees,163,100,63,0,Baseball-Reference
+MLB,OAK,1978,1978,Oakland Athletics,162,69,93,0,Baseball-Reference
+MLB,PHI,1978,1978,Philadelphia Phillies,162,90,72,0,Baseball-Reference
+MLB,PIT,1978,1978,Pittsburgh Pirates,161,88,73,0,Baseball-Reference
+MLB,SDP,1978,1978,San Diego Padres,162,84,78,0,Baseball-Reference
+MLB,SFG,1978,1978,San Francisco Giants,162,89,73,0,Baseball-Reference
+MLB,SEA,1978,1978,Seattle Mariners,160,56,104,0,Baseball-Reference
+MLB,STL,1978,1978,St. Louis Cardinals,162,69,93,0,Baseball-Reference
+MLB,TEX,1978,1978,Texas Rangers,162,87,75,0,Baseball-Reference
+MLB,TOR,1978,1978,Toronto Blue Jays,161,59,102,0,Baseball-Reference
+MLB,ATL,1979,1979,Atlanta Braves,160,66,94,0,Baseball-Reference
+MLB,BAL,1979,1979,Baltimore Orioles,159,102,57,0,Baseball-Reference
+MLB,BOS,1979,1979,Boston Red Sox,160,91,69,0,Baseball-Reference
+MLB,ANA,1979,1979,California Angels,162,88,74,0,Baseball-Reference
+MLB,CHC,1979,1979,Chicago Cubs,162,80,82,0,Baseball-Reference
+MLB,CHW,1979,1979,Chicago White Sox,160,73,87,0,Baseball-Reference
+MLB,CIN,1979,1979,Cincinnati Reds,161,90,71,0,Baseball-Reference
+MLB,CLE,1979,1979,Cleveland Indians,161,81,80,0,Baseball-Reference
+MLB,DET,1979,1979,Detroit Tigers,161,85,76,0,Baseball-Reference
+MLB,HOU,1979,1979,Houston Astros,162,89,73,0,Baseball-Reference
+MLB,KCR,1979,1979,Kansas City Royals,162,85,77,0,Baseball-Reference
+MLB,LAD,1979,1979,Los Angeles Dodgers,162,79,83,0,Baseball-Reference
+MLB,MIL,1979,1979,Milwaukee Brewers,161,95,66,0,Baseball-Reference
+MLB,MIN,1979,1979,Minnesota Twins,162,82,80,0,Baseball-Reference
+MLB,WSN,1979,1979,Montreal Expos,160,95,65,0,Baseball-Reference
+MLB,NYM,1979,1979,New York Mets,163,63,99,1,Baseball-Reference
+MLB,NYY,1979,1979,New York Yankees,160,89,71,0,Baseball-Reference
+MLB,OAK,1979,1979,Oakland Athletics,162,54,108,0,Baseball-Reference
+MLB,PHI,1979,1979,Philadelphia Phillies,163,84,78,1,Baseball-Reference
+MLB,PIT,1979,1979,Pittsburgh Pirates,163,98,64,1,Baseball-Reference
+MLB,SDP,1979,1979,San Diego Padres,161,68,93,0,Baseball-Reference
+MLB,SFG,1979,1979,San Francisco Giants,162,71,91,0,Baseball-Reference
+MLB,SEA,1979,1979,Seattle Mariners,162,67,95,0,Baseball-Reference
+MLB,STL,1979,1979,St. Louis Cardinals,163,86,76,1,Baseball-Reference
+MLB,TEX,1979,1979,Texas Rangers,162,83,79,0,Baseball-Reference
+MLB,TOR,1979,1979,Toronto Blue Jays,162,53,109,0,Baseball-Reference
+MLB,ATL,1980,1980,Atlanta Braves,161,81,80,0,Baseball-Reference
+MLB,BAL,1980,1980,Baltimore Orioles,162,100,62,0,Baseball-Reference
+MLB,BOS,1980,1980,Boston Red Sox,160,83,77,0,Baseball-Reference
+MLB,ANA,1980,1980,California Angels,160,65,95,0,Baseball-Reference
+MLB,CHC,1980,1980,Chicago Cubs,162,64,98,0,Baseball-Reference
+MLB,CHW,1980,1980,Chicago White Sox,162,70,90,2,Baseball-Reference
+MLB,CIN,1980,1980,Cincinnati Reds,163,89,73,1,Baseball-Reference
+MLB,CLE,1980,1980,Cleveland Indians,160,79,81,0,Baseball-Reference
+MLB,DET,1980,1980,Detroit Tigers,163,84,78,1,Baseball-Reference
+MLB,HOU,1980,1980,Houston Astros,163,93,70,0,Baseball-Reference
+MLB,KCR,1980,1980,Kansas City Royals,162,97,65,0,Baseball-Reference
+MLB,LAD,1980,1980,Los Angeles Dodgers,163,92,71,0,Baseball-Reference
+MLB,MIL,1980,1980,Milwaukee Brewers,162,86,76,0,Baseball-Reference
+MLB,MIN,1980,1980,Minnesota Twins,161,77,84,0,Baseball-Reference
+MLB,WSN,1980,1980,Montreal Expos,162,90,72,0,Baseball-Reference
+MLB,NYM,1980,1980,New York Mets,162,67,95,0,Baseball-Reference
+MLB,NYY,1980,1980,New York Yankees,162,103,59,0,Baseball-Reference
+MLB,OAK,1980,1980,Oakland Athletics,162,83,79,0,Baseball-Reference
+MLB,PHI,1980,1980,Philadelphia Phillies,162,91,71,0,Baseball-Reference
+MLB,PIT,1980,1980,Pittsburgh Pirates,162,83,79,0,Baseball-Reference
+MLB,SDP,1980,1980,San Diego Padres,163,73,89,1,Baseball-Reference
+MLB,SFG,1980,1980,San Francisco Giants,161,75,86,0,Baseball-Reference
+MLB,SEA,1980,1980,Seattle Mariners,163,59,103,1,Baseball-Reference
+MLB,STL,1980,1980,St. Louis Cardinals,162,74,88,0,Baseball-Reference
+MLB,TEX,1980,1980,Texas Rangers,163,76,85,2,Baseball-Reference
+MLB,TOR,1980,1980,Toronto Blue Jays,162,67,95,0,Baseball-Reference
+MLB,ATL,1981,1981,Atlanta Braves,107,50,56,1,Baseball-Reference
+MLB,BAL,1981,1981,Baltimore Orioles,105,59,46,0,Baseball-Reference
+MLB,BOS,1981,1981,Boston Red Sox,108,59,49,0,Baseball-Reference
+MLB,ANA,1981,1981,California Angels,110,51,59,0,Baseball-Reference
+MLB,CHC,1981,1981,Chicago Cubs,106,38,65,3,Baseball-Reference
+MLB,CHW,1981,1981,Chicago White Sox,106,54,52,0,Baseball-Reference
+MLB,CIN,1981,1981,Cincinnati Reds,108,66,42,0,Baseball-Reference
+MLB,CLE,1981,1981,Cleveland Indians,103,52,51,0,Baseball-Reference
+MLB,DET,1981,1981,Detroit Tigers,109,60,49,0,Baseball-Reference
+MLB,HOU,1981,1981,Houston Astros,110,61,49,0,Baseball-Reference
+MLB,KCR,1981,1981,Kansas City Royals,103,50,53,0,Baseball-Reference
+MLB,LAD,1981,1981,Los Angeles Dodgers,110,63,47,0,Baseball-Reference
+MLB,MIL,1981,1981,Milwaukee Brewers,109,62,47,0,Baseball-Reference
+MLB,MIN,1981,1981,Minnesota Twins,110,41,68,1,Baseball-Reference
+MLB,WSN,1981,1981,Montreal Expos,108,60,48,0,Baseball-Reference
+MLB,NYM,1981,1981,New York Mets,105,41,62,2,Baseball-Reference
+MLB,NYY,1981,1981,New York Yankees,107,59,48,0,Baseball-Reference
+MLB,OAK,1981,1981,Oakland Athletics,109,64,45,0,Baseball-Reference
+MLB,PHI,1981,1981,Philadelphia Phillies,107,59,48,0,Baseball-Reference
+MLB,PIT,1981,1981,Pittsburgh Pirates,103,46,56,1,Baseball-Reference
+MLB,SDP,1981,1981,San Diego Padres,110,41,69,0,Baseball-Reference
+MLB,SFG,1981,1981,San Francisco Giants,111,56,55,0,Baseball-Reference
+MLB,SEA,1981,1981,Seattle Mariners,110,44,65,1,Baseball-Reference
+MLB,STL,1981,1981,St. Louis Cardinals,103,59,43,1,Baseball-Reference
+MLB,TEX,1981,1981,Texas Rangers,105,57,48,0,Baseball-Reference
+MLB,TOR,1981,1981,Toronto Blue Jays,106,37,69,0,Baseball-Reference
+MLB,ATL,1982,1982,Atlanta Braves,162,89,73,0,Baseball-Reference
+MLB,BAL,1982,1982,Baltimore Orioles,163,94,68,1,Baseball-Reference
+MLB,BOS,1982,1982,Boston Red Sox,162,89,73,0,Baseball-Reference
+MLB,ANA,1982,1982,California Angels,162,93,69,0,Baseball-Reference
+MLB,CHC,1982,1982,Chicago Cubs,162,73,89,0,Baseball-Reference
+MLB,CHW,1982,1982,Chicago White Sox,162,87,75,0,Baseball-Reference
+MLB,CIN,1982,1982,Cincinnati Reds,162,61,101,0,Baseball-Reference
+MLB,CLE,1982,1982,Cleveland Indians,162,78,84,0,Baseball-Reference
+MLB,DET,1982,1982,Detroit Tigers,162,83,79,0,Baseball-Reference
+MLB,HOU,1982,1982,Houston Astros,162,77,85,0,Baseball-Reference
+MLB,KCR,1982,1982,Kansas City Royals,162,90,72,0,Baseball-Reference
+MLB,LAD,1982,1982,Los Angeles Dodgers,162,88,74,0,Baseball-Reference
+MLB,MIL,1982,1982,Milwaukee Brewers,163,95,67,1,Baseball-Reference
+MLB,MIN,1982,1982,Minnesota Twins,162,60,102,0,Baseball-Reference
+MLB,WSN,1982,1982,Montreal Expos,162,86,76,0,Baseball-Reference
+MLB,NYM,1982,1982,New York Mets,162,65,97,0,Baseball-Reference
+MLB,NYY,1982,1982,New York Yankees,162,79,83,0,Baseball-Reference
+MLB,OAK,1982,1982,Oakland Athletics,162,68,94,0,Baseball-Reference
+MLB,PHI,1982,1982,Philadelphia Phillies,162,89,73,0,Baseball-Reference
+MLB,PIT,1982,1982,Pittsburgh Pirates,162,84,78,0,Baseball-Reference
+MLB,SDP,1982,1982,San Diego Padres,162,81,81,0,Baseball-Reference
+MLB,SFG,1982,1982,San Francisco Giants,162,87,75,0,Baseball-Reference
+MLB,SEA,1982,1982,Seattle Mariners,162,76,86,0,Baseball-Reference
+MLB,STL,1982,1982,St. Louis Cardinals,162,92,70,0,Baseball-Reference
+MLB,TEX,1982,1982,Texas Rangers,162,64,98,0,Baseball-Reference
+MLB,TOR,1982,1982,Toronto Blue Jays,162,78,84,0,Baseball-Reference
+MLB,ATL,1983,1983,Atlanta Braves,162,88,74,0,Baseball-Reference
+MLB,BAL,1983,1983,Baltimore Orioles,162,98,64,0,Baseball-Reference
+MLB,BOS,1983,1983,Boston Red Sox,162,78,84,0,Baseball-Reference
+MLB,ANA,1983,1983,California Angels,162,70,92,0,Baseball-Reference
+MLB,CHC,1983,1983,Chicago Cubs,162,71,91,0,Baseball-Reference
+MLB,CHW,1983,1983,Chicago White Sox,162,99,63,0,Baseball-Reference
+MLB,CIN,1983,1983,Cincinnati Reds,162,74,88,0,Baseball-Reference
+MLB,CLE,1983,1983,Cleveland Indians,162,70,92,0,Baseball-Reference
+MLB,DET,1983,1983,Detroit Tigers,162,92,70,0,Baseball-Reference
+MLB,HOU,1983,1983,Houston Astros,162,85,77,0,Baseball-Reference
+MLB,KCR,1983,1983,Kansas City Royals,163,79,83,1,Baseball-Reference
+MLB,LAD,1983,1983,Los Angeles Dodgers,163,91,71,1,Baseball-Reference
+MLB,MIL,1983,1983,Milwaukee Brewers,162,87,75,0,Baseball-Reference
+MLB,MIN,1983,1983,Minnesota Twins,162,70,92,0,Baseball-Reference
+MLB,WSN,1983,1983,Montreal Expos,163,82,80,1,Baseball-Reference
+MLB,NYM,1983,1983,New York Mets,162,68,94,0,Baseball-Reference
+MLB,NYY,1983,1983,New York Yankees,162,91,71,0,Baseball-Reference
+MLB,OAK,1983,1983,Oakland Athletics,162,74,88,0,Baseball-Reference
+MLB,PHI,1983,1983,Philadelphia Phillies,163,90,72,1,Baseball-Reference
+MLB,PIT,1983,1983,Pittsburgh Pirates,162,84,78,0,Baseball-Reference
+MLB,SDP,1983,1983,San Diego Padres,163,81,81,1,Baseball-Reference
+MLB,SFG,1983,1983,San Francisco Giants,162,79,83,0,Baseball-Reference
+MLB,SEA,1983,1983,Seattle Mariners,162,60,102,0,Baseball-Reference
+MLB,STL,1983,1983,St. Louis Cardinals,162,79,83,0,Baseball-Reference
+MLB,TEX,1983,1983,Texas Rangers,163,77,85,1,Baseball-Reference
+MLB,TOR,1983,1983,Toronto Blue Jays,162,89,73,0,Baseball-Reference
+MLB,ATL,1984,1984,Atlanta Braves,162,80,82,0,Baseball-Reference
+MLB,BAL,1984,1984,Baltimore Orioles,162,85,77,0,Baseball-Reference
+MLB,BOS,1984,1984,Boston Red Sox,162,86,76,0,Baseball-Reference
+MLB,ANA,1984,1984,California Angels,162,81,81,0,Baseball-Reference
+MLB,CHC,1984,1984,Chicago Cubs,161,96,65,0,Baseball-Reference
+MLB,CHW,1984,1984,Chicago White Sox,162,74,88,0,Baseball-Reference
+MLB,CIN,1984,1984,Cincinnati Reds,162,70,92,0,Baseball-Reference
+MLB,CLE,1984,1984,Cleveland Indians,163,75,87,1,Baseball-Reference
+MLB,DET,1984,1984,Detroit Tigers,162,104,58,0,Baseball-Reference
+MLB,HOU,1984,1984,Houston Astros,162,80,82,0,Baseball-Reference
+MLB,KCR,1984,1984,Kansas City Royals,162,84,78,0,Baseball-Reference
+MLB,LAD,1984,1984,Los Angeles Dodgers,162,79,83,0,Baseball-Reference
+MLB,MIL,1984,1984,Milwaukee Brewers,161,67,94,0,Baseball-Reference
+MLB,MIN,1984,1984,Minnesota Twins,162,81,81,0,Baseball-Reference
+MLB,WSN,1984,1984,Montreal Expos,161,78,83,0,Baseball-Reference
+MLB,NYM,1984,1984,New York Mets,162,90,72,0,Baseball-Reference
+MLB,NYY,1984,1984,New York Yankees,162,87,75,0,Baseball-Reference
+MLB,OAK,1984,1984,Oakland Athletics,162,77,85,0,Baseball-Reference
+MLB,PHI,1984,1984,Philadelphia Phillies,162,81,81,0,Baseball-Reference
+MLB,PIT,1984,1984,Pittsburgh Pirates,162,75,87,0,Baseball-Reference
+MLB,SDP,1984,1984,San Diego Padres,162,92,70,0,Baseball-Reference
+MLB,SFG,1984,1984,San Francisco Giants,162,66,96,0,Baseball-Reference
+MLB,SEA,1984,1984,Seattle Mariners,162,74,88,0,Baseball-Reference
+MLB,STL,1984,1984,St. Louis Cardinals,162,84,78,0,Baseball-Reference
+MLB,TEX,1984,1984,Texas Rangers,161,69,92,0,Baseball-Reference
+MLB,TOR,1984,1984,Toronto Blue Jays,163,89,73,1,Baseball-Reference
+MLB,ATL,1985,1985,Atlanta Braves,162,66,96,0,Baseball-Reference
+MLB,BAL,1985,1985,Baltimore Orioles,161,83,78,0,Baseball-Reference
+MLB,BOS,1985,1985,Boston Red Sox,163,81,81,1,Baseball-Reference
+MLB,ANA,1985,1985,California Angels,162,90,72,0,Baseball-Reference
+MLB,CHC,1985,1985,Chicago Cubs,162,77,84,1,Baseball-Reference
+MLB,CHW,1985,1985,Chicago White Sox,163,85,77,1,Baseball-Reference
+MLB,CIN,1985,1985,Cincinnati Reds,162,89,72,1,Baseball-Reference
+MLB,CLE,1985,1985,Cleveland Indians,162,60,102,0,Baseball-Reference
+MLB,DET,1985,1985,Detroit Tigers,161,84,77,0,Baseball-Reference
+MLB,HOU,1985,1985,Houston Astros,162,83,79,0,Baseball-Reference
+MLB,KCR,1985,1985,Kansas City Royals,162,91,71,0,Baseball-Reference
+MLB,LAD,1985,1985,Los Angeles Dodgers,162,95,67,0,Baseball-Reference
+MLB,MIL,1985,1985,Milwaukee Brewers,161,71,90,0,Baseball-Reference
+MLB,MIN,1985,1985,Minnesota Twins,162,77,85,0,Baseball-Reference
+MLB,WSN,1985,1985,Montreal Expos,161,84,77,0,Baseball-Reference
+MLB,NYM,1985,1985,New York Mets,162,98,64,0,Baseball-Reference
+MLB,NYY,1985,1985,New York Yankees,161,97,64,0,Baseball-Reference
+MLB,OAK,1985,1985,Oakland Athletics,162,77,85,0,Baseball-Reference
+MLB,PHI,1985,1985,Philadelphia Phillies,162,75,87,0,Baseball-Reference
+MLB,PIT,1985,1985,Pittsburgh Pirates,161,57,104,0,Baseball-Reference
+MLB,SDP,1985,1985,San Diego Padres,162,83,79,0,Baseball-Reference
+MLB,SFG,1985,1985,San Francisco Giants,162,62,100,0,Baseball-Reference
+MLB,SEA,1985,1985,Seattle Mariners,162,74,88,0,Baseball-Reference
+MLB,STL,1985,1985,St. Louis Cardinals,162,101,61,0,Baseball-Reference
+MLB,TEX,1985,1985,Texas Rangers,161,62,99,0,Baseball-Reference
+MLB,TOR,1985,1985,Toronto Blue Jays,161,99,62,0,Baseball-Reference
+MLB,ATL,1986,1986,Atlanta Braves,161,72,89,0,Baseball-Reference
+MLB,BAL,1986,1986,Baltimore Orioles,162,73,89,0,Baseball-Reference
+MLB,BOS,1986,1986,Boston Red Sox,161,95,66,0,Baseball-Reference
+MLB,ANA,1986,1986,California Angels,162,92,70,0,Baseball-Reference
+MLB,CHC,1986,1986,Chicago Cubs,160,70,90,0,Baseball-Reference
+MLB,CHW,1986,1986,Chicago White Sox,162,72,90,0,Baseball-Reference
+MLB,CIN,1986,1986,Cincinnati Reds,162,86,76,0,Baseball-Reference
+MLB,CLE,1986,1986,Cleveland Indians,163,84,78,1,Baseball-Reference
+MLB,DET,1986,1986,Detroit Tigers,162,87,75,0,Baseball-Reference
+MLB,HOU,1986,1986,Houston Astros,162,96,66,0,Baseball-Reference
+MLB,KCR,1986,1986,Kansas City Royals,162,76,86,0,Baseball-Reference
+MLB,LAD,1986,1986,Los Angeles Dodgers,162,73,89,0,Baseball-Reference
+MLB,MIL,1986,1986,Milwaukee Brewers,161,77,84,0,Baseball-Reference
+MLB,MIN,1986,1986,Minnesota Twins,162,71,91,0,Baseball-Reference
+MLB,WSN,1986,1986,Montreal Expos,161,78,83,0,Baseball-Reference
+MLB,NYM,1986,1986,New York Mets,162,108,54,0,Baseball-Reference
+MLB,NYY,1986,1986,New York Yankees,162,90,72,0,Baseball-Reference
+MLB,OAK,1986,1986,Oakland Athletics,162,76,86,0,Baseball-Reference
+MLB,PHI,1986,1986,Philadelphia Phillies,161,86,75,0,Baseball-Reference
+MLB,PIT,1986,1986,Pittsburgh Pirates,162,64,98,0,Baseball-Reference
+MLB,SDP,1986,1986,San Diego Padres,162,74,88,0,Baseball-Reference
+MLB,SFG,1986,1986,San Francisco Giants,162,83,79,0,Baseball-Reference
+MLB,SEA,1986,1986,Seattle Mariners,162,67,95,0,Baseball-Reference
+MLB,STL,1986,1986,St. Louis Cardinals,161,79,82,0,Baseball-Reference
+MLB,TEX,1986,1986,Texas Rangers,162,87,75,0,Baseball-Reference
+MLB,TOR,1986,1986,Toronto Blue Jays,163,86,76,1,Baseball-Reference
+MLB,ATL,1987,1987,Atlanta Braves,161,69,92,0,Baseball-Reference
+MLB,BAL,1987,1987,Baltimore Orioles,162,67,95,0,Baseball-Reference
+MLB,BOS,1987,1987,Boston Red Sox,162,78,84,0,Baseball-Reference
+MLB,ANA,1987,1987,California Angels,162,75,87,0,Baseball-Reference
+MLB,CHC,1987,1987,Chicago Cubs,161,76,85,0,Baseball-Reference
+MLB,CHW,1987,1987,Chicago White Sox,162,77,85,0,Baseball-Reference
+MLB,CIN,1987,1987,Cincinnati Reds,162,84,78,0,Baseball-Reference
+MLB,CLE,1987,1987,Cleveland Indians,162,61,101,0,Baseball-Reference
+MLB,DET,1987,1987,Detroit Tigers,162,98,64,0,Baseball-Reference
+MLB,HOU,1987,1987,Houston Astros,162,76,86,0,Baseball-Reference
+MLB,KCR,1987,1987,Kansas City Royals,162,83,79,0,Baseball-Reference
+MLB,LAD,1987,1987,Los Angeles Dodgers,162,73,89,0,Baseball-Reference
+MLB,MIL,1987,1987,Milwaukee Brewers,162,91,71,0,Baseball-Reference
+MLB,MIN,1987,1987,Minnesota Twins,162,85,77,0,Baseball-Reference
+MLB,WSN,1987,1987,Montreal Expos,162,91,71,0,Baseball-Reference
+MLB,NYM,1987,1987,New York Mets,162,92,70,0,Baseball-Reference
+MLB,NYY,1987,1987,New York Yankees,162,89,73,0,Baseball-Reference
+MLB,OAK,1987,1987,Oakland Athletics,162,81,81,0,Baseball-Reference
+MLB,PHI,1987,1987,Philadelphia Phillies,162,80,82,0,Baseball-Reference
+MLB,PIT,1987,1987,Pittsburgh Pirates,162,80,82,0,Baseball-Reference
+MLB,SDP,1987,1987,San Diego Padres,162,65,97,0,Baseball-Reference
+MLB,SFG,1987,1987,San Francisco Giants,162,90,72,0,Baseball-Reference
+MLB,SEA,1987,1987,Seattle Mariners,162,78,84,0,Baseball-Reference
+MLB,STL,1987,1987,St. Louis Cardinals,162,95,67,0,Baseball-Reference
+MLB,TEX,1987,1987,Texas Rangers,162,75,87,0,Baseball-Reference
+MLB,TOR,1987,1987,Toronto Blue Jays,162,96,66,0,Baseball-Reference
+MLB,ATL,1988,1988,Atlanta Braves,160,54,106,0,Baseball-Reference
+MLB,BAL,1988,1988,Baltimore Orioles,161,54,107,0,Baseball-Reference
+MLB,BOS,1988,1988,Boston Red Sox,162,89,73,0,Baseball-Reference
+MLB,ANA,1988,1988,California Angels,162,75,87,0,Baseball-Reference
+MLB,CHC,1988,1988,Chicago Cubs,163,77,85,1,Baseball-Reference
+MLB,CHW,1988,1988,Chicago White Sox,161,71,90,0,Baseball-Reference
+MLB,CIN,1988,1988,Cincinnati Reds,161,87,74,0,Baseball-Reference
+MLB,CLE,1988,1988,Cleveland Indians,162,78,84,0,Baseball-Reference
+MLB,DET,1988,1988,Detroit Tigers,162,88,74,0,Baseball-Reference
+MLB,HOU,1988,1988,Houston Astros,162,82,80,0,Baseball-Reference
+MLB,KCR,1988,1988,Kansas City Royals,161,84,77,0,Baseball-Reference
+MLB,LAD,1988,1988,Los Angeles Dodgers,162,94,67,1,Baseball-Reference
+MLB,MIL,1988,1988,Milwaukee Brewers,162,87,75,0,Baseball-Reference
+MLB,MIN,1988,1988,Minnesota Twins,162,91,71,0,Baseball-Reference
+MLB,WSN,1988,1988,Montreal Expos,163,81,81,1,Baseball-Reference
+MLB,NYM,1988,1988,New York Mets,160,100,60,0,Baseball-Reference
+MLB,NYY,1988,1988,New York Yankees,161,85,76,0,Baseball-Reference
+MLB,OAK,1988,1988,Oakland Athletics,162,104,58,0,Baseball-Reference
+MLB,PHI,1988,1988,Philadelphia Phillies,162,65,96,1,Baseball-Reference
+MLB,PIT,1988,1988,Pittsburgh Pirates,160,85,75,0,Baseball-Reference
+MLB,SDP,1988,1988,San Diego Padres,161,83,78,0,Baseball-Reference
+MLB,SFG,1988,1988,San Francisco Giants,162,83,79,0,Baseball-Reference
+MLB,SEA,1988,1988,Seattle Mariners,161,68,93,0,Baseball-Reference
+MLB,STL,1988,1988,St. Louis Cardinals,162,76,86,0,Baseball-Reference
+MLB,TEX,1988,1988,Texas Rangers,161,70,91,0,Baseball-Reference
+MLB,TOR,1988,1988,Toronto Blue Jays,162,87,75,0,Baseball-Reference
+MLB,ATL,1989,1989,Atlanta Braves,161,63,97,1,Baseball-Reference
+MLB,BAL,1989,1989,Baltimore Orioles,162,87,75,0,Baseball-Reference
+MLB,BOS,1989,1989,Boston Red Sox,162,83,79,0,Baseball-Reference
+MLB,ANA,1989,1989,California Angels,162,91,71,0,Baseball-Reference
+MLB,CHC,1989,1989,Chicago Cubs,162,93,69,0,Baseball-Reference
+MLB,CHW,1989,1989,Chicago White Sox,161,69,92,0,Baseball-Reference
+MLB,CIN,1989,1989,Cincinnati Reds,162,75,87,0,Baseball-Reference
+MLB,CLE,1989,1989,Cleveland Indians,162,73,89,0,Baseball-Reference
+MLB,DET,1989,1989,Detroit Tigers,162,59,103,0,Baseball-Reference
+MLB,HOU,1989,1989,Houston Astros,162,86,76,0,Baseball-Reference
+MLB,KCR,1989,1989,Kansas City Royals,162,92,70,0,Baseball-Reference
+MLB,LAD,1989,1989,Los Angeles Dodgers,160,77,83,0,Baseball-Reference
+MLB,MIL,1989,1989,Milwaukee Brewers,162,81,81,0,Baseball-Reference
+MLB,MIN,1989,1989,Minnesota Twins,162,80,82,0,Baseball-Reference
+MLB,WSN,1989,1989,Montreal Expos,162,81,81,0,Baseball-Reference
+MLB,NYM,1989,1989,New York Mets,162,87,75,0,Baseball-Reference
+MLB,NYY,1989,1989,New York Yankees,161,74,87,0,Baseball-Reference
+MLB,OAK,1989,1989,Oakland Athletics,162,99,63,0,Baseball-Reference
+MLB,PHI,1989,1989,Philadelphia Phillies,163,67,95,1,Baseball-Reference
+MLB,PIT,1989,1989,Pittsburgh Pirates,164,74,88,2,Baseball-Reference
+MLB,SDP,1989,1989,San Diego Padres,162,89,73,0,Baseball-Reference
+MLB,SFG,1989,1989,San Francisco Giants,162,92,70,0,Baseball-Reference
+MLB,SEA,1989,1989,Seattle Mariners,162,73,89,0,Baseball-Reference
+MLB,STL,1989,1989,St. Louis Cardinals,164,86,76,2,Baseball-Reference
+MLB,TEX,1989,1989,Texas Rangers,162,83,79,0,Baseball-Reference
+MLB,TOR,1989,1989,Toronto Blue Jays,162,89,73,0,Baseball-Reference
+MLB,ATL,1990,1990,Atlanta Braves,162,65,97,0,Baseball-Reference
+MLB,BAL,1990,1990,Baltimore Orioles,161,76,85,0,Baseball-Reference
+MLB,BOS,1990,1990,Boston Red Sox,162,88,74,0,Baseball-Reference
+MLB,ANA,1990,1990,California Angels,162,80,82,0,Baseball-Reference
+MLB,CHC,1990,1990,Chicago Cubs,162,77,85,0,Baseball-Reference
+MLB,CHW,1990,1990,Chicago White Sox,162,94,68,0,Baseball-Reference
+MLB,CIN,1990,1990,Cincinnati Reds,162,91,71,0,Baseball-Reference
+MLB,CLE,1990,1990,Cleveland Indians,162,77,85,0,Baseball-Reference
+MLB,DET,1990,1990,Detroit Tigers,162,79,83,0,Baseball-Reference
+MLB,HOU,1990,1990,Houston Astros,162,75,87,0,Baseball-Reference
+MLB,KCR,1990,1990,Kansas City Royals,161,75,86,0,Baseball-Reference
+MLB,LAD,1990,1990,Los Angeles Dodgers,162,86,76,0,Baseball-Reference
+MLB,MIL,1990,1990,Milwaukee Brewers,162,74,88,0,Baseball-Reference
+MLB,MIN,1990,1990,Minnesota Twins,162,74,88,0,Baseball-Reference
+MLB,WSN,1990,1990,Montreal Expos,162,85,77,0,Baseball-Reference
+MLB,NYM,1990,1990,New York Mets,162,91,71,0,Baseball-Reference
+MLB,NYY,1990,1990,New York Yankees,162,67,95,0,Baseball-Reference
+MLB,OAK,1990,1990,Oakland Athletics,162,103,59,0,Baseball-Reference
+MLB,PHI,1990,1990,Philadelphia Phillies,162,77,85,0,Baseball-Reference
+MLB,PIT,1990,1990,Pittsburgh Pirates,162,95,67,0,Baseball-Reference
+MLB,SDP,1990,1990,San Diego Padres,162,75,87,0,Baseball-Reference
+MLB,SFG,1990,1990,San Francisco Giants,162,85,77,0,Baseball-Reference
+MLB,SEA,1990,1990,Seattle Mariners,162,77,85,0,Baseball-Reference
+MLB,STL,1990,1990,St. Louis Cardinals,162,70,92,0,Baseball-Reference
+MLB,TEX,1990,1990,Texas Rangers,162,83,79,0,Baseball-Reference
+MLB,TOR,1990,1990,Toronto Blue Jays,162,86,76,0,Baseball-Reference
+MLB,ATL,1991,1991,Atlanta Braves,162,94,68,0,Baseball-Reference
+MLB,BAL,1991,1991,Baltimore Orioles,162,67,95,0,Baseball-Reference
+MLB,BOS,1991,1991,Boston Red Sox,162,84,78,0,Baseball-Reference
+MLB,ANA,1991,1991,California Angels,162,81,81,0,Baseball-Reference
+MLB,CHC,1991,1991,Chicago Cubs,160,77,83,0,Baseball-Reference
+MLB,CHW,1991,1991,Chicago White Sox,162,87,75,0,Baseball-Reference
+MLB,CIN,1991,1991,Cincinnati Reds,162,74,88,0,Baseball-Reference
+MLB,CLE,1991,1991,Cleveland Indians,162,57,105,0,Baseball-Reference
+MLB,DET,1991,1991,Detroit Tigers,162,84,78,0,Baseball-Reference
+MLB,HOU,1991,1991,Houston Astros,162,65,97,0,Baseball-Reference
+MLB,KCR,1991,1991,Kansas City Royals,162,82,80,0,Baseball-Reference
+MLB,LAD,1991,1991,Los Angeles Dodgers,162,93,69,0,Baseball-Reference
+MLB,MIL,1991,1991,Milwaukee Brewers,162,83,79,0,Baseball-Reference
+MLB,MIN,1991,1991,Minnesota Twins,162,95,67,0,Baseball-Reference
+MLB,WSN,1991,1991,Montreal Expos,161,71,90,0,Baseball-Reference
+MLB,NYM,1991,1991,New York Mets,161,77,84,0,Baseball-Reference
+MLB,NYY,1991,1991,New York Yankees,162,71,91,0,Baseball-Reference
+MLB,OAK,1991,1991,Oakland Athletics,162,84,78,0,Baseball-Reference
+MLB,PHI,1991,1991,Philadelphia Phillies,162,78,84,0,Baseball-Reference
+MLB,PIT,1991,1991,Pittsburgh Pirates,162,98,64,0,Baseball-Reference
+MLB,SDP,1991,1991,San Diego Padres,162,84,78,0,Baseball-Reference
+MLB,SFG,1991,1991,San Francisco Giants,162,75,87,0,Baseball-Reference
+MLB,SEA,1991,1991,Seattle Mariners,162,83,79,0,Baseball-Reference
+MLB,STL,1991,1991,St. Louis Cardinals,162,84,78,0,Baseball-Reference
+MLB,TEX,1991,1991,Texas Rangers,162,85,77,0,Baseball-Reference
+MLB,TOR,1991,1991,Toronto Blue Jays,162,91,71,0,Baseball-Reference
+MLB,ATL,1992,1992,Atlanta Braves,162,98,64,0,Baseball-Reference
+MLB,BAL,1992,1992,Baltimore Orioles,162,89,73,0,Baseball-Reference
+MLB,BOS,1992,1992,Boston Red Sox,162,73,89,0,Baseball-Reference
+MLB,ANA,1992,1992,California Angels,162,72,90,0,Baseball-Reference
+MLB,CHC,1992,1992,Chicago Cubs,162,78,84,0,Baseball-Reference
+MLB,CHW,1992,1992,Chicago White Sox,162,86,76,0,Baseball-Reference
+MLB,CIN,1992,1992,Cincinnati Reds,162,90,72,0,Baseball-Reference
+MLB,CLE,1992,1992,Cleveland Indians,162,76,86,0,Baseball-Reference
+MLB,DET,1992,1992,Detroit Tigers,162,75,87,0,Baseball-Reference
+MLB,HOU,1992,1992,Houston Astros,162,81,81,0,Baseball-Reference
+MLB,KCR,1992,1992,Kansas City Royals,162,72,90,0,Baseball-Reference
+MLB,LAD,1992,1992,Los Angeles Dodgers,162,63,99,0,Baseball-Reference
+MLB,MIL,1992,1992,Milwaukee Brewers,162,92,70,0,Baseball-Reference
+MLB,MIN,1992,1992,Minnesota Twins,162,90,72,0,Baseball-Reference
+MLB,WSN,1992,1992,Montreal Expos,162,87,75,0,Baseball-Reference
+MLB,NYM,1992,1992,New York Mets,162,72,90,0,Baseball-Reference
+MLB,NYY,1992,1992,New York Yankees,162,76,86,0,Baseball-Reference
+MLB,OAK,1992,1992,Oakland Athletics,162,96,66,0,Baseball-Reference
+MLB,PHI,1992,1992,Philadelphia Phillies,162,70,92,0,Baseball-Reference
+MLB,PIT,1992,1992,Pittsburgh Pirates,162,96,66,0,Baseball-Reference
+MLB,SDP,1992,1992,San Diego Padres,162,82,80,0,Baseball-Reference
+MLB,SFG,1992,1992,San Francisco Giants,162,72,90,0,Baseball-Reference
+MLB,SEA,1992,1992,Seattle Mariners,162,64,98,0,Baseball-Reference
+MLB,STL,1992,1992,St. Louis Cardinals,162,83,79,0,Baseball-Reference
+MLB,TEX,1992,1992,Texas Rangers,162,77,85,0,Baseball-Reference
+MLB,TOR,1992,1992,Toronto Blue Jays,162,96,66,0,Baseball-Reference
+MLB,ATL,1993,1993,Atlanta Braves,162,104,58,0,Baseball-Reference
+MLB,BAL,1993,1993,Baltimore Orioles,162,85,77,0,Baseball-Reference
+MLB,BOS,1993,1993,Boston Red Sox,162,80,82,0,Baseball-Reference
+MLB,ANA,1993,1993,California Angels,162,71,91,0,Baseball-Reference
+MLB,CHC,1993,1993,Chicago Cubs,163,84,78,1,Baseball-Reference
+MLB,CHW,1993,1993,Chicago White Sox,162,94,68,0,Baseball-Reference
+MLB,CIN,1993,1993,Cincinnati Reds,162,73,89,0,Baseball-Reference
+MLB,CLE,1993,1993,Cleveland Indians,162,76,86,0,Baseball-Reference
+MLB,COL,1993,1993,Colorado Rockies,162,67,95,0,Baseball-Reference
+MLB,DET,1993,1993,Detroit Tigers,162,85,77,0,Baseball-Reference
+MLB,FLA,1993,1993,Florida Marlins,162,64,98,0,Baseball-Reference
+MLB,HOU,1993,1993,Houston Astros,162,85,77,0,Baseball-Reference
+MLB,KCR,1993,1993,Kansas City Royals,162,84,78,0,Baseball-Reference
+MLB,LAD,1993,1993,Los Angeles Dodgers,162,81,81,0,Baseball-Reference
+MLB,MIL,1993,1993,Milwaukee Brewers,162,69,93,0,Baseball-Reference
+MLB,MIN,1993,1993,Minnesota Twins,162,71,91,0,Baseball-Reference
+MLB,WSN,1993,1993,Montreal Expos,163,94,68,1,Baseball-Reference
+MLB,NYM,1993,1993,New York Mets,162,59,103,0,Baseball-Reference
+MLB,NYY,1993,1993,New York Yankees,162,88,74,0,Baseball-Reference
+MLB,OAK,1993,1993,Oakland Athletics,162,68,94,0,Baseball-Reference
+MLB,PHI,1993,1993,Philadelphia Phillies,162,97,65,0,Baseball-Reference
+MLB,PIT,1993,1993,Pittsburgh Pirates,162,75,87,0,Baseball-Reference
+MLB,SDP,1993,1993,San Diego Padres,162,61,101,0,Baseball-Reference
+MLB,SFG,1993,1993,San Francisco Giants,162,103,59,0,Baseball-Reference
+MLB,SEA,1993,1993,Seattle Mariners,162,82,80,0,Baseball-Reference
+MLB,STL,1993,1993,St. Louis Cardinals,162,87,75,0,Baseball-Reference
+MLB,TEX,1993,1993,Texas Rangers,162,86,76,0,Baseball-Reference
+MLB,TOR,1993,1993,Toronto Blue Jays,162,95,67,0,Baseball-Reference
+MLB,ATL,1994,1994,Atlanta Braves,114,68,46,0,Baseball-Reference
+MLB,BAL,1994,1994,Baltimore Orioles,112,63,49,0,Baseball-Reference
+MLB,BOS,1994,1994,Boston Red Sox,115,54,61,0,Baseball-Reference
+MLB,ANA,1994,1994,California Angels,115,47,68,0,Baseball-Reference
+MLB,CHC,1994,1994,Chicago Cubs,113,49,64,0,Baseball-Reference
+MLB,CHW,1994,1994,Chicago White Sox,113,67,46,0,Baseball-Reference
+MLB,CIN,1994,1994,Cincinnati Reds,115,66,48,1,Baseball-Reference
+MLB,CLE,1994,1994,Cleveland Indians,113,66,47,0,Baseball-Reference
+MLB,COL,1994,1994,Colorado Rockies,117,53,64,0,Baseball-Reference
+MLB,DET,1994,1994,Detroit Tigers,115,53,62,0,Baseball-Reference
+MLB,FLA,1994,1994,Florida Marlins,115,51,64,0,Baseball-Reference
+MLB,HOU,1994,1994,Houston Astros,115,66,49,0,Baseball-Reference
+MLB,KCR,1994,1994,Kansas City Royals,115,64,51,0,Baseball-Reference
+MLB,LAD,1994,1994,Los Angeles Dodgers,114,58,56,0,Baseball-Reference
+MLB,MIL,1994,1994,Milwaukee Brewers,115,53,62,0,Baseball-Reference
+MLB,MIN,1994,1994,Minnesota Twins,113,53,60,0,Baseball-Reference
+MLB,WSN,1994,1994,Montreal Expos,114,74,40,0,Baseball-Reference
+MLB,NYM,1994,1994,New York Mets,113,55,58,0,Baseball-Reference
+MLB,NYY,1994,1994,New York Yankees,113,70,43,0,Baseball-Reference
+MLB,OAK,1994,1994,Oakland Athletics,114,51,63,0,Baseball-Reference
+MLB,PHI,1994,1994,Philadelphia Phillies,115,54,61,0,Baseball-Reference
+MLB,PIT,1994,1994,Pittsburgh Pirates,114,53,61,0,Baseball-Reference
+MLB,SDP,1994,1994,San Diego Padres,117,47,70,0,Baseball-Reference
+MLB,SFG,1994,1994,San Francisco Giants,115,55,60,0,Baseball-Reference
+MLB,SEA,1994,1994,Seattle Mariners,112,49,63,0,Baseball-Reference
+MLB,STL,1994,1994,St. Louis Cardinals,115,53,61,1,Baseball-Reference
+MLB,TEX,1994,1994,Texas Rangers,114,52,62,0,Baseball-Reference
+MLB,TOR,1994,1994,Toronto Blue Jays,115,55,60,0,Baseball-Reference
+MLB,ATL,1995,1995,Atlanta Braves,144,90,54,0,Baseball-Reference
+MLB,BAL,1995,1995,Baltimore Orioles,144,71,73,0,Baseball-Reference
+MLB,BOS,1995,1995,Boston Red Sox,144,86,58,0,Baseball-Reference
+MLB,ANA,1995,1995,California Angels,145,78,67,0,Baseball-Reference
+MLB,CHC,1995,1995,Chicago Cubs,144,73,71,0,Baseball-Reference
+MLB,CHW,1995,1995,Chicago White Sox,145,68,76,1,Baseball-Reference
+MLB,CIN,1995,1995,Cincinnati Reds,144,85,59,0,Baseball-Reference
+MLB,CLE,1995,1995,Cleveland Indians,144,100,44,0,Baseball-Reference
+MLB,COL,1995,1995,Colorado Rockies,144,77,67,0,Baseball-Reference
+MLB,DET,1995,1995,Detroit Tigers,144,60,84,0,Baseball-Reference
+MLB,FLA,1995,1995,Florida Marlins,143,67,76,0,Baseball-Reference
+MLB,HOU,1995,1995,Houston Astros,144,76,68,0,Baseball-Reference
+MLB,KCR,1995,1995,Kansas City Royals,144,70,74,0,Baseball-Reference
+MLB,LAD,1995,1995,Los Angeles Dodgers,144,78,66,0,Baseball-Reference
+MLB,MIL,1995,1995,Milwaukee Brewers,144,65,79,0,Baseball-Reference
+MLB,MIN,1995,1995,Minnesota Twins,144,56,88,0,Baseball-Reference
+MLB,WSN,1995,1995,Montreal Expos,144,66,78,0,Baseball-Reference
+MLB,NYM,1995,1995,New York Mets,144,69,75,0,Baseball-Reference
+MLB,NYY,1995,1995,New York Yankees,145,79,65,1,Baseball-Reference
+MLB,OAK,1995,1995,Oakland Athletics,144,67,77,0,Baseball-Reference
+MLB,PHI,1995,1995,Philadelphia Phillies,144,69,75,0,Baseball-Reference
+MLB,PIT,1995,1995,Pittsburgh Pirates,144,58,86,0,Baseball-Reference
+MLB,SDP,1995,1995,San Diego Padres,144,70,74,0,Baseball-Reference
+MLB,SFG,1995,1995,San Francisco Giants,144,67,77,0,Baseball-Reference
+MLB,SEA,1995,1995,Seattle Mariners,145,79,66,0,Baseball-Reference
+MLB,STL,1995,1995,St. Louis Cardinals,143,62,81,0,Baseball-Reference
+MLB,TEX,1995,1995,Texas Rangers,144,74,70,0,Baseball-Reference
+MLB,TOR,1995,1995,Toronto Blue Jays,144,56,88,0,Baseball-Reference
+MLB,ATL,1996,1996,Atlanta Braves,162,96,66,0,Baseball-Reference
+MLB,BAL,1996,1996,Baltimore Orioles,163,88,74,1,Baseball-Reference
+MLB,BOS,1996,1996,Boston Red Sox,162,85,77,0,Baseball-Reference
+MLB,ANA,1996,1996,California Angels,161,70,91,0,Baseball-Reference
+MLB,CHC,1996,1996,Chicago Cubs,162,76,86,0,Baseball-Reference
+MLB,CHW,1996,1996,Chicago White Sox,162,85,77,0,Baseball-Reference
+MLB,CIN,1996,1996,Cincinnati Reds,162,81,81,0,Baseball-Reference
+MLB,CLE,1996,1996,Cleveland Indians,161,99,62,0,Baseball-Reference
+MLB,COL,1996,1996,Colorado Rockies,162,83,79,0,Baseball-Reference
+MLB,DET,1996,1996,Detroit Tigers,162,53,109,0,Baseball-Reference
+MLB,FLA,1996,1996,Florida Marlins,162,80,82,0,Baseball-Reference
+MLB,HOU,1996,1996,Houston Astros,162,82,80,0,Baseball-Reference
+MLB,KCR,1996,1996,Kansas City Royals,161,75,86,0,Baseball-Reference
+MLB,LAD,1996,1996,Los Angeles Dodgers,162,90,72,0,Baseball-Reference
+MLB,MIL,1996,1996,Milwaukee Brewers,162,80,82,0,Baseball-Reference
+MLB,MIN,1996,1996,Minnesota Twins,162,78,84,0,Baseball-Reference
+MLB,WSN,1996,1996,Montreal Expos,162,88,74,0,Baseball-Reference
+MLB,NYM,1996,1996,New York Mets,162,71,91,0,Baseball-Reference
+MLB,NYY,1996,1996,New York Yankees,162,92,70,0,Baseball-Reference
+MLB,OAK,1996,1996,Oakland Athletics,162,78,84,0,Baseball-Reference
+MLB,PHI,1996,1996,Philadelphia Phillies,162,67,95,0,Baseball-Reference
+MLB,PIT,1996,1996,Pittsburgh Pirates,162,73,89,0,Baseball-Reference
+MLB,SDP,1996,1996,San Diego Padres,162,91,71,0,Baseball-Reference
+MLB,SFG,1996,1996,San Francisco Giants,162,68,94,0,Baseball-Reference
+MLB,SEA,1996,1996,Seattle Mariners,161,85,76,0,Baseball-Reference
+MLB,STL,1996,1996,St. Louis Cardinals,162,88,74,0,Baseball-Reference
+MLB,TEX,1996,1996,Texas Rangers,163,90,72,1,Baseball-Reference
+MLB,TOR,1996,1996,Toronto Blue Jays,162,74,88,0,Baseball-Reference
+MLB,ANA,1997,1997,Anaheim Angels,162,84,78,0,Baseball-Reference
+MLB,ATL,1997,1997,Atlanta Braves,162,101,61,0,Baseball-Reference
+MLB,BAL,1997,1997,Baltimore Orioles,162,98,64,0,Baseball-Reference
+MLB,BOS,1997,1997,Boston Red Sox,162,78,84,0,Baseball-Reference
+MLB,CHC,1997,1997,Chicago Cubs,162,68,94,0,Baseball-Reference
+MLB,CHW,1997,1997,Chicago White Sox,161,80,81,0,Baseball-Reference
+MLB,CIN,1997,1997,Cincinnati Reds,162,76,86,0,Baseball-Reference
+MLB,CLE,1997,1997,Cleveland Indians,161,86,75,0,Baseball-Reference
+MLB,COL,1997,1997,Colorado Rockies,162,83,79,0,Baseball-Reference
+MLB,DET,1997,1997,Detroit Tigers,162,79,83,0,Baseball-Reference
+MLB,FLA,1997,1997,Florida Marlins,162,92,70,0,Baseball-Reference
+MLB,HOU,1997,1997,Houston Astros,162,84,78,0,Baseball-Reference
+MLB,KCR,1997,1997,Kansas City Royals,161,67,94,0,Baseball-Reference
+MLB,LAD,1997,1997,Los Angeles Dodgers,162,88,74,0,Baseball-Reference
+MLB,MIL,1997,1997,Milwaukee Brewers,161,78,83,0,Baseball-Reference
+MLB,MIN,1997,1997,Minnesota Twins,162,68,94,0,Baseball-Reference
+MLB,WSN,1997,1997,Montreal Expos,162,78,84,0,Baseball-Reference
+MLB,NYM,1997,1997,New York Mets,162,88,74,0,Baseball-Reference
+MLB,NYY,1997,1997,New York Yankees,162,96,66,0,Baseball-Reference
+MLB,OAK,1997,1997,Oakland Athletics,162,65,97,0,Baseball-Reference
+MLB,PHI,1997,1997,Philadelphia Phillies,162,68,94,0,Baseball-Reference
+MLB,PIT,1997,1997,Pittsburgh Pirates,162,79,83,0,Baseball-Reference
+MLB,SDP,1997,1997,San Diego Padres,162,76,86,0,Baseball-Reference
+MLB,SFG,1997,1997,San Francisco Giants,162,90,72,0,Baseball-Reference
+MLB,SEA,1997,1997,Seattle Mariners,162,90,72,0,Baseball-Reference
+MLB,STL,1997,1997,St. Louis Cardinals,162,73,89,0,Baseball-Reference
+MLB,TEX,1997,1997,Texas Rangers,162,77,85,0,Baseball-Reference
+MLB,TOR,1997,1997,Toronto Blue Jays,162,76,86,0,Baseball-Reference
+MLB,ANA,1998,1998,Anaheim Angels,162,85,77,0,Baseball-Reference
+MLB,ARI,1998,1998,Arizona Diamondbacks,162,65,97,0,Baseball-Reference
+MLB,ATL,1998,1998,Atlanta Braves,162,106,56,0,Baseball-Reference
+MLB,BAL,1998,1998,Baltimore Orioles,162,79,83,0,Baseball-Reference
+MLB,BOS,1998,1998,Boston Red Sox,162,92,70,0,Baseball-Reference
+MLB,CHC,1998,1998,Chicago Cubs,163,90,73,0,Baseball-Reference
+MLB,CHW,1998,1998,Chicago White Sox,163,80,82,1,Baseball-Reference
+MLB,CIN,1998,1998,Cincinnati Reds,162,77,85,0,Baseball-Reference
+MLB,CLE,1998,1998,Cleveland Indians,162,89,73,0,Baseball-Reference
+MLB,COL,1998,1998,Colorado Rockies,162,77,85,0,Baseball-Reference
+MLB,DET,1998,1998,Detroit Tigers,162,65,97,0,Baseball-Reference
+MLB,FLA,1998,1998,Florida Marlins,162,54,108,0,Baseball-Reference
+MLB,HOU,1998,1998,Houston Astros,162,102,60,0,Baseball-Reference
+MLB,KCR,1998,1998,Kansas City Royals,161,72,89,0,Baseball-Reference
+MLB,LAD,1998,1998,Los Angeles Dodgers,162,83,79,0,Baseball-Reference
+MLB,MIL,1998,1998,Milwaukee Brewers,162,74,88,0,Baseball-Reference
+MLB,MIN,1998,1998,Minnesota Twins,162,70,92,0,Baseball-Reference
+MLB,WSN,1998,1998,Montreal Expos,162,65,97,0,Baseball-Reference
+MLB,NYM,1998,1998,New York Mets,162,88,74,0,Baseball-Reference
+MLB,NYY,1998,1998,New York Yankees,162,114,48,0,Baseball-Reference
+MLB,OAK,1998,1998,Oakland Athletics,162,74,88,0,Baseball-Reference
+MLB,PHI,1998,1998,Philadelphia Phillies,162,75,87,0,Baseball-Reference
+MLB,PIT,1998,1998,Pittsburgh Pirates,163,69,93,1,Baseball-Reference
+MLB,SDP,1998,1998,San Diego Padres,162,98,64,0,Baseball-Reference
+MLB,SFG,1998,1998,San Francisco Giants,163,89,74,0,Baseball-Reference
+MLB,SEA,1998,1998,Seattle Mariners,161,76,85,0,Baseball-Reference
+MLB,STL,1998,1998,St. Louis Cardinals,163,83,79,1,Baseball-Reference
+MLB,TBD,1998,1998,Tampa Bay Devil Rays,162,63,99,0,Baseball-Reference
+MLB,TEX,1998,1998,Texas Rangers,162,88,74,0,Baseball-Reference
+MLB,TOR,1998,1998,Toronto Blue Jays,163,88,74,1,Baseball-Reference
+MLB,ANA,1999,1999,Anaheim Angels,162,70,92,0,Baseball-Reference
+MLB,ARI,1999,1999,Arizona Diamondbacks,162,100,62,0,Baseball-Reference
+MLB,ATL,1999,1999,Atlanta Braves,162,103,59,0,Baseball-Reference
+MLB,BAL,1999,1999,Baltimore Orioles,162,78,84,0,Baseball-Reference
+MLB,BOS,1999,1999,Boston Red Sox,162,94,68,0,Baseball-Reference
+MLB,CHC,1999,1999,Chicago Cubs,162,67,95,0,Baseball-Reference
+MLB,CHW,1999,1999,Chicago White Sox,162,75,86,1,Baseball-Reference
+MLB,CIN,1999,1999,Cincinnati Reds,163,96,67,0,Baseball-Reference
+MLB,CLE,1999,1999,Cleveland Indians,162,97,65,0,Baseball-Reference
+MLB,COL,1999,1999,Colorado Rockies,162,72,90,0,Baseball-Reference
+MLB,DET,1999,1999,Detroit Tigers,161,69,92,0,Baseball-Reference
+MLB,FLA,1999,1999,Florida Marlins,162,64,98,0,Baseball-Reference
+MLB,HOU,1999,1999,Houston Astros,162,97,65,0,Baseball-Reference
+MLB,KCR,1999,1999,Kansas City Royals,161,64,97,0,Baseball-Reference
+MLB,LAD,1999,1999,Los Angeles Dodgers,162,77,85,0,Baseball-Reference
+MLB,MIL,1999,1999,Milwaukee Brewers,161,74,87,0,Baseball-Reference
+MLB,MIN,1999,1999,Minnesota Twins,161,63,97,1,Baseball-Reference
+MLB,WSN,1999,1999,Montreal Expos,162,68,94,0,Baseball-Reference
+MLB,NYM,1999,1999,New York Mets,163,97,66,0,Baseball-Reference
+MLB,NYY,1999,1999,New York Yankees,162,98,64,0,Baseball-Reference
+MLB,OAK,1999,1999,Oakland Athletics,162,87,75,0,Baseball-Reference
+MLB,PHI,1999,1999,Philadelphia Phillies,162,77,85,0,Baseball-Reference
+MLB,PIT,1999,1999,Pittsburgh Pirates,161,78,83,0,Baseball-Reference
+MLB,SDP,1999,1999,San Diego Padres,162,74,88,0,Baseball-Reference
+MLB,SFG,1999,1999,San Francisco Giants,162,86,76,0,Baseball-Reference
+MLB,SEA,1999,1999,Seattle Mariners,162,79,83,0,Baseball-Reference
+MLB,STL,1999,1999,St. Louis Cardinals,161,75,86,0,Baseball-Reference
+MLB,TBD,1999,1999,Tampa Bay Devil Rays,162,69,93,0,Baseball-Reference
+MLB,TEX,1999,1999,Texas Rangers,162,95,67,0,Baseball-Reference
+MLB,TOR,1999,1999,Toronto Blue Jays,162,84,78,0,Baseball-Reference
+MLB,ANA,2000,2000,Anaheim Angels,162,82,80,0,Baseball-Reference
+MLB,ARI,2000,2000,Arizona Diamondbacks,162,85,77,0,Baseball-Reference
+MLB,ATL,2000,2000,Atlanta Braves,162,95,67,0,Baseball-Reference
+MLB,BAL,2000,2000,Baltimore Orioles,162,74,88,0,Baseball-Reference
+MLB,BOS,2000,2000,Boston Red Sox,162,85,77,0,Baseball-Reference
+MLB,CHC,2000,2000,Chicago Cubs,162,65,97,0,Baseball-Reference
+MLB,CHW,2000,2000,Chicago White Sox,162,95,67,0,Baseball-Reference
+MLB,CIN,2000,2000,Cincinnati Reds,163,85,77,1,Baseball-Reference
+MLB,CLE,2000,2000,Cleveland Indians,162,90,72,0,Baseball-Reference
+MLB,COL,2000,2000,Colorado Rockies,162,82,80,0,Baseball-Reference
+MLB,DET,2000,2000,Detroit Tigers,162,79,83,0,Baseball-Reference
+MLB,FLA,2000,2000,Florida Marlins,161,79,82,0,Baseball-Reference
+MLB,HOU,2000,2000,Houston Astros,162,72,90,0,Baseball-Reference
+MLB,KCR,2000,2000,Kansas City Royals,162,77,85,0,Baseball-Reference
+MLB,LAD,2000,2000,Los Angeles Dodgers,162,86,76,0,Baseball-Reference
+MLB,MIL,2000,2000,Milwaukee Brewers,163,73,89,1,Baseball-Reference
+MLB,MIN,2000,2000,Minnesota Twins,162,69,93,0,Baseball-Reference
+MLB,WSN,2000,2000,Montreal Expos,162,67,95,0,Baseball-Reference
+MLB,NYM,2000,2000,New York Mets,162,94,68,0,Baseball-Reference
+MLB,NYY,2000,2000,New York Yankees,161,87,74,0,Baseball-Reference
+MLB,OAK,2000,2000,Oakland Athletics,161,91,70,0,Baseball-Reference
+MLB,PHI,2000,2000,Philadelphia Phillies,162,65,97,0,Baseball-Reference
+MLB,PIT,2000,2000,Pittsburgh Pirates,162,69,93,0,Baseball-Reference
+MLB,SDP,2000,2000,San Diego Padres,162,76,86,0,Baseball-Reference
+MLB,SFG,2000,2000,San Francisco Giants,162,97,65,0,Baseball-Reference
+MLB,SEA,2000,2000,Seattle Mariners,162,91,71,0,Baseball-Reference
+MLB,STL,2000,2000,St. Louis Cardinals,162,95,67,0,Baseball-Reference
+MLB,TBD,2000,2000,Tampa Bay Devil Rays,161,69,92,0,Baseball-Reference
+MLB,TEX,2000,2000,Texas Rangers,162,71,91,0,Baseball-Reference
+MLB,TOR,2000,2000,Toronto Blue Jays,162,83,79,0,Baseball-Reference
+MLB,ANA,2001,2001,Anaheim Angels,162,75,87,0,Baseball-Reference
+MLB,ARI,2001,2001,Arizona Diamondbacks,162,92,70,0,Baseball-Reference
+MLB,ATL,2001,2001,Atlanta Braves,162,88,74,0,Baseball-Reference
+MLB,BAL,2001,2001,Baltimore Orioles,162,63,98,1,Baseball-Reference
+MLB,BOS,2001,2001,Boston Red Sox,161,82,79,0,Baseball-Reference
+MLB,CHC,2001,2001,Chicago Cubs,162,88,74,0,Baseball-Reference
+MLB,CHW,2001,2001,Chicago White Sox,162,83,79,0,Baseball-Reference
+MLB,CIN,2001,2001,Cincinnati Reds,162,66,96,0,Baseball-Reference
+MLB,CLE,2001,2001,Cleveland Indians,162,91,71,0,Baseball-Reference
+MLB,COL,2001,2001,Colorado Rockies,162,73,89,0,Baseball-Reference
+MLB,DET,2001,2001,Detroit Tigers,162,66,96,0,Baseball-Reference
+MLB,FLA,2001,2001,Florida Marlins,162,76,86,0,Baseball-Reference
+MLB,HOU,2001,2001,Houston Astros,162,93,69,0,Baseball-Reference
+MLB,KCR,2001,2001,Kansas City Royals,162,65,97,0,Baseball-Reference
+MLB,LAD,2001,2001,Los Angeles Dodgers,162,86,76,0,Baseball-Reference
+MLB,MIL,2001,2001,Milwaukee Brewers,162,68,94,0,Baseball-Reference
+MLB,MIN,2001,2001,Minnesota Twins,162,85,77,0,Baseball-Reference
+MLB,WSN,2001,2001,Montreal Expos,162,68,94,0,Baseball-Reference
+MLB,NYM,2001,2001,New York Mets,162,82,80,0,Baseball-Reference
+MLB,NYY,2001,2001,New York Yankees,161,95,65,1,Baseball-Reference
+MLB,OAK,2001,2001,Oakland Athletics,162,102,60,0,Baseball-Reference
+MLB,PHI,2001,2001,Philadelphia Phillies,162,86,76,0,Baseball-Reference
+MLB,PIT,2001,2001,Pittsburgh Pirates,162,62,100,0,Baseball-Reference
+MLB,SDP,2001,2001,San Diego Padres,162,79,83,0,Baseball-Reference
+MLB,SFG,2001,2001,San Francisco Giants,162,90,72,0,Baseball-Reference
+MLB,SEA,2001,2001,Seattle Mariners,162,116,46,0,Baseball-Reference
+MLB,STL,2001,2001,St. Louis Cardinals,162,93,69,0,Baseball-Reference
+MLB,TBD,2001,2001,Tampa Bay Devil Rays,162,62,100,0,Baseball-Reference
+MLB,TEX,2001,2001,Texas Rangers,162,73,89,0,Baseball-Reference
+MLB,TOR,2001,2001,Toronto Blue Jays,162,80,82,0,Baseball-Reference
+MLB,ANA,2002,2002,Anaheim Angels,162,99,63,0,Baseball-Reference
+MLB,ARI,2002,2002,Arizona Diamondbacks,162,98,64,0,Baseball-Reference
+MLB,ATL,2002,2002,Atlanta Braves,161,101,59,1,Baseball-Reference
+MLB,BAL,2002,2002,Baltimore Orioles,162,67,95,0,Baseball-Reference
+MLB,BOS,2002,2002,Boston Red Sox,162,93,69,0,Baseball-Reference
+MLB,CHC,2002,2002,Chicago Cubs,162,67,95,0,Baseball-Reference
+MLB,CHW,2002,2002,Chicago White Sox,162,81,81,0,Baseball-Reference
+MLB,CIN,2002,2002,Cincinnati Reds,162,78,84,0,Baseball-Reference
+MLB,CLE,2002,2002,Cleveland Indians,162,74,88,0,Baseball-Reference
+MLB,COL,2002,2002,Colorado Rockies,162,73,89,0,Baseball-Reference
+MLB,DET,2002,2002,Detroit Tigers,161,55,106,0,Baseball-Reference
+MLB,FLA,2002,2002,Florida Marlins,162,79,83,0,Baseball-Reference
+MLB,HOU,2002,2002,Houston Astros,162,84,78,0,Baseball-Reference
+MLB,KCR,2002,2002,Kansas City Royals,162,62,100,0,Baseball-Reference
+MLB,LAD,2002,2002,Los Angeles Dodgers,162,92,70,0,Baseball-Reference
+MLB,MIL,2002,2002,Milwaukee Brewers,162,56,106,0,Baseball-Reference
+MLB,MIN,2002,2002,Minnesota Twins,161,94,67,0,Baseball-Reference
+MLB,WSN,2002,2002,Montreal Expos,162,83,79,0,Baseball-Reference
+MLB,NYM,2002,2002,New York Mets,161,75,86,0,Baseball-Reference
+MLB,NYY,2002,2002,New York Yankees,161,103,58,0,Baseball-Reference
+MLB,OAK,2002,2002,Oakland Athletics,162,103,59,0,Baseball-Reference
+MLB,PHI,2002,2002,Philadelphia Phillies,161,80,81,0,Baseball-Reference
+MLB,PIT,2002,2002,Pittsburgh Pirates,161,72,89,0,Baseball-Reference
+MLB,SDP,2002,2002,San Diego Padres,162,66,96,0,Baseball-Reference
+MLB,SFG,2002,2002,San Francisco Giants,162,95,66,1,Baseball-Reference
+MLB,SEA,2002,2002,Seattle Mariners,162,93,69,0,Baseball-Reference
+MLB,STL,2002,2002,St. Louis Cardinals,162,97,65,0,Baseball-Reference
+MLB,TBD,2002,2002,Tampa Bay Devil Rays,161,55,106,0,Baseball-Reference
+MLB,TEX,2002,2002,Texas Rangers,162,72,90,0,Baseball-Reference
+MLB,TOR,2002,2002,Toronto Blue Jays,162,78,84,0,Baseball-Reference
+MLB,ANA,2003,2003,Anaheim Angels,162,77,85,0,Baseball-Reference
+MLB,ARI,2003,2003,Arizona Diamondbacks,162,84,78,0,Baseball-Reference
+MLB,ATL,2003,2003,Atlanta Braves,162,101,61,0,Baseball-Reference
+MLB,BAL,2003,2003,Baltimore Orioles,163,71,91,1,Baseball-Reference
+MLB,BOS,2003,2003,Boston Red Sox,162,95,67,0,Baseball-Reference
+MLB,CHC,2003,2003,Chicago Cubs,162,88,74,0,Baseball-Reference
+MLB,CHW,2003,2003,Chicago White Sox,162,86,76,0,Baseball-Reference
+MLB,CIN,2003,2003,Cincinnati Reds,162,69,93,0,Baseball-Reference
+MLB,CLE,2003,2003,Cleveland Indians,162,68,94,0,Baseball-Reference
+MLB,COL,2003,2003,Colorado Rockies,162,74,88,0,Baseball-Reference
+MLB,DET,2003,2003,Detroit Tigers,162,43,119,0,Baseball-Reference
+MLB,FLA,2003,2003,Florida Marlins,162,91,71,0,Baseball-Reference
+MLB,HOU,2003,2003,Houston Astros,162,87,75,0,Baseball-Reference
+MLB,KCR,2003,2003,Kansas City Royals,162,83,79,0,Baseball-Reference
+MLB,LAD,2003,2003,Los Angeles Dodgers,162,85,77,0,Baseball-Reference
+MLB,MIL,2003,2003,Milwaukee Brewers,162,68,94,0,Baseball-Reference
+MLB,MIN,2003,2003,Minnesota Twins,162,90,72,0,Baseball-Reference
+MLB,WSN,2003,2003,Montreal Expos,162,83,79,0,Baseball-Reference
+MLB,NYM,2003,2003,New York Mets,161,66,95,0,Baseball-Reference
+MLB,NYY,2003,2003,New York Yankees,163,101,61,1,Baseball-Reference
+MLB,OAK,2003,2003,Oakland Athletics,162,96,66,0,Baseball-Reference
+MLB,PHI,2003,2003,Philadelphia Phillies,162,86,76,0,Baseball-Reference
+MLB,PIT,2003,2003,Pittsburgh Pirates,162,75,87,0,Baseball-Reference
+MLB,SDP,2003,2003,San Diego Padres,162,64,98,0,Baseball-Reference
+MLB,SFG,2003,2003,San Francisco Giants,161,100,61,0,Baseball-Reference
+MLB,SEA,2003,2003,Seattle Mariners,162,93,69,0,Baseball-Reference
+MLB,STL,2003,2003,St. Louis Cardinals,162,85,77,0,Baseball-Reference
+MLB,TBD,2003,2003,Tampa Bay Devil Rays,162,63,99,0,Baseball-Reference
+MLB,TEX,2003,2003,Texas Rangers,162,71,91,0,Baseball-Reference
+MLB,TOR,2003,2003,Toronto Blue Jays,162,86,76,0,Baseball-Reference
+MLB,ANA,2004,2004,Anaheim Angels,162,92,70,0,Baseball-Reference
+MLB,ARI,2004,2004,Arizona Diamondbacks,162,51,111,0,Baseball-Reference
+MLB,ATL,2004,2004,Atlanta Braves,162,96,66,0,Baseball-Reference
+MLB,BAL,2004,2004,Baltimore Orioles,162,78,84,0,Baseball-Reference
+MLB,BOS,2004,2004,Boston Red Sox,162,98,64,0,Baseball-Reference
+MLB,CHC,2004,2004,Chicago Cubs,162,89,73,0,Baseball-Reference
+MLB,CHW,2004,2004,Chicago White Sox,162,83,79,0,Baseball-Reference
+MLB,CIN,2004,2004,Cincinnati Reds,162,76,86,0,Baseball-Reference
+MLB,CLE,2004,2004,Cleveland Indians,162,80,82,0,Baseball-Reference
+MLB,COL,2004,2004,Colorado Rockies,162,68,94,0,Baseball-Reference
+MLB,DET,2004,2004,Detroit Tigers,162,72,90,0,Baseball-Reference
+MLB,FLA,2004,2004,Florida Marlins,162,83,79,0,Baseball-Reference
+MLB,HOU,2004,2004,Houston Astros,162,92,70,0,Baseball-Reference
+MLB,KCR,2004,2004,Kansas City Royals,162,58,104,0,Baseball-Reference
+MLB,LAD,2004,2004,Los Angeles Dodgers,162,93,69,0,Baseball-Reference
+MLB,MIL,2004,2004,Milwaukee Brewers,161,67,94,0,Baseball-Reference
+MLB,MIN,2004,2004,Minnesota Twins,162,92,70,0,Baseball-Reference
+MLB,WSN,2004,2004,Montreal Expos,162,67,95,0,Baseball-Reference
+MLB,NYM,2004,2004,New York Mets,162,71,91,0,Baseball-Reference
+MLB,NYY,2004,2004,New York Yankees,162,101,61,0,Baseball-Reference
+MLB,OAK,2004,2004,Oakland Athletics,162,91,71,0,Baseball-Reference
+MLB,PHI,2004,2004,Philadelphia Phillies,162,86,76,0,Baseball-Reference
+MLB,PIT,2004,2004,Pittsburgh Pirates,161,72,89,0,Baseball-Reference
+MLB,SDP,2004,2004,San Diego Padres,162,87,75,0,Baseball-Reference
+MLB,SFG,2004,2004,San Francisco Giants,162,91,71,0,Baseball-Reference
+MLB,SEA,2004,2004,Seattle Mariners,162,63,99,0,Baseball-Reference
+MLB,STL,2004,2004,St. Louis Cardinals,162,105,57,0,Baseball-Reference
+MLB,TBD,2004,2004,Tampa Bay Devil Rays,161,70,91,0,Baseball-Reference
+MLB,TEX,2004,2004,Texas Rangers,162,89,73,0,Baseball-Reference
+MLB,TOR,2004,2004,Toronto Blue Jays,161,67,94,0,Baseball-Reference
+MLB,ARI,2005,2005,Arizona Diamondbacks,162,77,85,0,Baseball-Reference
+MLB,ATL,2005,2005,Atlanta Braves,162,90,72,0,Baseball-Reference
+MLB,BAL,2005,2005,Baltimore Orioles,162,74,88,0,Baseball-Reference
+MLB,BOS,2005,2005,Boston Red Sox,162,95,67,0,Baseball-Reference
+MLB,CHC,2005,2005,Chicago Cubs,162,79,83,0,Baseball-Reference
+MLB,CHW,2005,2005,Chicago White Sox,162,99,63,0,Baseball-Reference
+MLB,CIN,2005,2005,Cincinnati Reds,163,73,89,1,Baseball-Reference
+MLB,CLE,2005,2005,Cleveland Indians,162,93,69,0,Baseball-Reference
+MLB,COL,2005,2005,Colorado Rockies,162,67,95,0,Baseball-Reference
+MLB,DET,2005,2005,Detroit Tigers,162,71,91,0,Baseball-Reference
+MLB,FLA,2005,2005,Florida Marlins,162,83,79,0,Baseball-Reference
+MLB,HOU,2005,2005,Houston Astros,163,89,73,1,Baseball-Reference
+MLB,KCR,2005,2005,Kansas City Royals,162,56,106,0,Baseball-Reference
+MLB,ANA,2005,2005,Los Angeles Angels of Anaheim,162,95,67,0,Baseball-Reference
+MLB,LAD,2005,2005,Los Angeles Dodgers,162,71,91,0,Baseball-Reference
+MLB,MIL,2005,2005,Milwaukee Brewers,162,81,81,0,Baseball-Reference
+MLB,MIN,2005,2005,Minnesota Twins,162,83,79,0,Baseball-Reference
+MLB,NYM,2005,2005,New York Mets,162,83,79,0,Baseball-Reference
+MLB,NYY,2005,2005,New York Yankees,162,95,67,0,Baseball-Reference
+MLB,OAK,2005,2005,Oakland Athletics,162,88,74,0,Baseball-Reference
+MLB,PHI,2005,2005,Philadelphia Phillies,162,88,74,0,Baseball-Reference
+MLB,PIT,2005,2005,Pittsburgh Pirates,162,67,95,0,Baseball-Reference
+MLB,SDP,2005,2005,San Diego Padres,162,82,80,0,Baseball-Reference
+MLB,SFG,2005,2005,San Francisco Giants,162,75,87,0,Baseball-Reference
+MLB,SEA,2005,2005,Seattle Mariners,162,69,93,0,Baseball-Reference
+MLB,STL,2005,2005,St. Louis Cardinals,162,100,62,0,Baseball-Reference
+MLB,TBD,2005,2005,Tampa Bay Devil Rays,162,67,95,0,Baseball-Reference
+MLB,TEX,2005,2005,Texas Rangers,162,79,83,0,Baseball-Reference
+MLB,TOR,2005,2005,Toronto Blue Jays,162,80,82,0,Baseball-Reference
+MLB,WSN,2005,2005,Washington Nationals,162,81,81,0,Baseball-Reference
+MLB,ARI,2006,2006,Arizona Diamondbacks,162,76,86,0,Baseball-Reference
+MLB,ATL,2006,2006,Atlanta Braves,162,79,83,0,Baseball-Reference
+MLB,BAL,2006,2006,Baltimore Orioles,162,70,92,0,Baseball-Reference
+MLB,BOS,2006,2006,Boston Red Sox,162,86,76,0,Baseball-Reference
+MLB,CHC,2006,2006,Chicago Cubs,162,66,96,0,Baseball-Reference
+MLB,CHW,2006,2006,Chicago White Sox,162,90,72,0,Baseball-Reference
+MLB,CIN,2006,2006,Cincinnati Reds,162,80,82,0,Baseball-Reference
+MLB,CLE,2006,2006,Cleveland Indians,162,78,84,0,Baseball-Reference
+MLB,COL,2006,2006,Colorado Rockies,162,76,86,0,Baseball-Reference
+MLB,DET,2006,2006,Detroit Tigers,162,95,67,0,Baseball-Reference
+MLB,FLA,2006,2006,Florida Marlins,162,78,84,0,Baseball-Reference
+MLB,HOU,2006,2006,Houston Astros,162,82,80,0,Baseball-Reference
+MLB,KCR,2006,2006,Kansas City Royals,162,62,100,0,Baseball-Reference
+MLB,ANA,2006,2006,Los Angeles Angels of Anaheim,162,89,73,0,Baseball-Reference
+MLB,LAD,2006,2006,Los Angeles Dodgers,162,88,74,0,Baseball-Reference
+MLB,MIL,2006,2006,Milwaukee Brewers,162,75,87,0,Baseball-Reference
+MLB,MIN,2006,2006,Minnesota Twins,162,96,66,0,Baseball-Reference
+MLB,NYM,2006,2006,New York Mets,162,97,65,0,Baseball-Reference
+MLB,NYY,2006,2006,New York Yankees,162,97,65,0,Baseball-Reference
+MLB,OAK,2006,2006,Oakland Athletics,162,93,69,0,Baseball-Reference
+MLB,PHI,2006,2006,Philadelphia Phillies,162,85,77,0,Baseball-Reference
+MLB,PIT,2006,2006,Pittsburgh Pirates,162,67,95,0,Baseball-Reference
+MLB,SDP,2006,2006,San Diego Padres,162,88,74,0,Baseball-Reference
+MLB,SFG,2006,2006,San Francisco Giants,161,76,85,0,Baseball-Reference
+MLB,SEA,2006,2006,Seattle Mariners,162,78,84,0,Baseball-Reference
+MLB,STL,2006,2006,St. Louis Cardinals,161,83,78,0,Baseball-Reference
+MLB,TBD,2006,2006,Tampa Bay Devil Rays,162,61,101,0,Baseball-Reference
+MLB,TEX,2006,2006,Texas Rangers,162,80,82,0,Baseball-Reference
+MLB,TOR,2006,2006,Toronto Blue Jays,162,87,75,0,Baseball-Reference
+MLB,WSN,2006,2006,Washington Nationals,162,71,91,0,Baseball-Reference
+MLB,ARI,2007,2007,Arizona Diamondbacks,162,90,72,0,Baseball-Reference
+MLB,ATL,2007,2007,Atlanta Braves,162,84,78,0,Baseball-Reference
+MLB,BAL,2007,2007,Baltimore Orioles,162,69,93,0,Baseball-Reference
+MLB,BOS,2007,2007,Boston Red Sox,162,96,66,0,Baseball-Reference
+MLB,CHC,2007,2007,Chicago Cubs,162,85,77,0,Baseball-Reference
+MLB,CHW,2007,2007,Chicago White Sox,162,72,90,0,Baseball-Reference
+MLB,CIN,2007,2007,Cincinnati Reds,162,72,90,0,Baseball-Reference
+MLB,CLE,2007,2007,Cleveland Indians,162,96,66,0,Baseball-Reference
+MLB,COL,2007,2007,Colorado Rockies,163,90,73,0,Baseball-Reference
+MLB,DET,2007,2007,Detroit Tigers,162,88,74,0,Baseball-Reference
+MLB,FLA,2007,2007,Florida Marlins,162,71,91,0,Baseball-Reference
+MLB,HOU,2007,2007,Houston Astros,162,73,89,0,Baseball-Reference
+MLB,KCR,2007,2007,Kansas City Royals,162,69,93,0,Baseball-Reference
+MLB,ANA,2007,2007,Los Angeles Angels of Anaheim,162,94,68,0,Baseball-Reference
+MLB,LAD,2007,2007,Los Angeles Dodgers,162,82,80,0,Baseball-Reference
+MLB,MIL,2007,2007,Milwaukee Brewers,162,83,79,0,Baseball-Reference
+MLB,MIN,2007,2007,Minnesota Twins,162,79,83,0,Baseball-Reference
+MLB,NYM,2007,2007,New York Mets,162,88,74,0,Baseball-Reference
+MLB,NYY,2007,2007,New York Yankees,162,94,68,0,Baseball-Reference
+MLB,OAK,2007,2007,Oakland Athletics,162,76,86,0,Baseball-Reference
+MLB,PHI,2007,2007,Philadelphia Phillies,162,89,73,0,Baseball-Reference
+MLB,PIT,2007,2007,Pittsburgh Pirates,162,68,94,0,Baseball-Reference
+MLB,SDP,2007,2007,San Diego Padres,163,89,74,0,Baseball-Reference
+MLB,SFG,2007,2007,San Francisco Giants,162,71,91,0,Baseball-Reference
+MLB,SEA,2007,2007,Seattle Mariners,162,88,74,0,Baseball-Reference
+MLB,STL,2007,2007,St. Louis Cardinals,162,78,84,0,Baseball-Reference
+MLB,TBD,2007,2007,Tampa Bay Devil Rays,162,66,96,0,Baseball-Reference
+MLB,TEX,2007,2007,Texas Rangers,162,75,87,0,Baseball-Reference
+MLB,TOR,2007,2007,Toronto Blue Jays,162,83,79,0,Baseball-Reference
+MLB,WSN,2007,2007,Washington Nationals,162,73,89,0,Baseball-Reference
+MLB,ARI,2008,2008,Arizona Diamondbacks,162,82,80,0,Baseball-Reference
+MLB,ATL,2008,2008,Atlanta Braves,162,72,90,0,Baseball-Reference
+MLB,BAL,2008,2008,Baltimore Orioles,161,68,93,0,Baseball-Reference
+MLB,BOS,2008,2008,Boston Red Sox,162,95,67,0,Baseball-Reference
+MLB,CHC,2008,2008,Chicago Cubs,161,97,64,0,Baseball-Reference
+MLB,CHW,2008,2008,Chicago White Sox,163,89,74,0,Baseball-Reference
+MLB,CIN,2008,2008,Cincinnati Reds,162,74,88,0,Baseball-Reference
+MLB,CLE,2008,2008,Cleveland Indians,162,81,81,0,Baseball-Reference
+MLB,COL,2008,2008,Colorado Rockies,162,74,88,0,Baseball-Reference
+MLB,DET,2008,2008,Detroit Tigers,162,74,88,0,Baseball-Reference
+MLB,FLA,2008,2008,Florida Marlins,161,84,77,0,Baseball-Reference
+MLB,HOU,2008,2008,Houston Astros,161,86,75,0,Baseball-Reference
+MLB,KCR,2008,2008,Kansas City Royals,162,75,87,0,Baseball-Reference
+MLB,ANA,2008,2008,Los Angeles Angels of Anaheim,162,100,62,0,Baseball-Reference
+MLB,LAD,2008,2008,Los Angeles Dodgers,162,84,78,0,Baseball-Reference
+MLB,MIL,2008,2008,Milwaukee Brewers,162,90,72,0,Baseball-Reference
+MLB,MIN,2008,2008,Minnesota Twins,163,88,75,0,Baseball-Reference
+MLB,NYM,2008,2008,New York Mets,162,89,73,0,Baseball-Reference
+MLB,NYY,2008,2008,New York Yankees,162,89,73,0,Baseball-Reference
+MLB,OAK,2008,2008,Oakland Athletics,161,75,86,0,Baseball-Reference
+MLB,PHI,2008,2008,Philadelphia Phillies,162,92,70,0,Baseball-Reference
+MLB,PIT,2008,2008,Pittsburgh Pirates,162,67,95,0,Baseball-Reference
+MLB,SDP,2008,2008,San Diego Padres,162,63,99,0,Baseball-Reference
+MLB,SFG,2008,2008,San Francisco Giants,162,72,90,0,Baseball-Reference
+MLB,SEA,2008,2008,Seattle Mariners,162,61,101,0,Baseball-Reference
+MLB,STL,2008,2008,St. Louis Cardinals,162,86,76,0,Baseball-Reference
+MLB,TBD,2008,2008,Tampa Bay Rays,162,97,65,0,Baseball-Reference
+MLB,TEX,2008,2008,Texas Rangers,162,79,83,0,Baseball-Reference
+MLB,TOR,2008,2008,Toronto Blue Jays,162,86,76,0,Baseball-Reference
+MLB,WSN,2008,2008,Washington Nationals,161,59,102,0,Baseball-Reference
+MLB,ARI,2009,2009,Arizona Diamondbacks,162,70,92,0,Baseball-Reference
+MLB,ATL,2009,2009,Atlanta Braves,162,86,76,0,Baseball-Reference
+MLB,BAL,2009,2009,Baltimore Orioles,162,64,98,0,Baseball-Reference
+MLB,BOS,2009,2009,Boston Red Sox,162,95,67,0,Baseball-Reference
+MLB,CHC,2009,2009,Chicago Cubs,161,83,78,0,Baseball-Reference
+MLB,CHW,2009,2009,Chicago White Sox,162,79,83,0,Baseball-Reference
+MLB,CIN,2009,2009,Cincinnati Reds,162,78,84,0,Baseball-Reference
+MLB,CLE,2009,2009,Cleveland Indians,162,65,97,0,Baseball-Reference
+MLB,COL,2009,2009,Colorado Rockies,162,92,70,0,Baseball-Reference
+MLB,DET,2009,2009,Detroit Tigers,163,86,77,0,Baseball-Reference
+MLB,FLA,2009,2009,Florida Marlins,162,87,75,0,Baseball-Reference
+MLB,HOU,2009,2009,Houston Astros,162,74,88,0,Baseball-Reference
+MLB,KCR,2009,2009,Kansas City Royals,162,65,97,0,Baseball-Reference
+MLB,ANA,2009,2009,Los Angeles Angels of Anaheim,162,97,65,0,Baseball-Reference
+MLB,LAD,2009,2009,Los Angeles Dodgers,162,95,67,0,Baseball-Reference
+MLB,MIL,2009,2009,Milwaukee Brewers,162,80,82,0,Baseball-Reference
+MLB,MIN,2009,2009,Minnesota Twins,163,87,76,0,Baseball-Reference
+MLB,NYM,2009,2009,New York Mets,162,70,92,0,Baseball-Reference
+MLB,NYY,2009,2009,New York Yankees,162,103,59,0,Baseball-Reference
+MLB,OAK,2009,2009,Oakland Athletics,162,75,87,0,Baseball-Reference
+MLB,PHI,2009,2009,Philadelphia Phillies,162,93,69,0,Baseball-Reference
+MLB,PIT,2009,2009,Pittsburgh Pirates,161,62,99,0,Baseball-Reference
+MLB,SDP,2009,2009,San Diego Padres,162,75,87,0,Baseball-Reference
+MLB,SFG,2009,2009,San Francisco Giants,162,88,74,0,Baseball-Reference
+MLB,SEA,2009,2009,Seattle Mariners,162,85,77,0,Baseball-Reference
+MLB,STL,2009,2009,St. Louis Cardinals,162,91,71,0,Baseball-Reference
+MLB,TBD,2009,2009,Tampa Bay Rays,162,84,78,0,Baseball-Reference
+MLB,TEX,2009,2009,Texas Rangers,162,87,75,0,Baseball-Reference
+MLB,TOR,2009,2009,Toronto Blue Jays,162,75,87,0,Baseball-Reference
+MLB,WSN,2009,2009,Washington Nationals,162,59,103,0,Baseball-Reference
+MLB,ARI,2010,2010,Arizona Diamondbacks,162,65,97,0,Baseball-Reference
+MLB,ATL,2010,2010,Atlanta Braves,162,91,71,0,Baseball-Reference
+MLB,BAL,2010,2010,Baltimore Orioles,162,66,96,0,Baseball-Reference
+MLB,BOS,2010,2010,Boston Red Sox,162,89,73,0,Baseball-Reference
+MLB,CHC,2010,2010,Chicago Cubs,162,75,87,0,Baseball-Reference
+MLB,CHW,2010,2010,Chicago White Sox,162,88,74,0,Baseball-Reference
+MLB,CIN,2010,2010,Cincinnati Reds,162,91,71,0,Baseball-Reference
+MLB,CLE,2010,2010,Cleveland Indians,162,69,93,0,Baseball-Reference
+MLB,COL,2010,2010,Colorado Rockies,162,83,79,0,Baseball-Reference
+MLB,DET,2010,2010,Detroit Tigers,162,81,81,0,Baseball-Reference
+MLB,FLA,2010,2010,Florida Marlins,162,80,82,0,Baseball-Reference
+MLB,HOU,2010,2010,Houston Astros,162,76,86,0,Baseball-Reference
+MLB,KCR,2010,2010,Kansas City Royals,162,67,95,0,Baseball-Reference
+MLB,ANA,2010,2010,Los Angeles Angels of Anaheim,162,80,82,0,Baseball-Reference
+MLB,LAD,2010,2010,Los Angeles Dodgers,162,80,82,0,Baseball-Reference
+MLB,MIL,2010,2010,Milwaukee Brewers,162,77,85,0,Baseball-Reference
+MLB,MIN,2010,2010,Minnesota Twins,162,94,68,0,Baseball-Reference
+MLB,NYM,2010,2010,New York Mets,162,79,83,0,Baseball-Reference
+MLB,NYY,2010,2010,New York Yankees,162,95,67,0,Baseball-Reference
+MLB,OAK,2010,2010,Oakland Athletics,162,81,81,0,Baseball-Reference
+MLB,PHI,2010,2010,Philadelphia Phillies,162,97,65,0,Baseball-Reference
+MLB,PIT,2010,2010,Pittsburgh Pirates,162,57,105,0,Baseball-Reference
+MLB,SDP,2010,2010,San Diego Padres,162,90,72,0,Baseball-Reference
+MLB,SFG,2010,2010,San Francisco Giants,162,92,70,0,Baseball-Reference
+MLB,SEA,2010,2010,Seattle Mariners,162,61,101,0,Baseball-Reference
+MLB,STL,2010,2010,St. Louis Cardinals,162,86,76,0,Baseball-Reference
+MLB,TBD,2010,2010,Tampa Bay Rays,162,96,66,0,Baseball-Reference
+MLB,TEX,2010,2010,Texas Rangers,162,90,72,0,Baseball-Reference
+MLB,TOR,2010,2010,Toronto Blue Jays,162,85,77,0,Baseball-Reference
+MLB,WSN,2010,2010,Washington Nationals,162,69,93,0,Baseball-Reference
+MLB,ARI,2011,2011,Arizona Diamondbacks,162,94,68,0,Baseball-Reference
+MLB,ATL,2011,2011,Atlanta Braves,162,89,73,0,Baseball-Reference
+MLB,BAL,2011,2011,Baltimore Orioles,162,69,93,0,Baseball-Reference
+MLB,BOS,2011,2011,Boston Red Sox,162,90,72,0,Baseball-Reference
+MLB,CHC,2011,2011,Chicago Cubs,162,71,91,0,Baseball-Reference
+MLB,CHW,2011,2011,Chicago White Sox,162,79,83,0,Baseball-Reference
+MLB,CIN,2011,2011,Cincinnati Reds,162,79,83,0,Baseball-Reference
+MLB,CLE,2011,2011,Cleveland Indians,162,80,82,0,Baseball-Reference
+MLB,COL,2011,2011,Colorado Rockies,162,73,89,0,Baseball-Reference
+MLB,DET,2011,2011,Detroit Tigers,162,95,67,0,Baseball-Reference
+MLB,FLA,2011,2011,Florida Marlins,162,72,90,0,Baseball-Reference
+MLB,HOU,2011,2011,Houston Astros,162,56,106,0,Baseball-Reference
+MLB,KCR,2011,2011,Kansas City Royals,162,71,91,0,Baseball-Reference
+MLB,ANA,2011,2011,Los Angeles Angels of Anaheim,162,86,76,0,Baseball-Reference
+MLB,LAD,2011,2011,Los Angeles Dodgers,161,82,79,0,Baseball-Reference
+MLB,MIL,2011,2011,Milwaukee Brewers,162,96,66,0,Baseball-Reference
+MLB,MIN,2011,2011,Minnesota Twins,162,63,99,0,Baseball-Reference
+MLB,NYM,2011,2011,New York Mets,162,77,85,0,Baseball-Reference
+MLB,NYY,2011,2011,New York Yankees,162,97,65,0,Baseball-Reference
+MLB,OAK,2011,2011,Oakland Athletics,162,74,88,0,Baseball-Reference
+MLB,PHI,2011,2011,Philadelphia Phillies,162,102,60,0,Baseball-Reference
+MLB,PIT,2011,2011,Pittsburgh Pirates,162,72,90,0,Baseball-Reference
+MLB,SDP,2011,2011,San Diego Padres,162,71,91,0,Baseball-Reference
+MLB,SFG,2011,2011,San Francisco Giants,162,86,76,0,Baseball-Reference
+MLB,SEA,2011,2011,Seattle Mariners,162,67,95,0,Baseball-Reference
+MLB,STL,2011,2011,St. Louis Cardinals,162,90,72,0,Baseball-Reference
+MLB,TBD,2011,2011,Tampa Bay Rays,162,91,71,0,Baseball-Reference
+MLB,TEX,2011,2011,Texas Rangers,162,96,66,0,Baseball-Reference
+MLB,TOR,2011,2011,Toronto Blue Jays,162,81,81,0,Baseball-Reference
+MLB,WSN,2011,2011,Washington Nationals,161,80,81,0,Baseball-Reference
+MLB,ARI,2012,2012,Arizona Diamondbacks,162,81,81,0,Baseball-Reference
+MLB,ATL,2012,2012,Atlanta Braves,162,94,68,0,Baseball-Reference
+MLB,BAL,2012,2012,Baltimore Orioles,162,93,69,0,Baseball-Reference
+MLB,BOS,2012,2012,Boston Red Sox,162,69,93,0,Baseball-Reference
+MLB,CHC,2012,2012,Chicago Cubs,162,61,101,0,Baseball-Reference
+MLB,CHW,2012,2012,Chicago White Sox,162,85,77,0,Baseball-Reference
+MLB,CIN,2012,2012,Cincinnati Reds,162,97,65,0,Baseball-Reference
+MLB,CLE,2012,2012,Cleveland Indians,162,68,94,0,Baseball-Reference
+MLB,COL,2012,2012,Colorado Rockies,162,64,98,0,Baseball-Reference
+MLB,DET,2012,2012,Detroit Tigers,162,88,74,0,Baseball-Reference
+MLB,HOU,2012,2012,Houston Astros,162,55,107,0,Baseball-Reference
+MLB,KCR,2012,2012,Kansas City Royals,162,72,90,0,Baseball-Reference
+MLB,ANA,2012,2012,Los Angeles Angels of Anaheim,162,89,73,0,Baseball-Reference
+MLB,LAD,2012,2012,Los Angeles Dodgers,162,86,76,0,Baseball-Reference
+MLB,FLA,2012,2012,Miami Marlins,162,69,93,0,Baseball-Reference
+MLB,MIL,2012,2012,Milwaukee Brewers,162,83,79,0,Baseball-Reference
+MLB,MIN,2012,2012,Minnesota Twins,162,66,96,0,Baseball-Reference
+MLB,NYM,2012,2012,New York Mets,162,74,88,0,Baseball-Reference
+MLB,NYY,2012,2012,New York Yankees,162,95,67,0,Baseball-Reference
+MLB,OAK,2012,2012,Oakland Athletics,162,94,68,0,Baseball-Reference
+MLB,PHI,2012,2012,Philadelphia Phillies,162,81,81,0,Baseball-Reference
+MLB,PIT,2012,2012,Pittsburgh Pirates,162,79,83,0,Baseball-Reference
+MLB,SDP,2012,2012,San Diego Padres,162,76,86,0,Baseball-Reference
+MLB,SFG,2012,2012,San Francisco Giants,162,94,68,0,Baseball-Reference
+MLB,SEA,2012,2012,Seattle Mariners,162,75,87,0,Baseball-Reference
+MLB,STL,2012,2012,St. Louis Cardinals,162,88,74,0,Baseball-Reference
+MLB,TBD,2012,2012,Tampa Bay Rays,162,90,72,0,Baseball-Reference
+MLB,TEX,2012,2012,Texas Rangers,162,93,69,0,Baseball-Reference
+MLB,TOR,2012,2012,Toronto Blue Jays,162,73,89,0,Baseball-Reference
+MLB,WSN,2012,2012,Washington Nationals,162,98,64,0,Baseball-Reference
+MLB,ARI,2013,2013,Arizona Diamondbacks,162,81,81,0,Baseball-Reference
+MLB,ATL,2013,2013,Atlanta Braves,162,96,66,0,Baseball-Reference
+MLB,BAL,2013,2013,Baltimore Orioles,162,85,77,0,Baseball-Reference
+MLB,BOS,2013,2013,Boston Red Sox,162,97,65,0,Baseball-Reference
+MLB,CHC,2013,2013,Chicago Cubs,162,66,96,0,Baseball-Reference
+MLB,CHW,2013,2013,Chicago White Sox,162,63,99,0,Baseball-Reference
+MLB,CIN,2013,2013,Cincinnati Reds,162,90,72,0,Baseball-Reference
+MLB,CLE,2013,2013,Cleveland Indians,162,92,70,0,Baseball-Reference
+MLB,COL,2013,2013,Colorado Rockies,162,74,88,0,Baseball-Reference
+MLB,DET,2013,2013,Detroit Tigers,162,93,69,0,Baseball-Reference
+MLB,HOU,2013,2013,Houston Astros,162,51,111,0,Baseball-Reference
+MLB,KCR,2013,2013,Kansas City Royals,162,86,76,0,Baseball-Reference
+MLB,ANA,2013,2013,Los Angeles Angels of Anaheim,162,78,84,0,Baseball-Reference
+MLB,LAD,2013,2013,Los Angeles Dodgers,162,92,70,0,Baseball-Reference
+MLB,FLA,2013,2013,Miami Marlins,162,62,100,0,Baseball-Reference
+MLB,MIL,2013,2013,Milwaukee Brewers,162,74,88,0,Baseball-Reference
+MLB,MIN,2013,2013,Minnesota Twins,162,66,96,0,Baseball-Reference
+MLB,NYM,2013,2013,New York Mets,162,74,88,0,Baseball-Reference
+MLB,NYY,2013,2013,New York Yankees,162,85,77,0,Baseball-Reference
+MLB,OAK,2013,2013,Oakland Athletics,162,96,66,0,Baseball-Reference
+MLB,PHI,2013,2013,Philadelphia Phillies,162,73,89,0,Baseball-Reference
+MLB,PIT,2013,2013,Pittsburgh Pirates,162,94,68,0,Baseball-Reference
+MLB,SDP,2013,2013,San Diego Padres,162,76,86,0,Baseball-Reference
+MLB,SFG,2013,2013,San Francisco Giants,162,76,86,0,Baseball-Reference
+MLB,SEA,2013,2013,Seattle Mariners,162,71,91,0,Baseball-Reference
+MLB,STL,2013,2013,St. Louis Cardinals,162,97,65,0,Baseball-Reference
+MLB,TBD,2013,2013,Tampa Bay Rays,163,92,71,0,Baseball-Reference
+MLB,TEX,2013,2013,Texas Rangers,163,91,72,0,Baseball-Reference
+MLB,TOR,2013,2013,Toronto Blue Jays,162,74,88,0,Baseball-Reference
+MLB,WSN,2013,2013,Washington Nationals,162,86,76,0,Baseball-Reference
+MLB,ARI,2014,2014,Arizona Diamondbacks,162,64,98,0,Baseball-Reference
+MLB,ATL,2014,2014,Atlanta Braves,162,79,83,0,Baseball-Reference
+MLB,BAL,2014,2014,Baltimore Orioles,162,96,66,0,Baseball-Reference
+MLB,BOS,2014,2014,Boston Red Sox,162,71,91,0,Baseball-Reference
+MLB,CHC,2014,2014,Chicago Cubs,162,73,89,0,Baseball-Reference
+MLB,CHW,2014,2014,Chicago White Sox,162,73,89,0,Baseball-Reference
+MLB,CIN,2014,2014,Cincinnati Reds,162,76,86,0,Baseball-Reference
+MLB,CLE,2014,2014,Cleveland Indians,162,85,77,0,Baseball-Reference
+MLB,COL,2014,2014,Colorado Rockies,162,66,96,0,Baseball-Reference
+MLB,DET,2014,2014,Detroit Tigers,162,90,72,0,Baseball-Reference
+MLB,HOU,2014,2014,Houston Astros,162,70,92,0,Baseball-Reference
+MLB,KCR,2014,2014,Kansas City Royals,162,89,73,0,Baseball-Reference
+MLB,ANA,2014,2014,Los Angeles Angels of Anaheim,162,98,64,0,Baseball-Reference
+MLB,LAD,2014,2014,Los Angeles Dodgers,162,94,68,0,Baseball-Reference
+MLB,FLA,2014,2014,Miami Marlins,162,77,85,0,Baseball-Reference
+MLB,MIL,2014,2014,Milwaukee Brewers,162,82,80,0,Baseball-Reference
+MLB,MIN,2014,2014,Minnesota Twins,162,70,92,0,Baseball-Reference
+MLB,NYM,2014,2014,New York Mets,162,79,83,0,Baseball-Reference
+MLB,NYY,2014,2014,New York Yankees,162,84,78,0,Baseball-Reference
+MLB,OAK,2014,2014,Oakland Athletics,162,88,74,0,Baseball-Reference
+MLB,PHI,2014,2014,Philadelphia Phillies,162,73,89,0,Baseball-Reference
+MLB,PIT,2014,2014,Pittsburgh Pirates,162,88,74,0,Baseball-Reference
+MLB,SDP,2014,2014,San Diego Padres,162,77,85,0,Baseball-Reference
+MLB,SFG,2014,2014,San Francisco Giants,162,88,74,0,Baseball-Reference
+MLB,SEA,2014,2014,Seattle Mariners,162,87,75,0,Baseball-Reference
+MLB,STL,2014,2014,St. Louis Cardinals,162,90,72,0,Baseball-Reference
+MLB,TBD,2014,2014,Tampa Bay Rays,162,77,85,0,Baseball-Reference
+MLB,TEX,2014,2014,Texas Rangers,162,67,95,0,Baseball-Reference
+MLB,TOR,2014,2014,Toronto Blue Jays,162,83,79,0,Baseball-Reference
+MLB,WSN,2014,2014,Washington Nationals,162,96,66,0,Baseball-Reference
+MLB,ARI,2015,2015,Arizona Diamondbacks,162,79,83,0,Baseball-Reference
+MLB,ATL,2015,2015,Atlanta Braves,162,67,95,0,Baseball-Reference
+MLB,BAL,2015,2015,Baltimore Orioles,162,81,81,0,Baseball-Reference
+MLB,BOS,2015,2015,Boston Red Sox,162,78,84,0,Baseball-Reference
+MLB,CHC,2015,2015,Chicago Cubs,162,97,65,0,Baseball-Reference
+MLB,CHW,2015,2015,Chicago White Sox,162,76,86,0,Baseball-Reference
+MLB,CIN,2015,2015,Cincinnati Reds,162,64,98,0,Baseball-Reference
+MLB,CLE,2015,2015,Cleveland Indians,161,81,80,0,Baseball-Reference
+MLB,COL,2015,2015,Colorado Rockies,162,68,94,0,Baseball-Reference
+MLB,DET,2015,2015,Detroit Tigers,161,74,87,0,Baseball-Reference
+MLB,HOU,2015,2015,Houston Astros,162,86,76,0,Baseball-Reference
+MLB,KCR,2015,2015,Kansas City Royals,162,95,67,0,Baseball-Reference
+MLB,ANA,2015,2015,Los Angeles Angels of Anaheim,162,85,77,0,Baseball-Reference
+MLB,LAD,2015,2015,Los Angeles Dodgers,162,92,70,0,Baseball-Reference
+MLB,FLA,2015,2015,Miami Marlins,162,71,91,0,Baseball-Reference
+MLB,MIL,2015,2015,Milwaukee Brewers,162,68,94,0,Baseball-Reference
+MLB,MIN,2015,2015,Minnesota Twins,162,83,79,0,Baseball-Reference
+MLB,NYM,2015,2015,New York Mets,162,90,72,0,Baseball-Reference
+MLB,NYY,2015,2015,New York Yankees,162,87,75,0,Baseball-Reference
+MLB,OAK,2015,2015,Oakland Athletics,162,68,94,0,Baseball-Reference
+MLB,PHI,2015,2015,Philadelphia Phillies,162,63,99,0,Baseball-Reference
+MLB,PIT,2015,2015,Pittsburgh Pirates,162,98,64,0,Baseball-Reference
+MLB,SDP,2015,2015,San Diego Padres,162,74,88,0,Baseball-Reference
+MLB,SFG,2015,2015,San Francisco Giants,162,84,78,0,Baseball-Reference
+MLB,SEA,2015,2015,Seattle Mariners,162,76,86,0,Baseball-Reference
+MLB,STL,2015,2015,St. Louis Cardinals,162,100,62,0,Baseball-Reference
+MLB,TBD,2015,2015,Tampa Bay Rays,162,80,82,0,Baseball-Reference
+MLB,TEX,2015,2015,Texas Rangers,162,88,74,0,Baseball-Reference
+MLB,TOR,2015,2015,Toronto Blue Jays,162,93,69,0,Baseball-Reference
+MLB,WSN,2015,2015,Washington Nationals,162,83,79,0,Baseball-Reference
+MLB,ARI,2016,2016,Arizona Diamondbacks,162,69,93,0,Baseball-Reference
+MLB,ATL,2016,2016,Atlanta Braves,161,68,93,0,Baseball-Reference
+MLB,BAL,2016,2016,Baltimore Orioles,162,89,73,0,Baseball-Reference
+MLB,BOS,2016,2016,Boston Red Sox,162,93,69,0,Baseball-Reference
+MLB,CHC,2016,2016,Chicago Cubs,162,103,58,1,Baseball-Reference
+MLB,CHW,2016,2016,Chicago White Sox,162,78,84,0,Baseball-Reference
+MLB,CIN,2016,2016,Cincinnati Reds,162,68,94,0,Baseball-Reference
+MLB,CLE,2016,2016,Cleveland Indians,161,94,67,0,Baseball-Reference
+MLB,COL,2016,2016,Colorado Rockies,162,75,87,0,Baseball-Reference
+MLB,DET,2016,2016,Detroit Tigers,161,86,75,0,Baseball-Reference
+MLB,HOU,2016,2016,Houston Astros,162,84,78,0,Baseball-Reference
+MLB,KCR,2016,2016,Kansas City Royals,162,81,81,0,Baseball-Reference
+MLB,ANA,2016,2016,Los Angeles Angels,162,74,88,0,Baseball-Reference
+MLB,LAD,2016,2016,Los Angeles Dodgers,162,91,71,0,Baseball-Reference
+MLB,FLA,2016,2016,Miami Marlins,161,79,82,0,Baseball-Reference
+MLB,MIL,2016,2016,Milwaukee Brewers,162,73,89,0,Baseball-Reference
+MLB,MIN,2016,2016,Minnesota Twins,162,59,103,0,Baseball-Reference
+MLB,NYM,2016,2016,New York Mets,162,87,75,0,Baseball-Reference
+MLB,NYY,2016,2016,New York Yankees,162,84,78,0,Baseball-Reference
+MLB,OAK,2016,2016,Oakland Athletics,162,69,93,0,Baseball-Reference
+MLB,PHI,2016,2016,Philadelphia Phillies,162,71,91,0,Baseball-Reference
+MLB,PIT,2016,2016,Pittsburgh Pirates,162,78,83,1,Baseball-Reference
+MLB,SDP,2016,2016,San Diego Padres,162,68,94,0,Baseball-Reference
+MLB,SFG,2016,2016,San Francisco Giants,162,87,75,0,Baseball-Reference
+MLB,SEA,2016,2016,Seattle Mariners,162,86,76,0,Baseball-Reference
+MLB,STL,2016,2016,St. Louis Cardinals,162,86,76,0,Baseball-Reference
+MLB,TBD,2016,2016,Tampa Bay Rays,162,68,94,0,Baseball-Reference
+MLB,TEX,2016,2016,Texas Rangers,162,95,67,0,Baseball-Reference
+MLB,TOR,2016,2016,Toronto Blue Jays,162,89,73,0,Baseball-Reference
+MLB,WSN,2016,2016,Washington Nationals,162,95,67,0,Baseball-Reference
+MLB,ARI,2017,2017,Arizona Diamondbacks,162,93,69,0,Baseball-Reference
+MLB,ATL,2017,2017,Atlanta Braves,162,72,90,0,Baseball-Reference
+MLB,BAL,2017,2017,Baltimore Orioles,162,75,87,0,Baseball-Reference
+MLB,BOS,2017,2017,Boston Red Sox,162,93,69,0,Baseball-Reference
+MLB,CHC,2017,2017,Chicago Cubs,162,92,70,0,Baseball-Reference
+MLB,CHW,2017,2017,Chicago White Sox,162,67,95,0,Baseball-Reference
+MLB,CIN,2017,2017,Cincinnati Reds,162,68,94,0,Baseball-Reference
+MLB,CLE,2017,2017,Cleveland Indians,162,102,60,0,Baseball-Reference
+MLB,COL,2017,2017,Colorado Rockies,162,87,75,0,Baseball-Reference
+MLB,DET,2017,2017,Detroit Tigers,162,64,98,0,Baseball-Reference
+MLB,HOU,2017,2017,Houston Astros,162,101,61,0,Baseball-Reference
+MLB,KCR,2017,2017,Kansas City Royals,162,80,82,0,Baseball-Reference
+MLB,ANA,2017,2017,Los Angeles Angels,162,80,82,0,Baseball-Reference
+MLB,LAD,2017,2017,Los Angeles Dodgers,162,104,58,0,Baseball-Reference
+MLB,FLA,2017,2017,Miami Marlins,162,77,85,0,Baseball-Reference
+MLB,MIL,2017,2017,Milwaukee Brewers,162,86,76,0,Baseball-Reference
+MLB,MIN,2017,2017,Minnesota Twins,162,85,77,0,Baseball-Reference
+MLB,NYM,2017,2017,New York Mets,162,70,92,0,Baseball-Reference
+MLB,NYY,2017,2017,New York Yankees,162,91,71,0,Baseball-Reference
+MLB,OAK,2017,2017,Oakland Athletics,162,75,87,0,Baseball-Reference
+MLB,PHI,2017,2017,Philadelphia Phillies,162,66,96,0,Baseball-Reference
+MLB,PIT,2017,2017,Pittsburgh Pirates,162,75,87,0,Baseball-Reference
+MLB,SDP,2017,2017,San Diego Padres,162,71,91,0,Baseball-Reference
+MLB,SFG,2017,2017,San Francisco Giants,162,64,98,0,Baseball-Reference
+MLB,SEA,2017,2017,Seattle Mariners,162,78,84,0,Baseball-Reference
+MLB,STL,2017,2017,St. Louis Cardinals,162,83,79,0,Baseball-Reference
+MLB,TBD,2017,2017,Tampa Bay Rays,162,80,82,0,Baseball-Reference
+MLB,TEX,2017,2017,Texas Rangers,162,78,84,0,Baseball-Reference
+MLB,TOR,2017,2017,Toronto Blue Jays,162,76,86,0,Baseball-Reference
+MLB,WSN,2017,2017,Washington Nationals,162,97,65,0,Baseball-Reference
+MLB,ARI,2018,2018,Arizona Diamondbacks,162,82,80,0,Baseball-Reference
+MLB,ATL,2018,2018,Atlanta Braves,162,90,72,0,Baseball-Reference
+MLB,BAL,2018,2018,Baltimore Orioles,162,47,115,0,Baseball-Reference
+MLB,BOS,2018,2018,Boston Red Sox,162,108,54,0,Baseball-Reference
+MLB,CHC,2018,2018,Chicago Cubs,163,95,68,0,Baseball-Reference
+MLB,CHW,2018,2018,Chicago White Sox,162,62,100,0,Baseball-Reference
+MLB,CIN,2018,2018,Cincinnati Reds,162,67,95,0,Baseball-Reference
+MLB,CLE,2018,2018,Cleveland Indians,162,91,71,0,Baseball-Reference
+MLB,COL,2018,2018,Colorado Rockies,163,91,72,0,Baseball-Reference
+MLB,DET,2018,2018,Detroit Tigers,162,64,98,0,Baseball-Reference
+MLB,HOU,2018,2018,Houston Astros,162,103,59,0,Baseball-Reference
+MLB,KCR,2018,2018,Kansas City Royals,162,58,104,0,Baseball-Reference
+MLB,ANA,2018,2018,Los Angeles Angels,162,80,82,0,Baseball-Reference
+MLB,LAD,2018,2018,Los Angeles Dodgers,163,92,71,0,Baseball-Reference
+MLB,FLA,2018,2018,Miami Marlins,161,63,98,0,Baseball-Reference
+MLB,MIL,2018,2018,Milwaukee Brewers,163,96,67,0,Baseball-Reference
+MLB,MIN,2018,2018,Minnesota Twins,162,78,84,0,Baseball-Reference
+MLB,NYM,2018,2018,New York Mets,162,77,85,0,Baseball-Reference
+MLB,NYY,2018,2018,New York Yankees,162,100,62,0,Baseball-Reference
+MLB,OAK,2018,2018,Oakland Athletics,162,97,65,0,Baseball-Reference
+MLB,PHI,2018,2018,Philadelphia Phillies,162,80,82,0,Baseball-Reference
+MLB,PIT,2018,2018,Pittsburgh Pirates,161,82,79,0,Baseball-Reference
+MLB,SDP,2018,2018,San Diego Padres,162,66,96,0,Baseball-Reference
+MLB,SFG,2018,2018,San Francisco Giants,162,73,89,0,Baseball-Reference
+MLB,SEA,2018,2018,Seattle Mariners,162,89,73,0,Baseball-Reference
+MLB,STL,2018,2018,St. Louis Cardinals,162,88,74,0,Baseball-Reference
+MLB,TBD,2018,2018,Tampa Bay Rays,162,90,72,0,Baseball-Reference
+MLB,TEX,2018,2018,Texas Rangers,162,67,95,0,Baseball-Reference
+MLB,TOR,2018,2018,Toronto Blue Jays,162,73,89,0,Baseball-Reference
+MLB,WSN,2018,2018,Washington Nationals,162,82,80,0,Baseball-Reference
+MLB,ARI,2019,2019,Arizona Diamondbacks,162,85,77,0,Baseball-Reference
+MLB,ATL,2019,2019,Atlanta Braves,162,97,65,0,Baseball-Reference
+MLB,BAL,2019,2019,Baltimore Orioles,162,54,108,0,Baseball-Reference
+MLB,BOS,2019,2019,Boston Red Sox,162,84,78,0,Baseball-Reference
+MLB,CHC,2019,2019,Chicago Cubs,162,84,78,0,Baseball-Reference
+MLB,CHW,2019,2019,Chicago White Sox,161,72,89,0,Baseball-Reference
+MLB,CIN,2019,2019,Cincinnati Reds,162,75,87,0,Baseball-Reference
+MLB,CLE,2019,2019,Cleveland Indians,162,93,69,0,Baseball-Reference
+MLB,COL,2019,2019,Colorado Rockies,162,71,91,0,Baseball-Reference
+MLB,DET,2019,2019,Detroit Tigers,161,47,114,0,Baseball-Reference
+MLB,HOU,2019,2019,Houston Astros,162,107,55,0,Baseball-Reference
+MLB,KCR,2019,2019,Kansas City Royals,162,59,103,0,Baseball-Reference
+MLB,ANA,2019,2019,Los Angeles Angels,162,72,90,0,Baseball-Reference
+MLB,LAD,2019,2019,Los Angeles Dodgers,162,106,56,0,Baseball-Reference
+MLB,FLA,2019,2019,Miami Marlins,162,57,105,0,Baseball-Reference
+MLB,MIL,2019,2019,Milwaukee Brewers,162,89,73,0,Baseball-Reference
+MLB,MIN,2019,2019,Minnesota Twins,162,101,61,0,Baseball-Reference
+MLB,NYM,2019,2019,New York Mets,162,86,76,0,Baseball-Reference
+MLB,NYY,2019,2019,New York Yankees,162,103,59,0,Baseball-Reference
+MLB,OAK,2019,2019,Oakland Athletics,162,97,65,0,Baseball-Reference
+MLB,PHI,2019,2019,Philadelphia Phillies,162,81,81,0,Baseball-Reference
+MLB,PIT,2019,2019,Pittsburgh Pirates,162,69,93,0,Baseball-Reference
+MLB,SDP,2019,2019,San Diego Padres,162,70,92,0,Baseball-Reference
+MLB,SFG,2019,2019,San Francisco Giants,162,77,85,0,Baseball-Reference
+MLB,SEA,2019,2019,Seattle Mariners,162,68,94,0,Baseball-Reference
+MLB,STL,2019,2019,St. Louis Cardinals,162,91,71,0,Baseball-Reference
+MLB,TBD,2019,2019,Tampa Bay Rays,162,96,66,0,Baseball-Reference
+MLB,TEX,2019,2019,Texas Rangers,162,78,84,0,Baseball-Reference
+MLB,TOR,2019,2019,Toronto Blue Jays,162,67,95,0,Baseball-Reference
+MLB,WSN,2019,2019,Washington Nationals,162,93,69,0,Baseball-Reference
+MLB,ARI,2020,2020,Arizona Diamondbacks,60,25,35,0,Baseball-Reference
+MLB,ATL,2020,2020,Atlanta Braves,60,35,25,0,Baseball-Reference
+MLB,BAL,2020,2020,Baltimore Orioles,60,25,35,0,Baseball-Reference
+MLB,BOS,2020,2020,Boston Red Sox,60,24,36,0,Baseball-Reference
+MLB,CHC,2020,2020,Chicago Cubs,60,34,26,0,Baseball-Reference
+MLB,CHW,2020,2020,Chicago White Sox,60,35,25,0,Baseball-Reference
+MLB,CIN,2020,2020,Cincinnati Reds,60,31,29,0,Baseball-Reference
+MLB,CLE,2020,2020,Cleveland Indians,60,35,25,0,Baseball-Reference
+MLB,COL,2020,2020,Colorado Rockies,60,26,34,0,Baseball-Reference
+MLB,DET,2020,2020,Detroit Tigers,58,23,35,0,Baseball-Reference
+MLB,HOU,2020,2020,Houston Astros,60,29,31,0,Baseball-Reference
+MLB,KCR,2020,2020,Kansas City Royals,60,26,34,0,Baseball-Reference
+MLB,ANA,2020,2020,Los Angeles Angels,60,26,34,0,Baseball-Reference
+MLB,LAD,2020,2020,Los Angeles Dodgers,60,43,17,0,Baseball-Reference
+MLB,FLA,2020,2020,Miami Marlins,60,31,29,0,Baseball-Reference
+MLB,MIL,2020,2020,Milwaukee Brewers,60,29,31,0,Baseball-Reference
+MLB,MIN,2020,2020,Minnesota Twins,60,36,24,0,Baseball-Reference
+MLB,NYM,2020,2020,New York Mets,60,26,34,0,Baseball-Reference
+MLB,NYY,2020,2020,New York Yankees,60,33,27,0,Baseball-Reference
+MLB,OAK,2020,2020,Oakland Athletics,60,36,24,0,Baseball-Reference
+MLB,PHI,2020,2020,Philadelphia Phillies,60,28,32,0,Baseball-Reference
+MLB,PIT,2020,2020,Pittsburgh Pirates,60,19,41,0,Baseball-Reference
+MLB,SDP,2020,2020,San Diego Padres,60,37,23,0,Baseball-Reference
+MLB,SFG,2020,2020,San Francisco Giants,60,29,31,0,Baseball-Reference
+MLB,SEA,2020,2020,Seattle Mariners,60,27,33,0,Baseball-Reference
+MLB,STL,2020,2020,St. Louis Cardinals,58,30,28,0,Baseball-Reference
+MLB,TBD,2020,2020,Tampa Bay Rays,60,40,20,0,Baseball-Reference
+MLB,TEX,2020,2020,Texas Rangers,60,22,38,0,Baseball-Reference
+MLB,TOR,2020,2020,Toronto Blue Jays,60,32,28,0,Baseball-Reference
+MLB,WSN,2020,2020,Washington Nationals,60,26,34,0,Baseball-Reference
+MLB,ARI,2021,2021,Arizona Diamondbacks,162,52,110,0,Baseball-Reference
+MLB,ATL,2021,2021,Atlanta Braves,161,88,73,0,Baseball-Reference
+MLB,BAL,2021,2021,Baltimore Orioles,162,52,110,0,Baseball-Reference
+MLB,BOS,2021,2021,Boston Red Sox,162,92,70,0,Baseball-Reference
+MLB,CHC,2021,2021,Chicago Cubs,162,71,91,0,Baseball-Reference
+MLB,CHW,2021,2021,Chicago White Sox,162,93,69,0,Baseball-Reference
+MLB,CIN,2021,2021,Cincinnati Reds,162,83,79,0,Baseball-Reference
+MLB,CLE,2021,2021,Cleveland Indians,162,80,82,0,Baseball-Reference
+MLB,COL,2021,2021,Colorado Rockies,161,74,87,0,Baseball-Reference
+MLB,DET,2021,2021,Detroit Tigers,162,77,85,0,Baseball-Reference
+MLB,HOU,2021,2021,Houston Astros,162,95,67,0,Baseball-Reference
+MLB,KCR,2021,2021,Kansas City Royals,162,74,88,0,Baseball-Reference
+MLB,ANA,2021,2021,Los Angeles Angels,162,77,85,0,Baseball-Reference
+MLB,LAD,2021,2021,Los Angeles Dodgers,162,106,56,0,Baseball-Reference
+MLB,FLA,2021,2021,Miami Marlins,162,67,95,0,Baseball-Reference
+MLB,MIL,2021,2021,Milwaukee Brewers,162,95,67,0,Baseball-Reference
+MLB,MIN,2021,2021,Minnesota Twins,162,73,89,0,Baseball-Reference
+MLB,NYM,2021,2021,New York Mets,162,77,85,0,Baseball-Reference
+MLB,NYY,2021,2021,New York Yankees,162,92,70,0,Baseball-Reference
+MLB,OAK,2021,2021,Oakland Athletics,162,86,76,0,Baseball-Reference
+MLB,PHI,2021,2021,Philadelphia Phillies,162,82,80,0,Baseball-Reference
+MLB,PIT,2021,2021,Pittsburgh Pirates,162,61,101,0,Baseball-Reference
+MLB,SDP,2021,2021,San Diego Padres,162,79,83,0,Baseball-Reference
+MLB,SFG,2021,2021,San Francisco Giants,162,107,55,0,Baseball-Reference
+MLB,SEA,2021,2021,Seattle Mariners,162,90,72,0,Baseball-Reference
+MLB,STL,2021,2021,St. Louis Cardinals,162,90,72,0,Baseball-Reference
+MLB,TBD,2021,2021,Tampa Bay Rays,162,100,62,0,Baseball-Reference
+MLB,TEX,2021,2021,Texas Rangers,162,60,102,0,Baseball-Reference
+MLB,TOR,2021,2021,Toronto Blue Jays,162,91,71,0,Baseball-Reference
+MLB,WSN,2021,2021,Washington Nationals,162,65,97,0,Baseball-Reference
+MLB,ARI,2022,2022,Arizona Diamondbacks,162,74,88,0,Baseball-Reference
+MLB,ATL,2022,2022,Atlanta Braves,162,101,61,0,Baseball-Reference
+MLB,BAL,2022,2022,Baltimore Orioles,162,83,79,0,Baseball-Reference
+MLB,BOS,2022,2022,Boston Red Sox,162,78,84,0,Baseball-Reference
+MLB,CHC,2022,2022,Chicago Cubs,162,74,88,0,Baseball-Reference
+MLB,CHW,2022,2022,Chicago White Sox,162,81,81,0,Baseball-Reference
+MLB,CIN,2022,2022,Cincinnati Reds,162,62,100,0,Baseball-Reference
+MLB,CLE,2022,2022,Cleveland Guardians,162,92,70,0,Baseball-Reference
+MLB,COL,2022,2022,Colorado Rockies,162,68,94,0,Baseball-Reference
+MLB,DET,2022,2022,Detroit Tigers,162,66,96,0,Baseball-Reference
+MLB,HOU,2022,2022,Houston Astros,162,106,56,0,Baseball-Reference
+MLB,KCR,2022,2022,Kansas City Royals,162,65,97,0,Baseball-Reference
+MLB,ANA,2022,2022,Los Angeles Angels,162,73,89,0,Baseball-Reference
+MLB,LAD,2022,2022,Los Angeles Dodgers,162,111,51,0,Baseball-Reference
+MLB,FLA,2022,2022,Miami Marlins,162,69,93,0,Baseball-Reference
+MLB,MIL,2022,2022,Milwaukee Brewers,162,86,76,0,Baseball-Reference
+MLB,MIN,2022,2022,Minnesota Twins,162,78,84,0,Baseball-Reference
+MLB,NYM,2022,2022,New York Mets,162,101,61,0,Baseball-Reference
+MLB,NYY,2022,2022,New York Yankees,162,99,63,0,Baseball-Reference
+MLB,OAK,2022,2022,Oakland Athletics,162,60,102,0,Baseball-Reference
+MLB,PHI,2022,2022,Philadelphia Phillies,162,87,75,0,Baseball-Reference
+MLB,PIT,2022,2022,Pittsburgh Pirates,162,62,100,0,Baseball-Reference
+MLB,SDP,2022,2022,San Diego Padres,162,89,73,0,Baseball-Reference
+MLB,SFG,2022,2022,San Francisco Giants,162,81,81,0,Baseball-Reference
+MLB,SEA,2022,2022,Seattle Mariners,162,90,72,0,Baseball-Reference
+MLB,STL,2022,2022,St. Louis Cardinals,162,93,69,0,Baseball-Reference
+MLB,TBD,2022,2022,Tampa Bay Rays,162,86,76,0,Baseball-Reference
+MLB,TEX,2022,2022,Texas Rangers,162,68,94,0,Baseball-Reference
+MLB,TOR,2022,2022,Toronto Blue Jays,162,92,70,0,Baseball-Reference
+MLB,WSN,2022,2022,Washington Nationals,162,55,107,0,Baseball-Reference
+MLB,ARI,2023,2023,Arizona Diamondbacks,162,84,78,0,Baseball-Reference
+MLB,ATL,2023,2023,Atlanta Braves,162,104,58,0,Baseball-Reference
+MLB,BAL,2023,2023,Baltimore Orioles,162,101,61,0,Baseball-Reference
+MLB,BOS,2023,2023,Boston Red Sox,162,78,84,0,Baseball-Reference
+MLB,CHC,2023,2023,Chicago Cubs,162,83,79,0,Baseball-Reference
+MLB,CHW,2023,2023,Chicago White Sox,162,61,101,0,Baseball-Reference
+MLB,CIN,2023,2023,Cincinnati Reds,162,82,80,0,Baseball-Reference
+MLB,CLE,2023,2023,Cleveland Guardians,162,76,86,0,Baseball-Reference
+MLB,COL,2023,2023,Colorado Rockies,162,59,103,0,Baseball-Reference
+MLB,DET,2023,2023,Detroit Tigers,162,78,84,0,Baseball-Reference
+MLB,HOU,2023,2023,Houston Astros,162,90,72,0,Baseball-Reference
+MLB,KCR,2023,2023,Kansas City Royals,162,56,106,0,Baseball-Reference
+MLB,ANA,2023,2023,Los Angeles Angels,162,73,89,0,Baseball-Reference
+MLB,LAD,2023,2023,Los Angeles Dodgers,162,100,62,0,Baseball-Reference
+MLB,FLA,2023,2023,Miami Marlins,162,84,78,0,Baseball-Reference
+MLB,MIL,2023,2023,Milwaukee Brewers,162,92,70,0,Baseball-Reference
+MLB,MIN,2023,2023,Minnesota Twins,162,87,75,0,Baseball-Reference
+MLB,NYM,2023,2023,New York Mets,162,75,87,0,Baseball-Reference
+MLB,NYY,2023,2023,New York Yankees,162,82,80,0,Baseball-Reference
+MLB,OAK,2023,2023,Oakland Athletics,162,50,112,0,Baseball-Reference
+MLB,PHI,2023,2023,Philadelphia Phillies,162,90,72,0,Baseball-Reference
+MLB,PIT,2023,2023,Pittsburgh Pirates,162,76,86,0,Baseball-Reference
+MLB,SDP,2023,2023,San Diego Padres,162,82,80,0,Baseball-Reference
+MLB,SFG,2023,2023,San Francisco Giants,162,79,83,0,Baseball-Reference
+MLB,SEA,2023,2023,Seattle Mariners,162,88,74,0,Baseball-Reference
+MLB,STL,2023,2023,St. Louis Cardinals,162,71,91,0,Baseball-Reference
+MLB,TBD,2023,2023,Tampa Bay Rays,162,99,63,0,Baseball-Reference
+MLB,TEX,2023,2023,Texas Rangers,162,90,72,0,Baseball-Reference
+MLB,TOR,2023,2023,Toronto Blue Jays,162,89,73,0,Baseball-Reference
+MLB,WSN,2023,2023,Washington Nationals,162,71,91,0,Baseball-Reference
+MLB,ARI,2024,2024,Arizona Diamondbacks,162,89,73,0,Baseball-Reference
+MLB,ATL,2024,2024,Atlanta Braves,162,89,73,0,Baseball-Reference
+MLB,BAL,2024,2024,Baltimore Orioles,162,91,71,0,Baseball-Reference
+MLB,BOS,2024,2024,Boston Red Sox,162,81,81,0,Baseball-Reference
+MLB,CHC,2024,2024,Chicago Cubs,162,83,79,0,Baseball-Reference
+MLB,CHW,2024,2024,Chicago White Sox,162,41,121,0,Baseball-Reference
+MLB,CIN,2024,2024,Cincinnati Reds,162,77,85,0,Baseball-Reference
+MLB,CLE,2024,2024,Cleveland Guardians,161,92,69,0,Baseball-Reference
+MLB,COL,2024,2024,Colorado Rockies,162,61,101,0,Baseball-Reference
+MLB,DET,2024,2024,Detroit Tigers,162,86,76,0,Baseball-Reference
+MLB,HOU,2024,2024,Houston Astros,161,88,73,0,Baseball-Reference
+MLB,KCR,2024,2024,Kansas City Royals,162,86,76,0,Baseball-Reference
+MLB,ANA,2024,2024,Los Angeles Angels,162,63,99,0,Baseball-Reference
+MLB,LAD,2024,2024,Los Angeles Dodgers,162,98,64,0,Baseball-Reference
+MLB,FLA,2024,2024,Miami Marlins,162,62,100,0,Baseball-Reference
+MLB,MIL,2024,2024,Milwaukee Brewers,162,93,69,0,Baseball-Reference
+MLB,MIN,2024,2024,Minnesota Twins,162,82,80,0,Baseball-Reference
+MLB,NYM,2024,2024,New York Mets,162,89,73,0,Baseball-Reference
+MLB,NYY,2024,2024,New York Yankees,162,94,68,0,Baseball-Reference
+MLB,OAK,2024,2024,Oakland Athletics,162,69,93,0,Baseball-Reference
+MLB,PHI,2024,2024,Philadelphia Phillies,162,95,67,0,Baseball-Reference
+MLB,PIT,2024,2024,Pittsburgh Pirates,162,76,86,0,Baseball-Reference
+MLB,SDP,2024,2024,San Diego Padres,162,93,69,0,Baseball-Reference
+MLB,SFG,2024,2024,San Francisco Giants,162,80,82,0,Baseball-Reference
+MLB,SEA,2024,2024,Seattle Mariners,162,85,77,0,Baseball-Reference
+MLB,STL,2024,2024,St. Louis Cardinals,162,83,79,0,Baseball-Reference
+MLB,TBD,2024,2024,Tampa Bay Rays,162,80,82,0,Baseball-Reference
+MLB,TEX,2024,2024,Texas Rangers,162,78,84,0,Baseball-Reference
+MLB,TOR,2024,2024,Toronto Blue Jays,162,74,88,0,Baseball-Reference
+MLB,WSN,2024,2024,Washington Nationals,162,71,91,0,Baseball-Reference
+MLB,ARI,2025,2025,Arizona Diamondbacks,162,80,82,0,Baseball-Reference
+MLB,OAK,2025,2025,Athletics,162,76,86,0,Baseball-Reference
+MLB,ATL,2025,2025,Atlanta Braves,162,76,86,0,Baseball-Reference
+MLB,BAL,2025,2025,Baltimore Orioles,162,75,87,0,Baseball-Reference
+MLB,BOS,2025,2025,Boston Red Sox,162,89,73,0,Baseball-Reference
+MLB,CHC,2025,2025,Chicago Cubs,162,92,70,0,Baseball-Reference
+MLB,CHW,2025,2025,Chicago White Sox,162,60,102,0,Baseball-Reference
+MLB,CIN,2025,2025,Cincinnati Reds,162,83,79,0,Baseball-Reference
+MLB,CLE,2025,2025,Cleveland Guardians,162,88,74,0,Baseball-Reference
+MLB,COL,2025,2025,Colorado Rockies,162,43,119,0,Baseball-Reference
+MLB,DET,2025,2025,Detroit Tigers,162,87,75,0,Baseball-Reference
+MLB,HOU,2025,2025,Houston Astros,162,87,75,0,Baseball-Reference
+MLB,KCR,2025,2025,Kansas City Royals,162,82,80,0,Baseball-Reference
+MLB,ANA,2025,2025,Los Angeles Angels,162,72,90,0,Baseball-Reference
+MLB,LAD,2025,2025,Los Angeles Dodgers,162,93,69,0,Baseball-Reference
+MLB,FLA,2025,2025,Miami Marlins,162,79,83,0,Baseball-Reference
+MLB,MIL,2025,2025,Milwaukee Brewers,162,97,65,0,Baseball-Reference
+MLB,MIN,2025,2025,Minnesota Twins,162,70,92,0,Baseball-Reference
+MLB,NYM,2025,2025,New York Mets,162,83,79,0,Baseball-Reference
+MLB,NYY,2025,2025,New York Yankees,162,94,68,0,Baseball-Reference
+MLB,PHI,2025,2025,Philadelphia Phillies,162,96,66,0,Baseball-Reference
+MLB,PIT,2025,2025,Pittsburgh Pirates,162,71,91,0,Baseball-Reference
+MLB,SDP,2025,2025,San Diego Padres,162,90,72,0,Baseball-Reference
+MLB,SFG,2025,2025,San Francisco Giants,162,81,81,0,Baseball-Reference
+MLB,SEA,2025,2025,Seattle Mariners,162,90,72,0,Baseball-Reference
+MLB,STL,2025,2025,St. Louis Cardinals,162,78,84,0,Baseball-Reference
+MLB,TBD,2025,2025,Tampa Bay Rays,162,77,85,0,Baseball-Reference
+MLB,TEX,2025,2025,Texas Rangers,162,81,81,0,Baseball-Reference
+MLB,TOR,2025,2025,Toronto Blue Jays,162,94,68,0,Baseball-Reference
+MLB,WSN,2025,2025,Washington Nationals,162,66,96,0,Baseball-Reference
+MLB,ARI,2026,2026,Arizona Diamondbacks,162,86,76,0,Baseball-Reference
+MLB,OAK,2026,2026,Athletics,162,64,98,0,Baseball-Reference
+MLB,ATL,2026,2026,Atlanta Braves,162,94,68,0,Baseball-Reference
+MLB,BAL,2026,2026,Baltimore Orioles,161,79,82,0,Baseball-Reference
+MLB,BOS,2026,2026,Boston Red Sox,162,87,75,0,Baseball-Reference
+MLB,CHC,2026,2026,Chicago Cubs,162,89,73,0,Baseball-Reference
+MLB,CHW,2026,2026,Chicago White Sox,162,84,78,0,Baseball-Reference
+MLB,CIN,2026,2026,Cincinnati Reds,162,75,87,0,Baseball-Reference
+MLB,CLE,2026,2026,Cleveland Guardians,162,85,77,0,Baseball-Reference
+MLB,COL,2026,2026,Colorado Rockies,162,58,104,0,Baseball-Reference
+MLB,DET,2026,2026,Detroit Tigers,162,76,86,0,Baseball-Reference
+MLB,HOU,2026,2026,Houston Astros,162,81,81,0,Baseball-Reference
+MLB,KCR,2026,2026,Kansas City Royals,162,69,93,0,Baseball-Reference
+MLB,ANA,2026,2026,Los Angeles Angels,162,62,100,0,Baseball-Reference
+MLB,LAD,2026,2026,Los Angeles Dodgers,162,100,62,0,Baseball-Reference
+MLB,FLA,2026,2026,Miami Marlins,162,80,82,0,Baseball-Reference
+MLB,MIL,2026,2026,Milwaukee Brewers,162,103,59,0,Baseball-Reference
+MLB,MIN,2026,2026,Minnesota Twins,162,77,85,0,Baseball-Reference
+MLB,NYM,2026,2026,New York Mets,162,74,88,0,Baseball-Reference
+MLB,NYY,2026,2026,New York Yankees,161,93,68,0,Baseball-Reference
+MLB,PHI,2026,2026,Philadelphia Phillies,162,88,74,0,Baseball-Reference
+MLB,PIT,2026,2026,Pittsburgh Pirates,162,82,80,0,Baseball-Reference
+MLB,SDP,2026,2026,San Diego Padres,162,91,71,0,Baseball-Reference
+MLB,SFG,2026,2026,San Francisco Giants,162,65,97,0,Baseball-Reference
+MLB,SEA,2026,2026,Seattle Mariners,162,76,86,0,Baseball-Reference
+MLB,STL,2026,2026,St. Louis Cardinals,162,77,85,0,Baseball-Reference
+MLB,TBD,2026,2026,Tampa Bay Rays,162,98,64,0,Baseball-Reference
+MLB,TEX,2026,2026,Texas Rangers,162,80,82,0,Baseball-Reference
+MLB,TOR,2026,2026,Toronto Blue Jays,162,79,83,0,Baseball-Reference
+MLB,WSN,2026,2026,Washington Nationals,162,77,85,0,Baseball-Reference
