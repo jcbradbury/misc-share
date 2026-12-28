@@ -95,4 +95,4 @@ twoway ///
 restore
 
 * (growth chart; not used in the newsletter post)
-graph export "$fig/lg_rev_growth.png", width(2000) replace
+*graph export "$fig/lg_rev_growth.png", width(2000) replace
