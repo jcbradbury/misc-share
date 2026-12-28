@@ -47,7 +47,7 @@ note("Revenue estimates from {it:Forbes} Business of Baseball/Basketball/Footbal
 
 graph export "$fig/lg_rev.png", name(lg_rev) width(2000) replace
 
-
+/* (Revenue growth bar chart. Not used in the newsletter post)
 preserve
 
 keep if inlist(year, 2007, 2025)
@@ -94,5 +94,6 @@ twoway ///
 
 restore
 
-* (growth chart; not used in the newsletter post)
-*graph export "$fig/lg_rev_growth.png", width(2000) replace
+
+graph export "$fig/lg_rev_growth.png", width(2000) replace
+*/
